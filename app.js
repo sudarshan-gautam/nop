@@ -31,6 +31,7 @@ if (dateEl) {
 let allArticles = [];
 let activeCategory = 'All';
 let activeSubcategory = 'All';
+let catVisibleCount = 6;
 let query = '';
 
 const SUBCATEGORIES = {
@@ -59,6 +60,7 @@ function renderSubNav() {
   subEl.querySelectorAll('[data-sub]').forEach((b) => {
     b.onclick = () => {
       activeSubcategory = b.dataset.sub;
+      catVisibleCount = 6;
       renderSubNav();
       renderNewsroom();
     };
@@ -94,6 +96,7 @@ function cardHtml(a) {
 function selectCategory(cat, scrollToTop = false) {
   activeCategory = cat;
   activeSubcategory = 'All';
+  catVisibleCount = 6;
   document.querySelectorAll('[data-cat]').forEach((b) => b.classList.toggle('active', b.dataset.cat === cat));
   if (cat === 'All') {
     history.replaceState(null, '', window.location.pathname);
@@ -354,13 +357,26 @@ function renderNewsroom() {
     : activeSubcategory !== 'All'
       ? `${activeCategory} · ${activeSubcategory}`
       : activeCategory;
-  gridEl.innerHTML = filtered.map(cardHtml).join('');
+  gridEl.innerHTML = filtered.slice(0, catVisibleCount).map(cardHtml).join('');
+  const loadMoreWrap = document.getElementById('loadMoreWrap');
+  if (loadMoreWrap) {
+    loadMoreWrap.style.display = filtered.length > catVisibleCount ? 'block' : 'none';
+  }
+}
+
+const loadMoreBtn = document.getElementById('loadMoreBtn');
+if (loadMoreBtn) {
+  loadMoreBtn.onclick = () => {
+    catVisibleCount += 6;
+    renderNewsroom();
+  };
 }
 
 const searchInput = document.getElementById('searchInput');
 if (searchInput) {
   searchInput.oninput = (e) => {
     query = e.target.value;
+    catVisibleCount = 6;
     renderNewsroom();
   };
 }
