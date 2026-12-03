@@ -65,8 +65,50 @@ function renderSubNav() {
   });
 }
 
+const HOME_CATEGORIES = [
+  'Politics',
+  'Business',
+  'Technology',
+  'Science',
+  'Sport',
+  'Health',
+  'Education',
+  'Weather',
+  'Entertainment',
+  'Opinion',
+  'Blogs'
+];
+
+function cardHtml(a) {
+  return `
+    <article class="story-card">
+      <a href="articles/${a.slug}.html">
+        <img src="${a.image}" alt="${a.title}" loading="lazy" />
+        <span class="cat-tag">${a.category}${a.subcategory ? ` · ${a.subcategory}` : ''}</span>
+        <h3>${a.title}</h3>
+        <p>${a.deck}</p>
+      </a>
+    </article>`;
+}
+
+function selectCategory(cat, scrollToTop = false) {
+  activeCategory = cat;
+  activeSubcategory = 'All';
+  document.querySelectorAll('[data-cat]').forEach((b) => b.classList.toggle('active', b.dataset.cat === cat));
+  if (cat === 'All') {
+    history.replaceState(null, '', window.location.pathname);
+  } else {
+    history.replaceState(null, '', `#${encodeURIComponent(cat)}`);
+  }
+  renderSubNav();
+  renderNewsroom();
+  if (scrollToTop) window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
 function renderNewsroom() {
   const frontEl = document.getElementById('frontPage');
+  const homeSecEl = document.getElementById('homeSections');
+  const catSecEl = document.getElementById('categorySection');
   const gridEl = document.getElementById('storyGrid');
   const titleEl = document.getElementById('sectionTitle');
   if (!frontEl || !gridEl) return;
@@ -89,20 +131,19 @@ function renderNewsroom() {
 
   if (filtered.length === 0) {
     frontEl.style.display = 'none';
+    if (homeSecEl) homeSecEl.style.display = 'none';
+    if (catSecEl) catSecEl.style.display = 'block';
     titleEl.textContent = 'No matching stories found';
     gridEl.innerHTML = '<p style="color:var(--muted);">Try another keyword or category.</p>';
     return;
   }
 
   const showFront = activeCategory === 'All' && !q && filtered.length >= 4;
-  let rest = filtered;
 
   if (showFront) {
     frontEl.style.display = 'grid';
     const lead = filtered.find((a) => a.featured) || filtered[0];
     const side = filtered.filter((a) => a.slug !== lead.slug).slice(0, 4);
-    const usedSlugs = new Set([lead.slug, ...side.map((s) => s.slug)]);
-    rest = filtered.filter((a) => !usedSlugs.has(a.slug));
 
     frontEl.innerHTML = `
       <article class="lead-card">
@@ -127,26 +168,41 @@ function renderNewsroom() {
           )
           .join('')}
       </div>`;
-    titleEl.textContent = 'Latest Stories & Analysis';
-  } else {
-    frontEl.style.display = 'none';
-    titleEl.textContent = q ? `Search: "${query}"` : `${activeCategory} News`;
+
+    if (catSecEl) catSecEl.style.display = 'none';
+    if (homeSecEl) {
+      homeSecEl.style.display = 'block';
+      homeSecEl.innerHTML = HOME_CATEGORIES.map((cat) => {
+        const items = allArticles.filter((a) => a.category === cat).slice(0, 4);
+        if (items.length === 0) return '';
+        return `
+          <section class="section-block" aria-label="${cat}">
+            <div class="section-head">
+              <h2>${cat}</h2>
+              <button class="read-more-btn" type="button" data-go-cat="${cat}">Read More →</button>
+            </div>
+            <div class="story-grid">
+              ${items.map(cardHtml).join('')}
+            </div>
+          </section>`;
+      }).join('');
+
+      homeSecEl.querySelectorAll('[data-go-cat]').forEach((btn) => {
+        btn.onclick = () => selectCategory(btn.dataset.goCat, true);
+      });
+    }
+    return;
   }
 
-  const cardsToShow = showFront ? rest.slice(0, 12) : (rest.length > 0 ? rest : filtered);
-  gridEl.innerHTML = cardsToShow
-    .map(
-      (a) => `
-    <article class="story-card">
-      <a href="articles/${a.slug}.html">
-        <img src="${a.image}" alt="${a.title}" loading="lazy" />
-        <span class="cat-tag">${a.category}${a.subcategory ? ` · ${a.subcategory}` : ''}</span>
-        <h3>${a.title}</h3>
-        <p>${a.deck}</p>
-      </a>
-    </article>`
-    )
-    .join('');
+  frontEl.style.display = 'none';
+  if (homeSecEl) homeSecEl.style.display = 'none';
+  if (catSecEl) catSecEl.style.display = 'block';
+  titleEl.textContent = q
+    ? `Search: "${query}"`
+    : activeSubcategory !== 'All'
+      ? `${activeCategory} · ${activeSubcategory}`
+      : activeCategory;
+  gridEl.innerHTML = filtered.map(cardHtml).join('');
 }
 
 const searchInput = document.getElementById('searchInput');
@@ -158,13 +214,7 @@ if (searchInput) {
 }
 
 document.querySelectorAll('[data-cat]').forEach((btn) => {
-  btn.onclick = () => {
-    activeCategory = btn.dataset.cat;
-    activeSubcategory = 'All';
-    document.querySelectorAll('[data-cat]').forEach((b) => b.classList.toggle('active', b === btn));
-    renderSubNav();
-    renderNewsroom();
-  };
+  btn.onclick = () => selectCategory(btn.dataset.cat);
 });
 
 if (document.getElementById('frontPage')) {
@@ -178,6 +228,11 @@ if (document.getElementById('frontPage')) {
         ticker.textContent = breaking.title;
         ticker.href = `articles/${breaking.slug}.html`;
       }
-      renderNewsroom();
+      const hashCat = decodeURIComponent((window.location.hash || '').replace(/^#/, ''));
+      if (HOME_CATEGORIES.includes(hashCat)) {
+        selectCategory(hashCat);
+      } else {
+        renderNewsroom();
+      }
     });
 }

@@ -60,7 +60,6 @@
   <nav class="nav-bar" aria-label="News sections">
     <div class="container nav-inner">
       <button class="nav-btn active" data-cat="All">Home</button>
-      <button class="nav-btn" data-cat="News">News</button>
       <button class="nav-btn" data-cat="Politics">Politics</button>
       <button class="nav-btn" data-cat="Business">Business</button>
       <button class="nav-btn" data-cat="Technology">Technology</button>
@@ -88,7 +87,9 @@
 
     <section id="frontPage" class="front-grid" aria-label="Lead stories"></section>
 
-    <section class="section-block" aria-label="More stories">
+    <div id="homeSections"></div>
+
+    <section id="categorySection" class="section-block" style="display:none;" aria-label="Category stories">
       <div class="section-head">
         <h2 id="sectionTitle">Latest Stories &amp; Analysis</h2>
       </div>
