@@ -129,6 +129,18 @@ img { display: block; max-width: 100%; }
   border-bottom: 2px solid transparent; white-space: nowrap;
 }
 .nav-btn:hover, .nav-btn.active { color: var(--crimson); border-bottom-color: var(--crimson); }
+.sub-nav {
+  display: flex; align-items: center; gap: 8px; overflow-x: auto;
+  padding: 6px 0 10px; border-top: 1px solid var(--border);
+}
+.sub-btn {
+  background: var(--bg-alt); border: 1px solid var(--border); color: var(--muted);
+  font-size: 12px; font-weight: 600; padding: 4px 11px; border-radius: 999px;
+  cursor: pointer; white-space: nowrap;
+}
+.sub-btn:hover, .sub-btn.active {
+  background: var(--crimson); color: #ffffff; border-color: var(--crimson);
+}
 
 /* Breaking Ticker */
 .ticker-bar {

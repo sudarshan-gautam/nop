@@ -30,7 +30,40 @@ if (dateEl) {
 
 let allArticles = [];
 let activeCategory = 'All';
+let activeSubcategory = 'All';
 let query = '';
+
+const SUBCATEGORIES = {
+  Sport: ['Cricket', 'Football', 'Athletics', 'Volleyball'],
+  Technology: ['AI & Cloud', 'Fintech', 'Cybersecurity', 'Gadgets']
+};
+
+function renderSubNav() {
+  const subEl = document.getElementById('subNav');
+  if (!subEl) return;
+  const subs = SUBCATEGORIES[activeCategory];
+  if (!subs) {
+    subEl.style.display = 'none';
+    subEl.innerHTML = '';
+    return;
+  }
+  subEl.style.display = 'flex';
+  subEl.innerHTML = ['All', ...subs]
+    .map(
+      (s) =>
+        `<button class="sub-btn${activeSubcategory === s ? ' active' : ''}" data-sub="${s}">${
+          s === 'All' ? `All ${activeCategory}` : s
+        }</button>`
+    )
+    .join('');
+  subEl.querySelectorAll('[data-sub]').forEach((b) => {
+    b.onclick = () => {
+      activeSubcategory = b.dataset.sub;
+      renderSubNav();
+      renderNewsroom();
+    };
+  });
+}
 
 function renderNewsroom() {
   const frontEl = document.getElementById('frontPage');
@@ -41,11 +74,13 @@ function renderNewsroom() {
   const q = query.trim().toLowerCase();
   const filtered = allArticles.filter((a) => {
     if (activeCategory !== 'All' && a.category !== activeCategory) return false;
+    if (activeSubcategory !== 'All' && a.subcategory !== activeSubcategory) return false;
     if (
       q &&
       !a.title.toLowerCase().includes(q) &&
       !a.deck.toLowerCase().includes(q) &&
-      !a.category.toLowerCase().includes(q)
+      !a.category.toLowerCase().includes(q) &&
+      !(a.subcategory || '').toLowerCase().includes(q)
     ) {
       return false;
     }
@@ -98,14 +133,14 @@ function renderNewsroom() {
     titleEl.textContent = q ? `Search: "${query}"` : `${activeCategory} News`;
   }
 
-  const cardsToShow = rest.length > 0 ? rest : filtered;
+  const cardsToShow = showFront ? rest.slice(0, 12) : (rest.length > 0 ? rest : filtered);
   gridEl.innerHTML = cardsToShow
     .map(
       (a) => `
     <article class="story-card">
       <a href="articles/${a.slug}.html">
         <img src="${a.image}" alt="${a.title}" loading="lazy" />
-        <span class="cat-tag">${a.category}</span>
+        <span class="cat-tag">${a.category}${a.subcategory ? ` · ${a.subcategory}` : ''}</span>
         <h3>${a.title}</h3>
         <p>${a.deck}</p>
       </a>
@@ -125,7 +160,9 @@ if (searchInput) {
 document.querySelectorAll('[data-cat]').forEach((btn) => {
   btn.onclick = () => {
     activeCategory = btn.dataset.cat;
+    activeSubcategory = 'All';
     document.querySelectorAll('[data-cat]').forEach((b) => b.classList.toggle('active', b === btn));
+    renderSubNav();
     renderNewsroom();
   };
 });
