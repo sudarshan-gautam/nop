@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nepal Online Patrika (NOP) — Independent News from Nepal &amp; the World</title>
+  <meta name="description" content="Nepal Online Patrika (NOP) delivers independent, accurate English journalism covering Nepal, World Affairs, Business, Technology, Culture, and Opinion." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://nop.com.np/" />
+  <link rel="alternate" type="application/rss+xml" title="Nepal Online Patrika RSS" href="https://nop.com.np/rss.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Nepal Online Patrika" />
+  <meta property="og:title" content="Nepal Online Patrika (NOP) — News &amp; Analysis" />
+  <meta property="og:description" content="Independent English journalism covering Nepal, World, Business, Technology, and Culture." />
+  <meta property="og:url" content="https://nop.com.np/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "Nepal Online Patrika",
+    "alternateName": "NOP",
+    "url": "https://nop.com.np/",
+    "email": "contact@nop.com.np",
+    "publishingPrinciples": "https://nop.com.np/editorial-policy.html",
+    "foundingLocation": { "@type": "Place", "name": "Kathmandu, Nepal" }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span id="editionDate">Kathmandu · International Edition</span>
+      <div class="utility-links">
+        <a href="about.html">About</a>
+        <a href="editorial-policy.html">Editorial Policy</a>
+        <a href="contact.html">Contact</a>
+        <button id="themeToggle" class="theme-btn" type="button">Dark Mode</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">NOP</span>
+        <div>
+          <div class="brand-title">Nepal Online Patrika</div>
+          <div class="brand-edition">Independent Journalism · Kathmandu &amp; Global</div>
+        </div>
+      </a>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="Search Nepal, world, business, tech..." aria-label="Search articles" />
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" aria-label="News sections">
+    <div class="container nav-inner">
+      <button class="nav-btn active" data-cat="All">Top Stories</button>
+      <button class="nav-btn" data-cat="Nepal">Nepal</button>
+      <button class="nav-btn" data-cat="World">World</button>
+      <button class="nav-btn" data-cat="Business">Business</button>
+      <button class="nav-btn" data-cat="Technology">Technology</button>
+      <button class="nav-btn" data-cat="Culture">Culture</button>
+      <button class="nav-btn" data-cat="Opinion">Opinion</button>
+    </div>
+  </nav>
+
+  <div class="ticker-bar">
+    <div class="container ticker-inner">
+      <span class="ticker-label">Developing</span>
+      <a id="tickerLink" class="ticker-link" href="#frontPage">Loading latest dispatch...</a>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="ad-slot" aria-label="Advertisement">Advertisement · Top Leaderboard (AdSense Ready)</div>
+
+    <section id="frontPage" class="front-grid" aria-label="Lead stories"></section>
+
+    <section class="section-block" aria-label="More stories">
+      <div class="section-head">
+        <h2 id="sectionTitle">Latest Stories &amp; Analysis</h2>
+        <span style="font-size:12px;color:var(--muted);">Updated daily · English Edition</span>
+      </div>
+      <div id="storyGrid" class="story-grid"></div>
+    </section>
+
+    <div class="ad-slot" aria-label="Advertisement">Advertisement · In-Feed Banner (AdSense Ready)</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Nepal Online Patrika (NOP)</h4>
+        <p style="font-size:13.5px;color:#a1a1aa;margin:0;line-height:1.6;">
+          An independent English-language digital newsroom based in Kathmandu, committed to verified reporting, public-interest journalism, and clear analysis from Nepal and around the world.
+        </p>
+      </div>
+      <div>
+        <h4>Sections</h4>
+        <div class="footer-links">
+          <a href="index.html">Top Stories</a>
+          <a href="rss.xml">RSS Feed</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+      <div>
+        <h4>Organization &amp; Legal</h4>
+        <div class="footer-links">
+          <a href="about.html">About Us</a>
+          <a href="editorial-policy.html">Editorial Policy &amp; Fact-Checking</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Nepal Online Patrika (NOP) · nop.com.np</span>
+      <span>Editorial &amp; Press: contact@nop.com.np</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

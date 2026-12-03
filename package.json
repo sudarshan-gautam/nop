@@ -1,0 +1,11 @@
+{
+  "name": "nop-news-portal",
+  "version": "1.0.0",
+  "description": "Nepal Online Patrika (NOP) — Static News Portal & Local Newsroom CMS",
+  "scripts": {
+    "build": "node admin/build.js",
+    "start": "node admin/server.js"
+  },
+  "author": "Nepal Online Patrika",
+  "license": "MIT"
+}

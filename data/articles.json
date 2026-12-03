@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "nepal-clean-energy-grid-expansion-regional-power-trade",
+    "title": "Nepal Accelerates Clean Hydropower Grid Expansion as Regional Electricity Exports Reach New Milestone",
+    "deck": "Transmission upgrades across central and eastern corridors aim to stabilize dry-season supply while expanding cross-border clean energy trade.",
+    "category": "Nepal",
+    "author": "NOP Editorial Desk",
+    "authorRole": "Kathmandu Bureau",
+    "publishedAt": "2026-12-03",
+    "readTime": "4 min read",
+    "featured": true,
+    "breaking": true,
+    "image": "assets/articles/himalaya-hydropower.jpg",
+    "imageCaption": "Clean Himalayan river basins remain central to Nepal's renewable electricity generation.",
+    "body": [
+      "Nepal's electricity sector is entering a decisive infrastructure phase as engineers commission high-voltage transmission substations designed to carry surplus monsoon hydropower from mountain valleys to industrial hubs and regional export corridors.",
+      "Energy planners say the dual priority for 2026 and beyond is reducing transmission bottlenecks while expanding pumped-storage and reservoir projects that can balance winter dry-season demand without relying on imported fossil fuels.",
+      "Independent power producers across the Bagmati, Gandaki, and Koshi basins have steadily added capacity over the past three years, turning domestic grid reliability and cross-border power agreements into key drivers of foreign exchange earnings.",
+      "Economists note that pairing reliable clean electricity with domestic manufacturing, electric public transit, and data-center infrastructure could multiply the economic value of every megawatt generated inside the country."
+    ]
+  },
+  {
+    "slug": "kathmandu-valley-urban-mobility-digital-transit-reforms",
+    "title": "Kathmandu Valley Explores Integrated Electric Transit and Smarter Urban Corridors",
+    "deck": "Municipal planners and transport operators weigh unified digital ticketing, electric buses, and pedestrian-friendly intersections to ease daily congestion.",
+    "category": "Nepal",
+    "author": "Aarav Shrestha",
+    "authorRole": "Urban Affairs Correspondent",
+    "publishedAt": "2026-12-02",
+    "readTime": "5 min read",
+    "featured": false,
+    "breaking": false,
+    "image": "assets/articles/kathmandu-urban.jpg",
+    "imageCaption": "Kathmandu's rapid urban growth has renewed focus on cleaner, higher-capacity public transit.",
+    "body": [
+      "Across Kathmandu, Lalitpur, and Bhaktapur, daily commuters spend hours navigating crowded arterial roads where private two-wheelers and fragmented microbus routes compete for limited lane space.",
+      "Urban mobility specialists argue that meaningful relief depends less on widening roads and more on predictable high-capacity electric buses, unified QR transit cards, and dedicated signal priority at major Ring Road junctions.",
+      "Several local cooperatives have already introduced battery-electric fleets along core valley routes, reporting lower per-kilometer operating costs and noticeably quieter street corridors.",
+      "City officials say pilot pedestrian plazas and synchronized traffic signals planned for the coming year will test whether coordinated scheduling can cut peak-hour delays across the capital."
+    ]
+  },
+  {
+    "slug": "global-central-banks-navigate-steady-growth-inflation-outlook",
+    "title": "Global Markets Eye Steady Growth as Central Banks Signal Measured Policy Path",
+    "deck": "Investors across Asia, Europe, and North America weigh resilient services demand against cautious manufacturing and currency shifts.",
+    "category": "Business",
+    "author": "Priya Adhikari",
+    "authorRole": "Global Markets Editor",
+    "publishedAt": "2026-12-02",
+    "readTime": "4 min read",
+    "featured": false,
+    "breaking": true,
+    "image": "assets/articles/global-finance.jpg",
+    "imageCaption": "Global equity and bond desks remain focused on inflation prints and cross-border trade flows.",
+    "body": [
+      "Major financial centers opened the week on a measured footing as policymakers across North America, Europe, and Asia emphasized data-dependent interest rate decisions heading into the new quarter.",
+      "While global supply chains have largely normalized compared with earlier years, currency volatility and energy shipping costs continue to shape import bills for emerging economies across South Asia.",
+      "Analysts tracking regional trade note that stable remittance inflows, tourism recovery, and digital service exports have helped cushion external balances in several developing markets.",
+      "Institutional investors say disciplined fiscal planning and transparent capital markets remain essential to attracting long-term infrastructure financing."
+    ]
+  },
+  {
+    "slug": "digital-payments-qr-adoption-transforms-small-business-nepal",
+    "title": "How Instant QR Payments Are Reshaping Everyday Retail Across Nepal",
+    "deck": "From neighborhood grocers to intercity transport, interoperable mobile wallets have lowered cash-handling friction for millions of merchants.",
+    "category": "Technology",
+    "author": "NOP Tech Desk",
+    "authorRole": "Fintech & Digital Economy",
+    "publishedAt": "2026-12-01",
+    "readTime": "4 min read",
+    "featured": false,
+    "breaking": false,
+    "image": "assets/articles/digital-payments.jpg",
+    "imageCaption": "Smartphone QR transactions have become standard across both urban centers and district towns.",
+    "body": [
+      "Walk into a corner shop in Kathmandu, Pokhara, or Biratnagar today, and the checkout counter is almost certain to display a laminated QR standee alongside traditional cash registers.",
+      "Interoperable payment switches have allowed customers on any major banking app or digital wallet to settle bills in seconds, giving small shopkeepers instant digital ledgers and verifiable transaction histories.",
+      "Financial inclusion researchers point out that digital payment records also help micro-entrepreneurs qualify for formal working-capital credit without lengthy paperwork.",
+      "Cybersecurity experts, meanwhile, stress that public awareness around two-factor authentication and verified merchant links must grow alongside transaction volume."
+    ]
+  },
+  {
+    "slug": "ai-cloud-infrastructure-efficiency-enterprise-adoption",
+    "title": "Why Energy-Efficient AI Infrastructure Is Becoming Tech's Defining Challenge",
+    "deck": "Cloud providers and software teams are shifting focus from raw model size to faster inference, lower latency, and sustainable data centers.",
+    "category": "Technology",
+    "author": "NOP Tech Desk",
+    "authorRole": "Technology & Science",
+    "publishedAt": "2026-11-30",
+    "readTime": "5 min read",
+    "featured": false,
+    "breaking": false,
+    "image": "assets/articles/tech-ai-datacenter.jpg",
+    "imageCaption": "Modern data centers face growing pressure to balance compute speed with clean-energy efficiency.",
+    "body": [
+      "As artificial intelligence tools move from experimental demos into daily newsroom, healthcare, and software workflows, engineering teams are confronting a practical reality: compute cost and electricity consumption matter as much as accuracy.",
+      "Smaller, specialized models paired with smart caching and edge delivery are increasingly replacing oversized general-purpose deployments for routine business tasks.",
+      "Industry observers say regions with abundant renewable energy and cooler climates are attracting fresh interest as potential hubs for sustainable cloud computing.",
+      "For startups and publishers in South Asia, lighter web architectures and static-first delivery remain one of the most reliable ways to serve global audiences at near-zero infrastructure cost."
+    ]
+  },
+  {
+    "slug": "himalayan-sustainable-trekking-community-homestays-nepal",
+    "title": "Sustainable Trekking and Community Homestays Gain Momentum in the Himalayas",
+    "deck": "Local trail committees are investing in waste-free trekking routes, eco-lodges, and year-round cultural tourism experiences.",
+    "category": "Culture",
+    "author": "Sita Gurung",
+    "authorRole": "Travel & Heritage",
+    "publishedAt": "2026-11-29",
+    "readTime": "4 min read",
+    "featured": false,
+    "breaking": false,
+    "image": "assets/articles/himalayan-trekking.jpg",
+    "imageCaption": "Community-managed mountain trails aim to protect fragile alpine ecosystems while supporting local livelihoods.",
+    "body": [
+      "Beyond the peak autumn and spring climbing windows, mountain communities along Nepal's classic trekking circuits are promoting slower, conservation-minded travel that keeps tourism revenue inside local villages.",
+      "Solar-heated homestays, refillable water stations, and trail-stewardship programs have measurably reduced single-use plastic along several popular Annapurna and Langtang corridors.",
+      "Hospitality operators say international visitors increasingly look for authentic culinary traditions, local storytelling, and low-impact itineraries alongside dramatic mountain views.",
+      "Regional tourism boards hope improved trail safety data and digital booking transparency will encourage responsible year-round visits."
+    ]
+  },
+  {
+    "slug": "world-aviation-airports-upgrade-connectivity-south-asia",
+    "title": "Regional Aviation Upgrades Aim to Strengthen International Air Connectivity",
+    "deck": "New terminal systems and route partnerships focus on smoother passenger transfers and cargo capacity across South Asian hubs.",
+    "category": "World",
+    "author": "NOP World Desk",
+    "authorRole": "International Affairs",
+    "publishedAt": "2026-11-28",
+    "readTime": "3 min read",
+    "featured": false,
+    "breaking": false,
+    "image": "assets/articles/aviation-tourism.jpg",
+    "imageCaption": "Expanding air links remain vital for tourism, diaspora travel, and high-value exports.",
+    "body": [
+      "Airports across South Asia and the Gulf are upgrading baggage handling, automated immigration gates, and air-traffic coordination as international passenger demand continues to climb.",
+      "Aviation analysts note that reliable schedule performance and competitive transit connections directly influence both leisure tourism and time-sensitive agricultural and handicraft exports.",
+      "Industry bodies are also encouraging airlines to adopt modernized fleet planning and cleaner ground-support equipment to trim airport emissions."
+    ]
+  },
+  {
+    "slug": "preserving-living-heritage-patan-kathmandu-architecture",
+    "title": "Opinion: Why Preserving Living Heritage Strengthens Modern Cities",
+    "deck": "Restoring historic courtyards, woodcraft, and public water spouts offers lessons in climate resilience and civic identity.",
+    "category": "Opinion",
+    "author": "Dr. Ramesh Tuladhar",
+    "authorRole": "Contributing Columnist",
+    "publishedAt": "2026-11-27",
+    "readTime": "5 min read",
+    "featured": false,
+    "breaking": false,
+    "image": "assets/articles/kathmandu-heritage.jpg",
+    "imageCaption": "Traditional brick-and-timber architecture in Patan reflects centuries of community craftsmanship.",
+    "body": [
+      "In fast-growing cities across Asia, historic neighborhoods are often treated as fragile museum pieces — either cordoned off from daily life or replaced by concrete blocks.",
+      "Yet the traditional courtyards, carved timber facades, and stone hiti water systems of Kathmandu and Patan were designed for living communities, natural ventilation, and shared public gathering.",
+      "Recent neighborhood-led restorations demonstrate that traditional artisans and modern structural engineers can work side by side to make heritage buildings earthquake-resilient without erasing their character.",
+      "Investing in living heritage is not nostalgia; it is practical urban policy that anchors civic pride, supports skilled craftspeople, and sustains cultural tourism for generations."
+    ]
+  }
+]
