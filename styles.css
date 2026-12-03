@@ -367,7 +367,8 @@ img { display: block; max-width: 100%; }
   font-family: 'Times New Roman', Times, Georgia, serif;
   font-size: 19px; line-height: 1.22; margin: 0 0 7px; font-weight: 700;
 }
-.story-card p { font-size: 13.5px; color: var(--muted); margin: 0 0 8px; }
+.story-card p { font-size: 13.5px; color: var(--muted); margin: 0 0 8px; text-align: justify; text-justify: inter-word; }
+.bbc-lead p, .nyt-col p, .layout-sport-hero p, .dual-lead p, .compact-card p { text-align: justify; text-justify: inter-word; }
 
 /* Article Reader & Trust Pages */
 .article-wrap { width: min(1220px, 93vw); margin: 28px auto 48px; }
