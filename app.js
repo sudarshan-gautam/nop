@@ -222,12 +222,6 @@ if (document.getElementById('frontPage')) {
     .then((r) => r.json())
     .then((data) => {
       allArticles = data.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
-      const ticker = document.getElementById('tickerLink');
-      const breaking = allArticles.find((a) => a.breaking) || allArticles[0];
-      if (ticker && breaking) {
-        ticker.textContent = breaking.title;
-        ticker.href = `articles/${breaking.slug}.html`;
-      }
       const hashCat = decodeURIComponent((window.location.hash || '').replace(/^#/, ''));
       if (HOME_CATEGORIES.includes(hashCat)) {
         selectCategory(hashCat);
