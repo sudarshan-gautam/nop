@@ -142,7 +142,16 @@ function renderNewsroom() {
 
   if (showFront) {
     frontEl.style.display = 'block';
-    const topThree = allArticles.slice(0, 3);
+    const topThree = [];
+    const topCats = new Set();
+    for (const a of allArticles) {
+      if (!topCats.has(a.category)) {
+        topThree.push(a);
+        topCats.add(a.category);
+      }
+      if (topThree.length === 3) break;
+    }
+    const shownSlugs = new Set(topThree.map((a) => a.slug));
 
     frontEl.innerHTML = topThree
       .map((item, idx) => {
@@ -162,7 +171,13 @@ function renderNewsroom() {
     if (catSecEl) catSecEl.style.display = 'none';
     if (homeSecEl) {
       homeSecEl.style.display = 'block';
-      const byCat = (cat, n = 4) => allArticles.filter((a) => a.category === cat).slice(0, n);
+      const byCat = (cat, n = 4) => {
+        const picked = allArticles
+          .filter((a) => a.category === cat && !shownSlugs.has(a.slug))
+          .slice(0, n);
+        picked.forEach((a) => shownSlugs.add(a.slug));
+        return picked;
+      };
       const secHead = (cat) => `
         <div class="section-head">
           <h2>${cat}</h2>
