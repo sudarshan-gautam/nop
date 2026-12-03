@@ -76,7 +76,6 @@ function renderNewsroom() {
           <span class="cat-tag">${lead.category}</span>
           <h1>${lead.title}</h1>
           <p class="lead-deck">${lead.deck}</p>
-          <div class="byline">${lead.author} · ${String(lead.publishedAt).slice(0, 10)}</div>
         </a>
       </article>
       <div class="side-stack">
@@ -87,7 +86,6 @@ function renderNewsroom() {
             <div>
               <span class="cat-tag">${s.category}</span>
               <h4>${s.title}</h4>
-              <div class="byline">${String(s.publishedAt).slice(0, 10)}</div>
             </div>
             <img src="${s.image}" alt="${s.title}" loading="lazy" />
           </a>`
@@ -110,7 +108,6 @@ function renderNewsroom() {
         <span class="cat-tag">${a.category}</span>
         <h3>${a.title}</h3>
         <p>${a.deck}</p>
-        <div class="byline">${a.author} · ${String(a.publishedAt).slice(0, 10)}</div>
       </a>
     </article>`
     )
