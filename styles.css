@@ -379,23 +379,24 @@ img { display: block; max-width: 100%; }
   font-size: 19px; line-height: 1.72; margin: 0 0 18px;
 }
 .inline-related {
-  margin: 22px 0; padding: 14px 18px;
-  background: var(--bg-alt); border-left: 3px solid var(--crimson);
+  margin: 18px 0; padding: 4px 0 4px 14px;
+  background: transparent; border: none;
 }
 .inline-related-list {
   list-style: none; margin: 0; padding: 0;
-  display: flex; flex-direction: column; gap: 10px;
+  display: flex; flex-direction: column; gap: 8px;
 }
 .inline-related-link {
   display: inline-flex; align-items: flex-start; gap: 8px;
-  color: var(--crimson); font-weight: 600; font-size: 16px; line-height: 1.4;
+  color: var(--text); font-family: 'Newsreader', Georgia, serif;
+  font-weight: 500; font-size: 18.5px; line-height: 1.5;
   text-decoration: none;
 }
 .inline-related-link:hover {
-  color: var(--crimson-dark); text-decoration: none;
+  color: var(--crimson); text-decoration: none;
 }
 .inline-related-arrow {
-  flex-shrink: 0; font-weight: 800; color: var(--crimson);
+  flex-shrink: 0; font-weight: 700; color: var(--text);
 }
 .prose-page h1 {
   font-family: 'Newsreader', Georgia, serif; font-size: 34px; margin: 0 0 14px;
