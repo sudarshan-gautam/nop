@@ -62,10 +62,41 @@ img { display: block; max-width: 100%; }
   gap: 16px; padding: 18px 0 14px; flex-wrap: wrap;
 }
 .brand { display: flex; align-items: center; gap: 10px; }
+.nop-logo {
+  display: inline-flex; align-items: center; gap: 6px;
+  line-height: 1; user-select: none;
+}
+.nop-tiles { display: inline-flex; gap: 3px; }
+.nop-tiles span {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px;
+  background: #0b4a9f; color: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 800; font-size: 18px; border-radius: 2px;
+}
+.nop-online {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500; font-size: 26px; letter-spacing: 0.02em; color: var(--text); margin-left: 2px;
+}
+.nop-sep {
+  font-weight: 300; font-size: 28px; color: var(--text); opacity: 0.55; margin: 0 2px;
+}
+.nop-patrika {
+  font-weight: 700; font-size: 26px; color: var(--text);
+}
+.site-footer .nop-logo { justify-content: center; margin-bottom: 14px; }
+.site-footer .nop-tiles span { width: 24px; height: 24px; font-size: 14px; background: #1659b5; }
+.site-footer .nop-online,
+.site-footer .nop-patrika,
+.site-footer .nop-sep { color: #ffffff; font-size: 21px; }
 .nop-wordmark { height: 42px; width: auto; object-fit: contain; }
 .dark-only { display: none; }
 [data-theme="dark"] .light-only { display: none; }
 [data-theme="dark"] .dark-only { display: block; }
+@media (max-width: 600px) {
+  .nop-tiles span { width: 22px; height: 22px; font-size: 14px; }
+  .nop-online, .nop-patrika, .nop-sep { font-size: 19px; }
+}
 .brand-badge {
   background: var(--crimson); color: #fff; font-weight: 800;
   font-size: 15px; letter-spacing: 0.08em; padding: 4px 9px;
