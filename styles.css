@@ -241,11 +241,11 @@ img { display: block; max-width: 100%; }
 }
 .load-more-btn {
   display: block; width: 100%;
-  background: var(--crimson); color: #ffffff; border: none;
+  background: transparent; color: var(--crimson); border: 1px solid var(--crimson);
   border-radius: 4px; padding: 12px 24px; font-size: 14px; font-weight: 700;
-  cursor: pointer; letter-spacing: 0.02em; transition: background 0.15s;
+  cursor: pointer; letter-spacing: 0.02em; transition: background 0.15s, color 0.15s;
 }
-.load-more-btn:hover { background: var(--crimson-dark); }
+.load-more-btn:hover { background: var(--crimson); color: #ffffff; }
 
 /* Varied BBC / CNN / NYTimes Section Layouts */
 .layout-bbc-feature {
