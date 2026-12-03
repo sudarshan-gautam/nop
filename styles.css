@@ -61,7 +61,11 @@ img { display: block; max-width: 100%; }
   display: flex; align-items: center; justify-content: space-between;
   gap: 16px; padding: 18px 0 14px; flex-wrap: wrap;
 }
-.brand { display: flex; align-items: baseline; gap: 10px; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.nop-wordmark { height: 42px; width: auto; object-fit: contain; }
+.dark-only { display: none; }
+[data-theme="dark"] .light-only { display: none; }
+[data-theme="dark"] .dark-only { display: block; }
 .brand-badge {
   background: var(--crimson); color: #fff; font-weight: 800;
   font-size: 15px; letter-spacing: 0.08em; padding: 4px 9px;
