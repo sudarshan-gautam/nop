@@ -76,7 +76,7 @@ function renderNewsroom() {
           <span class="cat-tag">${lead.category}</span>
           <h1>${lead.title}</h1>
           <p class="lead-deck">${lead.deck}</p>
-          <div class="byline">By ${lead.author} · ${lead.publishedAt} · ${lead.readTime}</div>
+          <div class="byline">${lead.author} · ${lead.publishedAt} · ${lead.readTime}</div>
         </a>
       </article>
       <div class="side-stack">
