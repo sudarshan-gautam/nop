@@ -365,11 +365,24 @@ function renderNewsroom() {
 }
 
 const loadMoreBtn = document.getElementById('loadMoreBtn');
+const loadMoreWrapEl = document.getElementById('loadMoreWrap');
 if (loadMoreBtn) {
   loadMoreBtn.onclick = () => {
     catVisibleCount += 8;
     renderNewsroom();
   };
+}
+if (loadMoreWrapEl && 'IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (entries.some((e) => e.isIntersecting) && loadMoreWrapEl.style.display !== 'none') {
+        catVisibleCount += 8;
+        renderNewsroom();
+      }
+    },
+    { rootMargin: '250px' }
+  );
+  observer.observe(loadMoreWrapEl);
 }
 
 const searchInput = document.getElementById('searchInput');
