@@ -31,7 +31,7 @@ if (dateEl) {
 let allArticles = [];
 let activeCategory = 'All';
 let activeSubcategory = 'All';
-let catVisibleCount = 6;
+let catVisibleCount = 8;
 let query = '';
 
 const SUBCATEGORIES = {
@@ -60,7 +60,7 @@ function renderSubNav() {
   subEl.querySelectorAll('[data-sub]').forEach((b) => {
     b.onclick = () => {
       activeSubcategory = b.dataset.sub;
-      catVisibleCount = 6;
+      catVisibleCount = 8;
       renderSubNav();
       renderNewsroom();
     };
@@ -96,7 +96,7 @@ function cardHtml(a) {
 function selectCategory(cat, scrollToTop = false) {
   activeCategory = cat;
   activeSubcategory = 'All';
-  catVisibleCount = 6;
+  catVisibleCount = 8;
   document.querySelectorAll('[data-cat]').forEach((b) => b.classList.toggle('active', b.dataset.cat === cat));
   if (cat === 'All') {
     history.replaceState(null, '', window.location.pathname);
@@ -367,7 +367,7 @@ function renderNewsroom() {
 const loadMoreBtn = document.getElementById('loadMoreBtn');
 if (loadMoreBtn) {
   loadMoreBtn.onclick = () => {
-    catVisibleCount += 6;
+    catVisibleCount += 8;
     renderNewsroom();
   };
 }
@@ -376,7 +376,7 @@ const searchInput = document.getElementById('searchInput');
 if (searchInput) {
   searchInput.oninput = (e) => {
     query = e.target.value;
-    catVisibleCount = 6;
+    catVisibleCount = 8;
     renderNewsroom();
   };
 }
