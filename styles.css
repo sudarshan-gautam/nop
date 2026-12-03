@@ -161,10 +161,33 @@ img { display: block; max-width: 100%; }
   color: var(--muted); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
 }
 
-/* Front Page Grid (NYT / BBC Style) */
-.front-grid {
-  display: grid; grid-template-columns: 1.55fr 1fr; gap: 28px;
-  padding: 24px 0 28px; border-bottom: 1px solid var(--border);
+/* Front Page Top 3 Large Centered Stories */
+.front-trio {
+  display: block; padding: 8px 0 4px;
+}
+.trio-story {
+  display: block; text-align: center;
+  padding: 28px 0; border-bottom: 1px solid var(--border);
+}
+.trio-badge {
+  display: inline-block; background: var(--crimson); color: #ffffff;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 4px 12px; border-radius: 3px; margin-bottom: 12px;
+}
+.trio-story h1,
+.trio-story h2 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: clamp(28px, 4vw, 46px); line-height: 1.14; font-weight: 700;
+  max-width: 940px; margin: 0 auto 18px; color: var(--text);
+}
+.trio-story:hover h1,
+.trio-story:hover h2 { color: var(--crimson); }
+.trio-story img {
+  width: min(980px, 100%); aspect-ratio: 16 / 9; object-fit: cover;
+  margin: 0 auto 16px; border-radius: 4px;
+}
+.trio-deck {
+  max-width: 820px; margin: 0 auto; font-size: 16.5px; line-height: 1.55; color: var(--muted);
 }
 .lead-card img {
   width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 14px;

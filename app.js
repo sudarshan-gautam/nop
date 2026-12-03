@@ -141,33 +141,23 @@ function renderNewsroom() {
   const showFront = activeCategory === 'All' && !q && filtered.length >= 4;
 
   if (showFront) {
-    frontEl.style.display = 'grid';
-    const lead = filtered.find((a) => a.featured) || filtered[0];
-    const side = filtered.filter((a) => a.slug !== lead.slug).slice(0, 4);
+    frontEl.style.display = 'block';
+    const topThree = allArticles.slice(0, 3);
 
-    frontEl.innerHTML = `
-      <article class="lead-card">
-        <a href="articles/${lead.slug}.html">
-          <img src="${lead.image}" alt="${lead.title}" />
-          <span class="cat-tag">${lead.category}</span>
-          <h1>${lead.title}</h1>
-          <p class="lead-deck">${lead.deck}</p>
+    frontEl.innerHTML = topThree
+      .map((item, idx) => {
+        const Heading = idx === 0 ? 'h1' : 'h2';
+        return `
+      <article class="trio-story">
+        <a href="articles/${item.slug}.html">
+          <span class="trio-badge">${item.category}${item.subcategory ? ` · ${item.subcategory}` : ''}</span>
+          <${Heading}>${item.title}</${Heading}>
+          <img src="${item.image}" alt="${item.title}" ${idx > 0 ? 'loading="lazy"' : ''} />
+          <p class="trio-deck">${item.deck}</p>
         </a>
-      </article>
-      <div class="side-stack">
-        ${side
-          .map(
-            (s) => `
-          <a class="side-item" href="articles/${s.slug}.html">
-            <div>
-              <span class="cat-tag">${s.category}</span>
-              <h4>${s.title}</h4>
-            </div>
-            <img src="${s.image}" alt="${s.title}" loading="lazy" />
-          </a>`
-          )
-          .join('')}
-      </div>`;
+      </article>`;
+      })
+      .join('');
 
     if (catSecEl) catSecEl.style.display = 'none';
     if (homeSecEl) {
