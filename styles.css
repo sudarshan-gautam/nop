@@ -213,6 +213,118 @@ img { display: block; max-width: 100%; }
 .read-more-btn:hover {
   background: var(--crimson); color: #ffffff;
 }
+
+/* Varied BBC / CNN / NYTimes Section Layouts */
+.layout-bbc-feature {
+  display: grid; grid-template-columns: 1.35fr 1fr; gap: 24px;
+}
+.bbc-lead img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 12px; }
+.bbc-lead h3 {
+  font-family: 'Newsreader', Georgia, serif; font-size: 26px; line-height: 1.15; margin: 0 0 8px;
+}
+.bbc-lead p { font-size: 14.5px; color: var(--muted); margin: 0; }
+.bbc-lead:hover h3 { color: var(--crimson); }
+.bbc-side-list {
+  display: flex; flex-direction: column; gap: 14px;
+  border-left: 1px solid var(--border); padding-left: 22px;
+}
+.bbc-side-row {
+  display: grid; grid-template-columns: 1fr 110px; gap: 12px; align-items: start;
+  padding-bottom: 14px; border-bottom: 1px solid var(--border);
+}
+.bbc-side-row:last-child { border-bottom: none; padding-bottom: 0; }
+.bbc-side-row img { width: 110px; height: 74px; object-fit: cover; }
+.bbc-side-row h4 {
+  font-family: 'Newsreader', Georgia, serif; font-size: 16.5px; line-height: 1.24; margin: 0;
+}
+.bbc-side-row:hover h4 { color: var(--crimson); }
+
+.layout-nyt-columns {
+  display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0;
+}
+.nyt-col { padding: 0 20px; border-right: 1px solid var(--border); }
+.nyt-col:first-child { padding-left: 0; }
+.nyt-col:last-child { padding-right: 0; border-right: none; }
+.nyt-col img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 10px; }
+.nyt-col h3 {
+  font-family: 'Newsreader', Georgia, serif; font-size: 19.5px; line-height: 1.2; margin: 0 0 8px;
+}
+.nyt-col p { font-size: 13.5px; color: var(--muted); margin: 0; }
+.nyt-col a:hover h3, .nyt-brief:hover h4 { color: var(--crimson); }
+.nyt-brief { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border); display: block; }
+.nyt-brief:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.nyt-brief h4 {
+  font-family: 'Newsreader', Georgia, serif; font-size: 17px; line-height: 1.24; margin: 0 0 6px;
+}
+
+.section-dark-band {
+  background: #0a2540; color: #f8fafc;
+  padding: 28px 24px; margin: 18px 0; border-radius: 4px;
+}
+.section-dark-band .section-head { border-top-color: #3b82f6; }
+.section-dark-band .section-head h2 { color: #ffffff; }
+.section-dark-band .read-more-btn { color: #93c5fd; border-color: #3b82f6; }
+.section-dark-band .read-more-btn:hover { background: #3b82f6; color: #ffffff; }
+.section-dark-band .cat-tag { color: #93c5fd; }
+.section-dark-band .story-card h3 { color: #ffffff; }
+.section-dark-band .story-card:hover h3 { color: #93c5fd; }
+.section-dark-band .story-card p { color: #cbd5e1; }
+
+.layout-sport-hero {
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 22px; align-items: center;
+  padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid var(--border);
+}
+.layout-sport-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.layout-sport-hero h3 {
+  font-family: 'Newsreader', Georgia, serif; font-size: 27px; line-height: 1.15; margin: 0 0 10px;
+}
+.layout-sport-hero p { font-size: 14.5px; color: var(--muted); margin: 0; }
+.layout-sport-hero:hover h3 { color: var(--crimson); }
+.layout-3col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+
+.layout-dual-pair {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
+  padding: 26px 0; border-bottom: 1px solid var(--border);
+}
+.dual-col .section-head { margin-bottom: 14px; }
+.dual-lead { display: block; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border); }
+.dual-lead img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 10px; }
+.dual-lead h3 {
+  font-family: 'Newsreader', Georgia, serif; font-size: 21px; line-height: 1.2; margin: 0 0 6px;
+}
+.dual-lead p { font-size: 13.5px; color: var(--muted); margin: 0; }
+.dual-list-item {
+  display: block; padding: 10px 0; border-bottom: 1px solid var(--border);
+}
+.dual-list-item:last-child { border-bottom: none; padding-bottom: 0; }
+.dual-list-item h4 {
+  font-family: 'Newsreader', Georgia, serif; font-size: 16.5px; line-height: 1.25; margin: 0;
+}
+.dual-lead:hover h3, .dual-list-item:hover h4 { color: var(--crimson); }
+
+.layout-compact-2x2 {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 18px 24px;
+}
+.compact-card {
+  display: grid; grid-template-columns: 130px 1fr; gap: 14px; align-items: start;
+  padding-bottom: 14px; border-bottom: 1px solid var(--border);
+}
+.compact-card img { width: 130px; height: 86px; object-fit: cover; }
+.compact-card h3 {
+  font-family: 'Newsreader', Georgia, serif; font-size: 17px; line-height: 1.24; margin: 0 0 5px;
+}
+.compact-card p { font-size: 13px; color: var(--muted); margin: 0; }
+.compact-card:hover h3 { color: var(--crimson); }
+
+@media (max-width: 900px) {
+  .layout-bbc-feature, .layout-nyt-columns, .layout-sport-hero,
+  .layout-3col, .layout-dual-pair, .layout-compact-2x2 {
+    grid-template-columns: 1fr;
+  }
+  .bbc-side-list { border-left: none; padding-left: 0; border-top: 1px solid var(--border); padding-top: 14px; }
+  .nyt-col { padding: 14px 0; border-right: none; border-bottom: 1px solid var(--border); }
+  .nyt-col:last-child { border-bottom: none; }
+}
 .story-grid {
   display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px;
 }

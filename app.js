@@ -172,20 +172,167 @@ function renderNewsroom() {
     if (catSecEl) catSecEl.style.display = 'none';
     if (homeSecEl) {
       homeSecEl.style.display = 'block';
-      homeSecEl.innerHTML = HOME_CATEGORIES.map((cat) => {
-        const items = allArticles.filter((a) => a.category === cat).slice(0, 4);
-        if (items.length === 0) return '';
+      const byCat = (cat, n = 4) => allArticles.filter((a) => a.category === cat).slice(0, n);
+      const secHead = (cat) => `
+        <div class="section-head">
+          <h2>${cat}</h2>
+          <button class="read-more-btn" type="button" data-go-cat="${cat}">Read More →</button>
+        </div>`;
+
+      const pol = byCat('Politics', 4);
+      const bus = byCat('Business', 4);
+      const tech = byCat('Technology', 4);
+      const sci = byCat('Science', 4);
+      const spt = byCat('Sport', 4);
+      const hlt = byCat('Health', 4);
+      const edu = byCat('Education', 4);
+      const wth = byCat('Weather', 4);
+      const ent = byCat('Entertainment', 4);
+      const opn = byCat('Opinion', 4);
+      const blg = byCat('Blogs', 4);
+
+      const dualCol = (cat, items) => {
+        if (!items.length) return '';
+        const [first, ...rest] = items;
         return `
-          <section class="section-block" aria-label="${cat}">
-            <div class="section-head">
-              <h2>${cat}</h2>
-              <button class="read-more-btn" type="button" data-go-cat="${cat}">Read More →</button>
+          <div class="dual-col">
+            ${secHead(cat)}
+            <a class="dual-lead" href="articles/${first.slug}.html">
+              <img src="${first.image}" alt="${first.title}" loading="lazy" />
+              <h3>${first.title}</h3>
+              <p>${first.deck}</p>
+            </a>
+            ${rest
+              .map(
+                (r) => `
+              <a class="dual-list-item" href="articles/${r.slug}.html">
+                <h4>${r.title}</h4>
+              </a>`
+              )
+              .join('')}
+          </div>`;
+      };
+
+      homeSecEl.innerHTML = `
+        <section class="section-block" aria-label="Politics">
+          ${secHead('Politics')}
+          <div class="layout-bbc-feature">
+            <a class="bbc-lead" href="articles/${pol[0].slug}.html">
+              <img src="${pol[0].image}" alt="${pol[0].title}" loading="lazy" />
+              <h3>${pol[0].title}</h3>
+              <p>${pol[0].deck}</p>
+            </a>
+            <div class="bbc-side-list">
+              ${pol
+                .slice(1)
+                .map(
+                  (p) => `
+                <a class="bbc-side-row" href="articles/${p.slug}.html">
+                  <h4>${p.title}</h4>
+                  <img src="${p.image}" alt="${p.title}" loading="lazy" />
+                </a>`
+                )
+                .join('')}
             </div>
-            <div class="story-grid">
-              ${items.map(cardHtml).join('')}
+          </div>
+        </section>
+
+        <section class="section-block" aria-label="Business">
+          ${secHead('Business')}
+          <div class="layout-nyt-columns">
+            <div class="nyt-col">
+              <a href="articles/${bus[0].slug}.html">
+                <img src="${bus[0].image}" alt="${bus[0].title}" loading="lazy" />
+                <h3>${bus[0].title}</h3>
+                <p>${bus[0].deck}</p>
+              </a>
             </div>
-          </section>`;
-      }).join('');
+            <div class="nyt-col">
+              <a href="articles/${bus[1].slug}.html">
+                <img src="${bus[1].image}" alt="${bus[1].title}" loading="lazy" />
+                <h3>${bus[1].title}</h3>
+                <p>${bus[1].deck}</p>
+              </a>
+            </div>
+            <div class="nyt-col">
+              ${bus
+                .slice(2, 4)
+                .map(
+                  (b) => `
+                <a class="nyt-brief" href="articles/${b.slug}.html">
+                  <h4>${b.title}</h4>
+                  <p>${b.deck}</p>
+                </a>`
+                )
+                .join('')}
+            </div>
+          </div>
+        </section>
+
+        <section class="section-dark-band" aria-label="Technology">
+          ${secHead('Technology')}
+          <div class="story-grid">
+            ${tech.map(cardHtml).join('')}
+          </div>
+        </section>
+
+        <section class="section-block" aria-label="Sport">
+          ${secHead('Sport')}
+          <a class="layout-sport-hero" href="articles/${spt[0].slug}.html">
+            <img src="${spt[0].image}" alt="${spt[0].title}" loading="lazy" />
+            <div>
+              <span class="cat-tag">${spt[0].subcategory || 'Sport'}</span>
+              <h3>${spt[0].title}</h3>
+              <p>${spt[0].deck}</p>
+            </div>
+          </a>
+          <div class="layout-3col">
+            ${spt.slice(1).map(cardHtml).join('')}
+          </div>
+        </section>
+
+        <section class="layout-dual-pair" aria-label="Health and Education">
+          ${dualCol('Health', hlt)}
+          ${dualCol('Education', edu)}
+        </section>
+
+        <section class="section-block" aria-label="Science">
+          ${secHead('Science')}
+          <div class="story-grid">
+            ${sci.map(cardHtml).join('')}
+          </div>
+        </section>
+
+        <section class="section-block" aria-label="Weather">
+          ${secHead('Weather')}
+          <div class="layout-compact-2x2">
+            ${wth
+              .map(
+                (w) => `
+              <a class="compact-card" href="articles/${w.slug}.html">
+                <img src="${w.image}" alt="${w.title}" loading="lazy" />
+                <div>
+                  <h3>${w.title}</h3>
+                  <p>${w.deck}</p>
+                </div>
+              </a>`
+              )
+              .join('')}
+          </div>
+        </section>
+
+        <section class="section-dark-band" aria-label="Entertainment">
+          ${secHead('Entertainment')}
+          <div class="story-grid">
+            ${ent.map(cardHtml).join('')}
+          </div>
+        </section>
+
+        <section class="layout-dual-pair" aria-label="Opinion and Blogs">
+          ${dualCol('Opinion', opn)}
+          ${dualCol('Blogs', blg)}
+        </section>
+      `;
 
       homeSecEl.querySelectorAll('[data-go-cat]').forEach((btn) => {
         btn.onclick = () => selectCategory(btn.dataset.goCat, true);
