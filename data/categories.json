@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Politics",
+    "slug": "politics",
+    "subcategories": [],
+    "seoTitle": "Politics News — Nepal Parliament, Government & Policy | Nepal Online Patrika",
+    "seoDescription": "Latest Nepal politics news, parliamentary updates, federalism, governance, and policy analysis from Kathmandu.",
+    "keywords": "Nepal politics, Kathmandu government, parliament Nepal, Nepal policy, Nepal Online Patrika"
+  },
+  {
+    "name": "Business",
+    "slug": "business",
+    "subcategories": [],
+    "seoTitle": "Business & Economy News — Markets, Banking & Trade | Nepal Online Patrika",
+    "seoDescription": "Business, banking, hydropower investment, remittances, trade, and economic news from Nepal and South Asia.",
+    "keywords": "Nepal business, Nepal economy, banking Nepal, hydropower investment, Nepal Online Patrika"
+  },
+  {
+    "name": "Technology",
+    "slug": "technology",
+    "subcategories": ["AI & Cloud", "Fintech", "Cybersecurity", "Gadgets"],
+    "seoTitle": "Technology News — AI, Fintech, Cybersecurity & Gadgets | Nepal Online Patrika",
+    "seoDescription": "Technology reporting covering AI, cloud infrastructure, digital payments, fintech, cybersecurity, and gadgets in Nepal.",
+    "keywords": "Nepal technology, fintech Nepal, AI Nepal, cybersecurity, digital payments, Nepal Online Patrika"
+  },
+  {
+    "name": "Science",
+    "slug": "science",
+    "subcategories": [],
+    "seoTitle": "Science & Research — Climate, Ecology & Innovation | Nepal Online Patrika",
+    "seoDescription": "Science news covering Himalayan glaciology, biodiversity, clean energy research, astronomy, and environmental studies.",
+    "keywords": "Nepal science, Himalayan climate research, biodiversity Nepal, Nepal Online Patrika"
+  },
+  {
+    "name": "Sport",
+    "slug": "sport",
+    "subcategories": ["Cricket", "Football", "Athletics", "Volleyball"],
+    "seoTitle": "Sport News — Cricket, Football, Athletics & Volleyball | Nepal Online Patrika",
+    "seoDescription": "Latest sports news from Nepal including national cricket, A-Division football, mountain athletics, and volleyball leagues.",
+    "keywords": "Nepal sport, Nepal cricket, Nepal football, athletics Nepal, volleyball, Nepal Online Patrika"
+  },
+  {
+    "name": "Health",
+    "slug": "health",
+    "subcategories": [],
+    "seoTitle": "Health News — Public Health, Hospitals & Wellness | Nepal Online Patrika",
+    "seoDescription": "Health reporting on telemedicine, public health campaigns, nutrition, maternal care, and medical innovation in Nepal.",
+    "keywords": "Nepal health, public health Nepal, hospitals Kathmandu, telemedicine, Nepal Online Patrika"
+  },
+  {
+    "name": "Education",
+    "slug": "education",
+    "subcategories": [],
+    "seoTitle": "Education News — Universities, Schools & STEM | Nepal Online Patrika",
+    "seoDescription": "Education news covering Nepali universities, smart classrooms, scholarships, vocational training, and STEM programs.",
+    "keywords": "Nepal education, universities Nepal, scholarships Nepal, STEM education, Nepal Online Patrika"
+  },
+  {
+    "name": "Weather",
+    "slug": "weather",
+    "subcategories": [],
+    "seoTitle": "Weather News — Forecasts, Monsoon & Himalayan Advisories | Nepal Online Patrika",
+    "seoDescription": "Weather bulletins, monsoon updates, Kathmandu valley forecasts, Terai fog alerts, and Himalayan trekking advisories.",
+    "keywords": "Nepal weather, Kathmandu forecast, monsoon Nepal, Himalayan weather, Nepal Online Patrika"
+  },
+  {
+    "name": "Entertainment",
+    "slug": "entertainment",
+    "subcategories": [],
+    "seoTitle": "Entertainment & Culture — Cinema, Music, Arts & Heritage | Nepal Online Patrika",
+    "seoDescription": "Nepali cinema, music, literature festivals, theater, arts, and cultural heritage coverage.",
+    "keywords": "Nepal entertainment, Nepali cinema, Kathmandu music, culture heritage, Nepal Online Patrika"
+  },
+  {
+    "name": "Opinion",
+    "slug": "opinion",
+    "subcategories": [],
+    "seoTitle": "Opinion & Commentary — Policy, Society & Ideas | Nepal Online Patrika",
+    "seoDescription": "Independent opinion columns and editorial commentary on governance, transit, energy, tourism, and society in Nepal.",
+    "keywords": "Nepal opinion, editorial commentary, Nepal policy ideas, Nepal Online Patrika"
+  },
+  {
+    "name": "Blogs",
+    "slug": "blogs",
+    "subcategories": [],
+    "seoTitle": "Blogs & Features — Travel, Culture & Everyday Stories | Nepal Online Patrika",
+    "seoDescription": "Personal essays, travel notes, photography journals, and everyday life stories from across Nepal.",
+    "keywords": "Nepal blogs, Kathmandu stories, Nepal travel essays, Nepal Online Patrika"
+  }
+]

@@ -181,10 +181,11 @@ function renderNewsroom() {
         picked.forEach((a) => shownSlugs.add(a.slug));
         return picked;
       };
+      const catSlug = (cat) => cat.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
       const secHead = (cat) => `
         <div class="section-head">
-          <h2>${cat}</h2>
-          <button class="read-more-btn" type="button" data-go-cat="${cat}">Read More →</button>
+          <h2><a href="category/${catSlug(cat)}.html">${cat}</a></h2>
+          <a class="read-more-btn" href="category/${catSlug(cat)}.html">Read More →</a>
         </div>`;
 
       const pol = byCat('Politics', 4);
