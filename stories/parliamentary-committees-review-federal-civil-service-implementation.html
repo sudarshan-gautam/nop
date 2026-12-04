@@ -20,8 +20,8 @@
     .progress-row { position: absolute; top: 12px; left: 12px; right: 12px; display: flex; gap: 4px; z-index: 10; }
     .prog-seg { flex: 1; height: 3px; background: rgba(255,255,255,0.3); border-radius: 2px; overflow: hidden; }
     .prog-seg.done { background: #ffffff; }
-    .story-top { position: absolute; top: 24px; left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: center; z-index: 10; }
-    .story-cat { background: #0b4a9f; padding: 3px 9px; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+    .story-top { position: absolute; top: 24px; left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: center; z-index: 12; }
+    .story-cat { background: #0b4a9f; padding: 3px 9px; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
     .close-btn { background: rgba(0,0,0,0.45); color: #fff; border: 1px solid rgba(255,255,255,0.3); border-radius: 50%; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; }
     .slide-img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .slide-grad { position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,34,71,0.95) 0%, rgba(7,34,71,0.35) 55%, rgba(0,0,0,0.35) 100%); }
@@ -29,41 +29,124 @@
     .slide-body h1 { font-size: 26px; margin: 0 0 8px; line-height: 1.2; }
     .slide-body p { font-size: 16px; color: #dbeafe; margin: 0 0 14px; line-height: 1.45; }
     .read-full { display: inline-block; background: #0b4a9f; color: #fff; text-decoration: none; padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 700; }
-    .tap-zone { position: absolute; top: 64px; bottom: 140px; width: 45%; z-index: 9; cursor: pointer; }
+    .tap-zone { position: absolute; top: 64px; bottom: 140px; width: 45%; z-index: 11; cursor: pointer; }
     .tap-left { left: 0; }
     .tap-right { right: 0; }
+    .viewer-ad-overlay { position: absolute; inset: 0; z-index: 10; background: #e8eff8; color: #0f172a; display: none; flex-direction: column; align-items: center; justify-content: center; padding: 28px; text-align: center; }
+    .viewer-ad-overlay.active { display: flex; }
+    .viewer-ad-card { background: #ffffff; border: 1px dashed #93c5fd; border-radius: 12px; padding: 28px 20px; width: 100%; max-width: 340px; box-shadow: 0 6px 20px rgba(11,74,159,0.12); }
+    .viewer-ad-card img { max-width: 100%; border-radius: 8px; }
+    .viewer-ad-badge { display: inline-block; background: #dbeafe; color: #0b4a9f; font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 10px; }
+    .viewer-ad-hint { position: absolute; bottom: 24px; left: 0; right: 0; text-align: center; font-size: 12px; color: #475569; z-index: 12; pointer-events: none; }
   </style>
 </head>
 <body>
   <div class="story-player">
     <div id="progRow" class="progress-row"></div>
     <div class="story-top">
-      <span class="story-cat">Politics</span>
+      <span id="storyCat" class="story-cat">Politics</span>
       <a class="close-btn" href="../index.html" aria-label="Close Story">✕</a>
     </div>
     <img id="slideImg" class="slide-img" src="../assets/articles/kathmandu-urban.jpg" alt="Parliamentary Committees Review Federal Civil Service Implementation" />
     <div class="slide-grad"></div>
-    <div class="tap-zone tap-left" id="prevZone"></div>
-    <div class="tap-zone tap-right" id="nextZone"></div>
-    <div class="slide-body">
+    <div id="viewerAdOverlay" class="viewer-ad-overlay"></div>
+    <div class="tap-zone tap-left" id="prevZone" title="Previous"></div>
+    <div class="tap-zone tap-right" id="nextZone" title="Next"></div>
+    <div id="slideBody" class="slide-body">
       <h1 id="slideHead">Parliamentary Committees Review Federal Civil Service Implementation</h1>
       <p id="slideText">Lawmakers examine administrative coordination between federal ministries, provincial secretariats, and local governments.</p>
-      <a class="read-full" href="../articles/parliamentary-committees-review-federal-civil-service-implementation.html">Read Full Story →</a>
+      <a id="readFullLink" class="read-full" href="../articles/parliamentary-committees-review-federal-civil-service-implementation.html">Read Full Story →</a>
     </div>
   </div>
   <script>
-    const slides = [{"image":"assets/articles/kathmandu-urban.jpg","heading":"Parliamentary Committees Review Federal Civil Service Implementation","text":"Lawmakers examine administrative coordination between federal ministries, provincial secretariats, and local governments."},{"image":"assets/articles/kathmandu-urban.jpg","heading":"Politics","text":"Lawmakers examine administrative coordination between federal ministries, provincial secretariats, and local governments. Reporting from Kathmandu indicates steady momentum as stakeholders align around practical next ste"},{"image":"assets/articles/kathmandu-urban.jpg","heading":"Key Highlight","text":"Officials, industry practitioners, and community observers interviewed by Nepal Online Patrika noted that transparent planning and consistent execution remain decisive factors over the coming quarters."}];
-    let idx = 0;
-    function showSlide(i) {
-      idx = Math.max(0, Math.min(slides.length - 1, i));
-      document.getElementById('slideImg').src = '../' + slides[idx].image;
-      document.getElementById('slideHead').textContent = slides[idx].heading;
-      document.getElementById('slideText').textContent = slides[idx].text;
-      document.getElementById('progRow').innerHTML = slides.map((_, k) => '<div class="prog-seg' + (k <= idx ? ' done' : '') + '"></div>').join('');
+    const currentSlug = "parliamentary-committees-review-federal-civil-service-implementation";
+    const fallbackStory = {"slug":"parliamentary-committees-review-federal-civil-service-implementation","title":"Parliamentary Committees Review Federal Civil Service Implementation","category":"Politics","cover":"assets/articles/kathmandu-urban.jpg","articleUrl":"articles/parliamentary-committees-review-federal-civil-service-implementation.html","slides":[{"image":"assets/articles/kathmandu-urban.jpg","heading":"Parliamentary Committees Review Federal Civil Service Implementation","text":"Lawmakers examine administrative coordination between federal ministries, provincial secretariats, and local governments."},{"image":"assets/articles/kathmandu-urban.jpg","heading":"Politics","text":"Lawmakers examine administrative coordination between federal ministries, provincial secretariats, and local governments. Reporting from Kathmandu indicates steady momentum as stakeholders align around practical next ste"},{"image":"assets/articles/kathmandu-urban.jpg","heading":"Key Highlight","text":"Officials, industry practitioners, and community observers interviewed by Nepal Online Patrika noted that transparent planning and consistent execution remain decisive factors over the coming quarters."}]};
+    let playlist = [];
+    let pos = 0;
+
+    function buildPlaylist(feed, adsCfg) {
+      const startIdx = Math.max(0, feed.findIndex((s) => s.slug === currentSlug));
+      const ordered = [...feed.slice(startIdx), ...feed.slice(0, startIdx)];
+      const showAds = !adsCfg || adsCfg.enabled !== false;
+      const adHtml = (adsCfg && adsCfg.storyViewerAdHtml)
+        || '<div class="viewer-ad-card"><span class="viewer-ad-badge">Sponsored</span><h2>Advertisement</h2><p>Google AdSense / Paid Story Ad Placement</p></div>';
+      const items = [];
+      ordered.forEach((story, sIdx) => {
+        const slides = Array.isArray(story.slides) && story.slides.length ? story.slides : [{ image: story.cover, heading: story.title, text: '' }];
+        slides.forEach((sl, slIdx) => {
+          items.push({
+            isAd: false,
+            slug: story.slug,
+            category: story.category,
+            articleUrl: story.articleUrl,
+            image: sl.image || story.cover,
+            heading: sl.heading || story.title,
+            text: sl.text || '',
+            slideIdx: slIdx,
+            totalSlides: slides.length
+          });
+        });
+        if (showAds && (sIdx + 1) % 2 === 0) {
+          items.push({
+            isAd: true,
+            category: 'Sponsored',
+            adHtml,
+            slideIdx: 0,
+            totalSlides: 1
+          });
+        }
+      });
+      return items;
     }
-    document.getElementById('prevZone').onclick = () => showSlide(idx - 1);
-    document.getElementById('nextZone').onclick = () => showSlide(idx + 1);
-    showSlide(0);
+
+    function renderPos(i) {
+      if (!playlist.length) return;
+      pos = (i + playlist.length) % playlist.length;
+      const item = playlist[pos];
+      const adOverlay = document.getElementById('viewerAdOverlay');
+      const slideBody = document.getElementById('slideBody');
+      const slideImg = document.getElementById('slideImg');
+      document.getElementById('storyCat').textContent = item.category;
+      document.getElementById('progRow').innerHTML = Array.from({ length: item.totalSlides })
+        .map((_, k) => '<div class="prog-seg' + (k <= item.slideIdx ? ' done' : '') + '"></div>')
+        .join('');
+
+      if (item.isAd) {
+        adOverlay.innerHTML = item.adHtml + '<div class="viewer-ad-hint">Tap right to continue stories →</div>';
+        adOverlay.classList.add('active');
+        slideBody.style.display = 'none';
+        slideImg.style.display = 'none';
+      } else {
+        adOverlay.classList.remove('active');
+        slideBody.style.display = 'block';
+        slideImg.style.display = 'block';
+        slideImg.src = '../' + item.image;
+        document.getElementById('slideHead').textContent = item.heading;
+        document.getElementById('slideText').textContent = item.text;
+        document.getElementById('readFullLink').href = '../' + item.articleUrl;
+      }
+    }
+
+    document.getElementById('prevZone').onclick = () => renderPos(pos - 1);
+    document.getElementById('nextZone').onclick = () => renderPos(pos + 1);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') renderPos(pos + 1);
+      if (e.key === 'ArrowLeft') renderPos(pos - 1);
+      if (e.key === 'Escape') window.location.href = '../index.html';
+    });
+
+    playlist = buildPlaylist([fallbackStory], null);
+    renderPos(0);
+
+    Promise.all([
+      fetch('../data/story-feed.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      fetch('../data/ads.json').then((r) => (r.ok ? r.json() : null)).catch(() => null)
+    ]).then(([feed, adsCfg]) => {
+      if (Array.isArray(feed) && feed.length) {
+        playlist = buildPlaylist(feed, adsCfg);
+        renderPos(0);
+      }
+    });
   </script>
 </body>
 </html>

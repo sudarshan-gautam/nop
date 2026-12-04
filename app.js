@@ -420,21 +420,21 @@ if (document.getElementById('frontPage')) {
           ? catsData.map((c) => c.name)
           : ['Politics', 'Business', 'Technology', 'Science', 'Sport', 'Health', 'Education', 'Weather', 'Entertainment', 'Opinion', 'Blogs'];
         const seenSlugs = new Set((customStories || []).map((s) => s.slug));
-        const autoStories = [];
+        const categoryLeads = [];
         for (const catName of catNames) {
-          const latestSix = articles.filter((a) => a.category === catName).slice(0, 6);
-          for (const a of latestSix) {
-            if (seenSlugs.has(a.slug)) continue;
-            seenSlugs.add(a.slug);
-            autoStories.push({
-              slug: a.slug,
-              title: a.title,
-              category: a.category,
-              cover: a.image
-            });
-          }
+          const catArticles = articles.filter((a) => a.category === catName).slice(0, 6);
+          if (!catArticles.length) continue;
+          const lead = catArticles[0];
+          if (seenSlugs.has(lead.slug)) continue;
+          seenSlugs.add(lead.slug);
+          categoryLeads.push({
+            slug: lead.slug,
+            title: lead.title,
+            category: `${lead.category} · ${catArticles.length}`,
+            cover: lead.image
+          });
         }
-        const allStories = [...(customStories || []), ...autoStories];
+        const allStories = [...(customStories || []), ...categoryLeads];
         const showStoryAds = !adsCfg || adsCfg.enabled !== false;
         const storyAdHtml = (adsCfg && adsCfg.storyAdHtml)
           || '<div class="story-ad-inner"><span class="story-ad-badge">Sponsored</span><strong>Advertisement</strong><small>Google AdSense / Paid Ad</small></div>';
