@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nop.com.np/sitemap.xml
+Sitemap: https://nop.com.np/news-sitemap.xml
