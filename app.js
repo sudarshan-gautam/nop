@@ -399,3 +399,130 @@ if (document.getElementById('frontPage')) {
       }
     });
 }
+
+// App-Like Mobile/Tablet Bottom Bar, Sections Drawer & Saved Stories (No PWA)
+(function initAppShell() {
+  const isNested = window.location.pathname.includes('/articles/') || window.location.pathname.includes('/category/');
+  const base = isNested ? '../' : '';
+  const SAVED_KEY = 'nop_saved_articles';
+
+  function getSaved() {
+    try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch { return []; }
+  }
+  function setSaved(list) {
+    localStorage.setItem(SAVED_KEY, JSON.stringify(list));
+  }
+
+  // Article Save Bookmark Button
+  const saveBtn = document.getElementById('saveArticleBtn');
+  if (saveBtn) {
+    const slug = saveBtn.dataset.slug;
+    const syncSaveBtn = () => {
+      const exists = getSaved().some((x) => x.slug === slug);
+      saveBtn.classList.toggle('saved', exists);
+      saveBtn.textContent = exists ? '★ Saved' : '☆ Save';
+    };
+    syncSaveBtn();
+    saveBtn.onclick = () => {
+      const list = getSaved();
+      const idx = list.findIndex((x) => x.slug === slug);
+      if (idx >= 0) list.splice(idx, 1);
+      else list.unshift({ slug, title: saveBtn.dataset.title, category: saveBtn.dataset.category });
+      setSaved(list);
+      syncSaveBtn();
+    };
+  }
+
+  // Inject Mobile/Tablet Bottom App Bar & Drawer
+  const bar = document.createElement('nav');
+  bar.className = 'mob-app-bar';
+  bar.setAttribute('aria-label', 'Mobile navigation');
+  bar.innerHTML = `
+    <a class="mob-tab${!isNested ? ' active' : ''}" href="${base}index.html"><span class="ico">🏠</span><span>Home</span></a>
+    <button class="mob-tab" id="mobSectionsBtn" type="button"><span class="ico">🗂️</span><span>Sections</span></button>
+    <button class="mob-tab" id="mobSearchBtn" type="button"><span class="ico">🔍</span><span>Search</span></button>
+    <button class="mob-tab" id="mobSavedBtn" type="button"><span class="ico">🔖</span><span>Saved</span></button>
+  `;
+  document.body.appendChild(bar);
+
+  const drawerBg = document.createElement('div');
+  drawerBg.className = 'app-drawer-bg';
+  drawerBg.innerHTML = `
+    <div class="app-drawer" role="dialog" aria-modal="true">
+      <div class="app-drawer-head">
+        <strong id="appDrawerTitle" style="font-size:18px;">Sections</strong>
+        <button id="appDrawerClose" type="button" style="background:transparent;border:none;font-size:20px;cursor:pointer;color:var(--text);">✕</button>
+      </div>
+      <div id="appDrawerBody"></div>
+    </div>
+  `;
+  document.body.appendChild(drawerBg);
+
+  const closeDrawer = () => drawerBg.classList.remove('open');
+  drawerBg.onclick = (e) => { if (e.target === drawerBg) closeDrawer(); };
+  document.getElementById('appDrawerClose').onclick = closeDrawer;
+
+  document.getElementById('mobSectionsBtn').onclick = () => {
+    document.getElementById('appDrawerTitle').textContent = 'News Sections';
+    document.getElementById('appDrawerBody').innerHTML = `
+      <div class="app-drawer-grid">
+        ${HOME_CATEGORIES.map((c) => {
+          const slug = c.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+          return `<a class="drawer-cat-link" href="${base}category/${slug}.html">${c}</a>`;
+        }).join('')}
+      </div>`;
+    drawerBg.classList.add('open');
+  };
+
+  document.getElementById('mobSavedBtn').onclick = () => {
+    document.getElementById('appDrawerTitle').textContent = 'Saved Articles';
+    const renderSaved = () => {
+      const list = getSaved();
+      document.getElementById('appDrawerBody').innerHTML = list.length
+        ? list.map((s) => `
+          <div class="saved-row">
+            <div>
+              <span class="cat-tag" style="margin-bottom:2px;">${s.category || 'News'}</span><br/>
+              <a href="${base}articles/${s.slug}.html">${s.title}</a>
+            </div>
+            <button class="save-story-btn" type="button" data-rm="${s.slug}">Remove</button>
+          </div>`).join('')
+        : '<p style="color:var(--muted);font-size:15px;">No saved stories yet. Tap <strong>☆ Save</strong> on any article to bookmark it here.</p>';
+      document.querySelectorAll('[data-rm]').forEach((b) => {
+        b.onclick = () => {
+          setSaved(getSaved().filter((x) => x.slug !== b.dataset.rm));
+          renderSaved();
+        };
+      });
+    };
+    renderSaved();
+    drawerBg.classList.add('open');
+  };
+
+  document.getElementById('mobSearchBtn').onclick = () => {
+    const deskSearch = document.getElementById('searchInput');
+    if (deskSearch && !isNested) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      setTimeout(() => deskSearch.focus(), 250);
+      return;
+    }
+    document.getElementById('appDrawerTitle').textContent = 'Search Nepal Online Patrika';
+    document.getElementById('appDrawerBody').innerHTML = `
+      <input id="mobSearchInput" type="search" placeholder="Type keyword (e.g. Kathmandu, Cricket, AI)..." style="width:100%;padding:10px 12px;font-size:15px;border:1px solid var(--border);border-radius:6px;background:var(--bg-alt);color:var(--text);margin-bottom:12px;" />
+      <div id="mobSearchResults"></div>
+    `;
+    drawerBg.classList.add('open');
+    const inp = document.getElementById('mobSearchInput');
+    inp.focus();
+    fetch(`${base}data/published.json`).then((r) => r.json()).then((data) => {
+      inp.oninput = () => {
+        const q = inp.value.trim().toLowerCase();
+        if (!q) { document.getElementById('mobSearchResults').innerHTML = ''; return; }
+        const hits = data.filter((a) => a.title.toLowerCase().includes(q) || a.deck.toLowerCase().includes(q)).slice(0, 8);
+        document.getElementById('mobSearchResults').innerHTML = hits.length
+          ? hits.map((h) => `<div class="saved-row"><a href="${base}articles/${h.slug}.html">${h.title}</a></div>`).join('')
+          : '<p style="color:var(--muted);">No matching stories found.</p>';
+      };
+    });
+  };
+})();
