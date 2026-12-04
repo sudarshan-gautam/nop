@@ -174,9 +174,17 @@ img { display: block; max-width: 100%; }
   display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
 }
 .stories-head h2 { margin: 0; font-size: 18px; color: var(--crimson); }
+.stories-controls { display: flex; gap: 6px; align-items: center; }
+.stories-scroll-btn {
+  width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--border);
+  background: var(--bg); color: var(--crimson); font-weight: 800; font-size: 16px;
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.stories-scroll-btn:hover { background: var(--crimson); color: #fff; border-color: var(--crimson); }
 .stories-track {
   display: grid; grid-auto-flow: column; grid-auto-columns: 160px;
-  gap: 12px; overflow-x: auto; padding-bottom: 4px;
+  gap: 12px; overflow-x: auto; padding-bottom: 4px; scroll-behavior: smooth;
   -webkit-overflow-scrolling: touch; scrollbar-width: none;
 }
 .stories-track::-webkit-scrollbar { display: none; }
@@ -185,6 +193,26 @@ img { display: block; max-width: 100%; }
   display: block; border: 2px solid var(--crimson); background: #072247;
   box-shadow: 0 2px 8px rgba(7, 34, 71, 0.18);
 }
+.story-tile.story-ad-tile {
+  border: 1px dashed var(--border); background: var(--bg);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  padding: 12px; color: var(--muted); box-shadow: 0 1px 4px rgba(11, 74, 159, 0.08);
+}
+.story-tile.story-ad-tile::after { display: none; }
+.story-ad-inner {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 6px; width: 100%; height: 100%;
+}
+.story-ad-inner img {
+  width: 100%; height: 100%; object-fit: cover; border-radius: 6px;
+}
+.story-ad-badge {
+  background: var(--crimson-soft); color: var(--crimson); font-size: 10px;
+  font-weight: 800; padding: 2px 8px; border-radius: 999px;
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+.story-ad-inner strong { color: var(--ink); font-size: 13px; }
+.story-ad-inner small { color: var(--muted); font-size: 11px; }
 .story-tile img {
   width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s ease;
 }

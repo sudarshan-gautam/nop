@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "storyAdHtml": "<div class=\"story-ad-inner\"><span class=\"story-ad-badge\">Sponsored</span><strong>Advertisement</strong><small>Google AdSense / Paid Ad</small></div>",
+  "leftRailHtml": "Advertisement<br/>Left Skyscraper",
+  "rightRailHtml": "Advertisement<br/>Right Skyscraper",
+  "inArticleHtml": "<div class=\"ad-slot\">Advertisement · In-Article (AdSense Ready)</div>",
+  "endArticleHtml": "<div class=\"ad-slot\">Advertisement · End of Article (AdSense Ready)</div>"
+}

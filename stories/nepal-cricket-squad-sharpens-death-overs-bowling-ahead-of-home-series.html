@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nepal Cricket Squad Sharpens Death-Overs Bowling Ahead of Home Series — Visual Story | Nepal Online Patrika</title>
+  <meta name="description" content="Coaches emphasize yorker execution and fielding agility at TU Ground training camps." />
+  <meta name="author" content="Nepal Online Patrika" />
+  <meta name="publisher" content="Yushan Media Pvt. Ltd." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://nop.com.np/stories/nepal-cricket-squad-sharpens-death-overs-bowling-ahead-of-home-series.html" />
+  <link rel="icon" type="image/png" href="../assets/nop-favicon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Nepal Cricket Squad Sharpens Death-Overs Bowling Ahead of Home Series" />
+  <meta property="og:image" content="https://nop.com.np/assets/articles/kathmandu-urban.jpg" />
+  <style>
+    * { box-sizing: border-box; font-family: 'Times New Roman', Times, Georgia, serif; }
+    body { margin: 0; background: #072247; color: #fff; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+    .story-player { position: relative; width: min(430px, 100vw); height: min(760px, 100vh); background: #0f172a; overflow: hidden; border-radius: 12px; box-shadow: 0 20px 50px rgba(0,0,0,0.6); }
+    .progress-row { position: absolute; top: 12px; left: 12px; right: 12px; display: flex; gap: 4px; z-index: 10; }
+    .prog-seg { flex: 1; height: 3px; background: rgba(255,255,255,0.3); border-radius: 2px; overflow: hidden; }
+    .prog-seg.done { background: #ffffff; }
+    .story-top { position: absolute; top: 24px; left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: center; z-index: 10; }
+    .story-cat { background: #0b4a9f; padding: 3px 9px; border-radius: 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+    .close-btn { background: rgba(0,0,0,0.45); color: #fff; border: 1px solid rgba(255,255,255,0.3); border-radius: 50%; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; }
+    .slide-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .slide-grad { position: absolute; inset: 0; background: linear-gradient(to top, rgba(7,34,71,0.95) 0%, rgba(7,34,71,0.35) 55%, rgba(0,0,0,0.35) 100%); }
+    .slide-body { position: absolute; bottom: 24px; left: 18px; right: 18px; z-index: 10; }
+    .slide-body h1 { font-size: 26px; margin: 0 0 8px; line-height: 1.2; }
+    .slide-body p { font-size: 16px; color: #dbeafe; margin: 0 0 14px; line-height: 1.45; }
+    .read-full { display: inline-block; background: #0b4a9f; color: #fff; text-decoration: none; padding: 9px 16px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+    .tap-zone { position: absolute; top: 64px; bottom: 140px; width: 45%; z-index: 9; cursor: pointer; }
+    .tap-left { left: 0; }
+    .tap-right { right: 0; }
+  </style>
+</head>
+<body>
+  <div class="story-player">
+    <div id="progRow" class="progress-row"></div>
+    <div class="story-top">
+      <span class="story-cat">Sport</span>
+      <a class="close-btn" href="../index.html" aria-label="Close Story">✕</a>
+    </div>
+    <img id="slideImg" class="slide-img" src="../assets/articles/kathmandu-urban.jpg" alt="Nepal Cricket Squad Sharpens Death-Overs Bowling Ahead of Home Series" />
+    <div class="slide-grad"></div>
+    <div class="tap-zone tap-left" id="prevZone"></div>
+    <div class="tap-zone tap-right" id="nextZone"></div>
+    <div class="slide-body">
+      <h1 id="slideHead">Nepal Cricket Squad Sharpens Death-Overs Bowling Ahead of Home Series</h1>
+      <p id="slideText">Coaches emphasize yorker execution and fielding agility at TU Ground training camps.</p>
+      <a class="read-full" href="../articles/nepal-cricket-squad-sharpens-death-overs-bowling-ahead-of-home-series.html">Read Full Story →</a>
+    </div>
+  </div>
+  <script>
+    const slides = [{"image":"assets/articles/kathmandu-urban.jpg","heading":"Nepal Cricket Squad Sharpens Death-Overs Bowling Ahead of Home Series","text":"Coaches emphasize yorker execution and fielding agility at TU Ground training camps."},{"image":"assets/articles/kathmandu-urban.jpg","heading":"Sport","text":"Coaches emphasize yorker execution and fielding agility at TU Ground training camps. Reporting from Kathmandu indicates steady momentum as stakeholders align around practical next steps for sport initiatives across Nepal"},{"image":"assets/articles/kathmandu-urban.jpg","heading":"Key Highlight","text":"Officials, industry practitioners, and community observers interviewed by Nepal Online Patrika noted that transparent planning and consistent execution remain decisive factors over the coming quarters."}];
+    let idx = 0;
+    function showSlide(i) {
+      idx = Math.max(0, Math.min(slides.length - 1, i));
+      document.getElementById('slideImg').src = '../' + slides[idx].image;
+      document.getElementById('slideHead').textContent = slides[idx].heading;
+      document.getElementById('slideText').textContent = slides[idx].text;
+      document.getElementById('progRow').innerHTML = slides.map((_, k) => '<div class="prog-seg' + (k <= idx ? ' done' : '') + '"></div>').join('');
+    }
+    document.getElementById('prevZone').onclick = () => showSlide(idx - 1);
+    document.getElementById('nextZone').onclick = () => showSlide(idx + 1);
+    showSlide(0);
+  </script>
+</body>
+</html>

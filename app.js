@@ -388,42 +388,101 @@ document.querySelectorAll('[data-cat]').forEach((btn) => {
 
 if (document.getElementById('frontPage')) {
   const storiesEl = document.getElementById('storiesStrip');
-  if (storiesEl) {
-    fetch('data/stories.json')
-      .then((r) => r.json())
-      .then((stories) => {
-        storiesEl.innerHTML = `
-          <div class="stories-head">
-            <h2>Stories</h2>
-            <span style="font-size:12px;color:var(--muted);font-weight:600;">Tap to view visual stories</span>
-          </div>
-          <div class="stories-track">
-            ${stories
-              .map(
-                (st) => `
+  const adsPromise = fetch('data/ads.json')
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null);
+  const catsPromise = fetch('data/categories.json')
+    .then((r) => (r.ok ? r.json() : null))
+    .catch(() => null);
+  const customStoriesPromise = fetch('data/stories.json')
+    .then((r) => (r.ok ? r.json() : []))
+    .catch(() => []);
+  const publishedPromise = fetch('data/published.json')
+    .then((r) => r.json());
+
+  Promise.all([customStoriesPromise, publishedPromise, catsPromise, adsPromise])
+    .then(([customStories, articles, catsData, adsCfg]) => {
+      // Populate sticky side rails on homepage from customizable ads.json
+      const leftRail = document.querySelector('.sticky-ad-left');
+      const rightRail = document.querySelector('.sticky-ad-right');
+      if (adsCfg) {
+        if (adsCfg.enabled === false) {
+          if (leftRail) leftRail.style.display = 'none';
+          if (rightRail) rightRail.style.display = 'none';
+        } else {
+          if (leftRail && adsCfg.leftRailHtml) leftRail.innerHTML = adsCfg.leftRailHtml;
+          if (rightRail && adsCfg.rightRailHtml) rightRail.innerHTML = adsCfg.rightRailHtml;
+        }
+      }
+
+      if (storiesEl) {
+        const catNames = Array.isArray(catsData) && catsData.length
+          ? catsData.map((c) => c.name)
+          : ['Politics', 'Business', 'Technology', 'Science', 'Sport', 'Health', 'Education', 'Weather', 'Entertainment', 'Opinion', 'Blogs'];
+        const seenSlugs = new Set((customStories || []).map((s) => s.slug));
+        const autoStories = [];
+        for (const catName of catNames) {
+          const latestSix = articles.filter((a) => a.category === catName).slice(0, 6);
+          for (const a of latestSix) {
+            if (seenSlugs.has(a.slug)) continue;
+            seenSlugs.add(a.slug);
+            autoStories.push({
+              slug: a.slug,
+              title: a.title,
+              category: a.category,
+              cover: a.image
+            });
+          }
+        }
+        const allStories = [...(customStories || []), ...autoStories];
+        const showStoryAds = !adsCfg || adsCfg.enabled !== false;
+        const storyAdHtml = (adsCfg && adsCfg.storyAdHtml)
+          || '<div class="story-ad-inner"><span class="story-ad-badge">Sponsored</span><strong>Advertisement</strong><small>Google AdSense / Paid Ad</small></div>';
+
+        const tilesHtml = allStories
+          .map((st, idx) => {
+            const tile = `
               <a class="story-tile" href="stories/${st.slug}.html">
                 <img src="${st.cover}" alt="${st.title}" loading="lazy" decoding="async" />
                 <span class="story-tile-badge">${st.category}</span>
                 <span class="story-tile-title">${st.title}</span>
-              </a>`
-              )
-              .join('')}
-          </div>`;
-      })
-      .catch(() => {
-        storiesEl.style.display = 'none';
-      });
-  }
-  fetch('data/published.json')
-    .then((r) => r.json())
-    .then((data) => {
-      allArticles = data.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+              </a>`;
+            const adTile = showStoryAds && (idx + 1) % 3 === 0
+              ? `<div class="story-tile story-ad-tile" aria-label="Advertisement">${storyAdHtml}</div>`
+              : '';
+            return tile + adTile;
+          })
+          .join('');
+
+        storiesEl.innerHTML = `
+          <div class="stories-head">
+            <h2>Stories</h2>
+            <div class="stories-controls">
+              <button type="button" class="stories-scroll-btn" id="storiesPrevBtn" aria-label="Scroll stories left">‹</button>
+              <button type="button" class="stories-scroll-btn" id="storiesNextBtn" aria-label="Scroll stories right">›</button>
+            </div>
+          </div>
+          <div class="stories-track" id="storiesTrack">${tilesHtml}</div>`;
+
+        const track = document.getElementById('storiesTrack');
+        const prevBtn = document.getElementById('storiesPrevBtn');
+        const nextBtn = document.getElementById('storiesNextBtn');
+        if (track && prevBtn && nextBtn) {
+          prevBtn.addEventListener('click', () => { track.scrollBy({ left: -516, behavior: 'smooth' }); });
+          nextBtn.addEventListener('click', () => { track.scrollBy({ left: 516, behavior: 'smooth' }); });
+        }
+      }
+      allArticles = articles.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
       const hashCat = decodeURIComponent((window.location.hash || '').replace(/^#/, ''));
       if (HOME_CATEGORIES.includes(hashCat)) {
         selectCategory(hashCat);
       } else {
         renderNewsroom();
       }
+    })
+    .catch((err) => {
+      console.error('Failed loading frontpage:', err);
+      if (storiesEl) storiesEl.style.display = 'none';
     });
 }
 
