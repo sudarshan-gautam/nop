@@ -152,6 +152,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://nop.com.np/stories/index.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
     <loc>https://nop.com.np/stories/nepal-clean-hydropower-exports.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
