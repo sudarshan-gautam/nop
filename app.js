@@ -1,23 +1,3 @@
-const savedTheme = localStorage.getItem('nop_theme');
-if (savedTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
-
-const themeBtn = document.getElementById('themeToggle');
-if (themeBtn) {
-  themeBtn.textContent = document.documentElement.getAttribute('data-theme') === 'dark' ? 'Light Mode' : 'Dark Mode';
-  themeBtn.onclick = () => {
-    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-    if (isDark) {
-      document.documentElement.removeAttribute('data-theme');
-      localStorage.setItem('nop_theme', 'light');
-      themeBtn.textContent = 'Dark Mode';
-    } else {
-      document.documentElement.setAttribute('data-theme', 'dark');
-      localStorage.setItem('nop_theme', 'dark');
-      themeBtn.textContent = 'Light Mode';
-    }
-  };
-}
-
 const dateEl = document.getElementById('editionDate');
 if (dateEl) {
   dateEl.textContent = new Date().toLocaleDateString('en-US', {
