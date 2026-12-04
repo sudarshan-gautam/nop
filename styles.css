@@ -151,7 +151,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 .nav-inner::-webkit-scrollbar { display: none; }
 .nav-btn {
   background: transparent; border: none; color: var(--text);
-  font-size: 13.5px; font-weight: 600; padding: 6px 12px; cursor: pointer;
+  font-size: 15px; font-weight: 600; padding: 7px 13px; cursor: pointer;
   border-bottom: 2px solid transparent; white-space: nowrap;
 }
 .nav-btn:hover, .nav-btn.active { color: var(--crimson); border-bottom-color: var(--crimson); }
