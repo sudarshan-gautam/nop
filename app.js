@@ -608,6 +608,52 @@ if (document.getElementById('frontPage')) {
     syncSticky();
   }
 
+  // Inject Mobile Hamburger Button before Home + 100%-height Slide-Out Drawer
+  if (navInner && !document.getElementById('mobHamBtn')) {
+    const hamBtn = document.createElement('button');
+    hamBtn.type = 'button';
+    hamBtn.id = 'mobHamBtn';
+    hamBtn.className = 'mob-ham-btn';
+    hamBtn.setAttribute('aria-label', 'Open navigation menu');
+    hamBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>';
+    const firstNavLink = navInner.querySelector('.nav-btn');
+    if (firstNavLink) navInner.insertBefore(hamBtn, firstNavLink);
+    else navInner.appendChild(hamBtn);
+
+    const hamOverlay = document.createElement('div');
+    hamOverlay.className = 'mob-ham-overlay';
+    hamOverlay.innerHTML = `
+      <aside class="mob-ham-drawer" role="dialog" aria-modal="true" aria-label="Mobile menu">
+        <div class="mob-ham-head">
+          <a href="${base}index.html" class="nop-logo" aria-label="Nepal Online Patrika Home">
+            <span class="nop-tiles"><span>N</span><span>E</span><span>P</span><span>A</span><span>L</span></span>
+            <span class="nop-online">ONLINE</span>
+            <span class="nop-sep" aria-hidden="true">|</span>
+            <span class="nop-patrika">पत्रिका</span>
+          </a>
+          <button type="button" id="mobHamClose" class="mob-ham-close" aria-label="Close menu">✕</button>
+        </div>
+        <nav class="mob-ham-links">
+          <a href="${base}index.html">Home</a>
+          ${HOME_CATEGORIES.map((c) => {
+            const slug = c.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+            return `<a href="${base}category/${slug}.html">${c}</a>`;
+          }).join('')}
+          <div class="mob-ham-sep"></div>
+          <a href="${base}about.html">About Us</a>
+          <a href="${base}editorial-team.html">Editorial Team</a>
+          <a href="${base}contact.html">Contact Us</a>
+        </nav>
+      </aside>
+    `;
+    document.body.appendChild(hamOverlay);
+
+    const closeHam = () => hamOverlay.classList.remove('open');
+    hamBtn.onclick = () => hamOverlay.classList.add('open');
+    document.getElementById('mobHamClose').onclick = closeHam;
+    hamOverlay.onclick = (e) => { if (e.target === hamOverlay) closeHam(); };
+  }
+
   // Inject Bottom App Bar with monochrome off-white icons (Home, Categories, Recent, Trending)
   const bar = document.createElement('nav');
   bar.className = 'mob-app-bar';
