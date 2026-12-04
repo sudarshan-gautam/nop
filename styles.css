@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
 :root {
   --bg: #0b0e14;
   --bg-alt: #1a202c;
@@ -18,7 +20,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   line-height: 1.55;
 }
 a { color: inherit; text-decoration: none; }
@@ -61,11 +63,11 @@ img { display: block; max-width: 100%; }
   display: inline-flex; align-items: center; justify-content: center;
   width: 30px; height: 30px;
   background: #0060a4; color: #ffffff;
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-weight: 800; font-size: 18px; border-radius: 2px;
 }
 .nop-online {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-weight: 500; font-size: 26px; letter-spacing: 0.02em; color: var(--text); margin-left: 2px;
 }
 .nop-sep {
@@ -92,7 +94,7 @@ img { display: block; max-width: 100%; }
   font-size: 15px; letter-spacing: 0.08em; padding: 4px 9px;
 }
 .brand-title {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: clamp(24px, 3.4vw, 38px); font-weight: 700; letter-spacing: -0.02em; line-height: 1;
 }
 .brand-edition { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
@@ -284,7 +286,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .trio-story h1,
 .trio-story h2 {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: clamp(28px, 4vw, 46px); line-height: 1.14; font-weight: 700;
   width: 100%; margin: 0 0 18px; color: var(--text);
 }
@@ -305,7 +307,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
   color: var(--crimson); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 6px;
 }
 .lead-card h1 {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: clamp(26px, 3vw, 38px); line-height: 1.12; margin: 0 0 10px; font-weight: 700;
 }
 .lead-card h1:hover, .story-card h3:hover, .side-item h4:hover { color: var(--crimson); }
@@ -322,7 +324,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .side-item:last-child { border-bottom: none; padding-bottom: 0; }
 .side-item h4 {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 17px; line-height: 1.22; margin: 0 0 6px; font-weight: 700;
 }
 .side-item img { width: 112px; height: 76px; object-fit: cover; }
@@ -338,7 +340,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
   border-top: 2px solid var(--border-strong); padding-top: 10px; margin-bottom: 18px;
 }
 .section-head h2 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 22px; margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; margin: 0;
 }
 .read-more-btn {
   background: transparent; color: var(--crimson); border: 1px solid var(--crimson);
@@ -365,7 +367,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .bbc-lead img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 12px; }
 .bbc-lead h3 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 26px; line-height: 1.15; margin: 0 0 8px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 26px; line-height: 1.15; margin: 0 0 8px;
 }
 .bbc-lead p { font-size: 14.5px; color: var(--muted); margin: 0; }
 .bbc-lead:hover h3 { color: var(--crimson); }
@@ -380,7 +382,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 .bbc-side-row:last-child { border-bottom: none; padding-bottom: 0; }
 .bbc-side-row img { width: 110px; height: 74px; object-fit: cover; }
 .bbc-side-row h4 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 16.5px; line-height: 1.24; margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16.5px; line-height: 1.24; margin: 0;
 }
 .bbc-side-row:hover h4 { color: var(--crimson); }
 
@@ -392,14 +394,14 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 .nyt-col:last-child { padding-right: 0; border-right: none; }
 .nyt-col img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 10px; }
 .nyt-col h3 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 19.5px; line-height: 1.2; margin: 0 0 8px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 19.5px; line-height: 1.2; margin: 0 0 8px;
 }
 .nyt-col p { font-size: 13.5px; color: var(--muted); margin: 0; }
 .nyt-col a:hover h3, .nyt-brief:hover h4 { color: var(--crimson); }
 .nyt-brief { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border); display: block; }
 .nyt-brief:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
 .nyt-brief h4 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 17px; line-height: 1.24; margin: 0 0 6px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.24; margin: 0 0 6px;
 }
 
 .section-dark-band {
@@ -421,7 +423,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .layout-sport-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .layout-sport-hero h3 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 27px; line-height: 1.15; margin: 0 0 10px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 27px; line-height: 1.15; margin: 0 0 10px;
 }
 .layout-sport-hero p { font-size: 14.5px; color: var(--muted); margin: 0; }
 .layout-sport-hero:hover h3 { color: var(--crimson); }
@@ -437,7 +439,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 .dual-lead { display: block; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border); }
 .dual-lead img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 10px; }
 .dual-lead h3 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 21px; line-height: 1.2; margin: 0 0 6px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 21px; line-height: 1.2; margin: 0 0 6px;
 }
 .dual-lead p { font-size: 13.5px; color: var(--muted); margin: 0; }
 .dual-list-item {
@@ -445,7 +447,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .dual-list-item:last-child { border-bottom: none; padding-bottom: 0; }
 .dual-list-item h4 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 16.5px; line-height: 1.25; margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 16.5px; line-height: 1.25; margin: 0;
 }
 .dual-lead:hover h3, .dual-list-item:hover h4 { color: var(--crimson); }
 
@@ -458,7 +460,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .compact-card img { width: 130px; height: 86px; object-fit: cover; }
 .compact-card h3 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 17px; line-height: 1.24; margin: 0 0 5px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 17px; line-height: 1.24; margin: 0 0 5px;
 }
 .compact-card p { font-size: 13px; color: var(--muted); margin: 0; }
 .compact-card:hover h3 { color: var(--crimson); }
@@ -477,7 +479,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .story-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 10px; }
 .story-card h3 {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 19px; line-height: 1.22; margin: 0 0 7px; font-weight: 700;
 }
 .story-card p { font-size: 13.5px; color: var(--muted); margin: 0 0 8px; text-align: justify; text-justify: inter-word; }
@@ -498,7 +500,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 .breadcrumb a:hover { text-decoration: underline; }
 .breadcrumb span[aria-current="page"] { color: var(--muted); font-weight: 500; }
 .article-wrap h1 {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: clamp(28px, 4vw, 42px); line-height: 1.12; margin: 8px 0 12px;
 }
 .article-deck { font-size: 18px; color: var(--muted); margin: 0 0 16px; line-height: 1.45; }
@@ -512,7 +514,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 .article-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .article-caption { font-size: 12.5px; color: var(--muted); margin: 6px 0 22px; }
 .article-body p {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 19px; line-height: 1.72; margin: 0 0 18px;
   text-align: justify; text-justify: inter-word;
 }
@@ -521,7 +523,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
   background: transparent; border: none;
 }
 .inline-related-title {
-  font-family: 'Times New Roman', Times, Georgia, serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-size: 18.5px; font-weight: 700; color: var(--text);
   margin: 0 0 8px;
 }
@@ -531,7 +533,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .inline-related-link {
   display: inline-flex; align-items: flex-start; gap: 8px;
-  color: var(--text); font-family: 'Times New Roman', Times, Georgia, serif;
+  color: var(--text); font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   font-weight: 500; font-size: 18.5px; line-height: 1.5;
   text-decoration: none;
 }
@@ -542,9 +544,9 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
   flex-shrink: 0; font-weight: 700; color: var(--text);
 }
 .prose-page h1 {
-  font-family: 'Times New Roman', Times, Georgia, serif; font-size: 34px; margin: 0 0 14px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 34px; margin: 0 0 14px;
 }
-.prose-page h2 { font-family: 'Times New Roman', Times, Georgia, serif; font-size: 22px; margin: 26px 0 8px; }
+.prose-page h2 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 22px; margin: 26px 0 8px; }
 .prose-page p, .prose-page li { font-size: 15.5px; color: var(--muted); line-height: 1.7; text-align: justify; }
 
 /* Footer */
