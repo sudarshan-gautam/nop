@@ -81,8 +81,20 @@
             category: story.category,
             articleUrl: story.articleUrl,
             image: sl.image || story.cover,
+            focus: sl.focus || 'center center',
+            zoom: sl.zoom || 1,
+            brightness: sl.brightness || 100,
+            overlay: sl.overlay ?? 0.85,
             heading: sl.heading || story.title,
             text: sl.text || '',
+            textPos: sl.textPos || 'bottom',
+            textAlign: sl.textAlign || 'left',
+            headSize: sl.headSize || 24,
+            textColor: sl.textColor || '#ffffff',
+            textPill: Boolean(sl.textPill),
+            ctaText: sl.ctaText !== undefined ? sl.ctaText : 'Read Full Story →',
+            ctaUrl: sl.ctaUrl || story.articleUrl || 'index.html',
+            ctaColor: sl.ctaColor || '#0060a4',
             slideIdx: slIdx,
             totalSlides: slides.length
           });
@@ -121,10 +133,46 @@
         adOverlay.classList.remove('active');
         slideBody.style.display = 'block';
         slideImg.style.display = 'block';
-        slideImg.src = '../' + item.image;
-        document.getElementById('slideHead').textContent = item.heading;
-        document.getElementById('slideText').textContent = item.text;
-        document.getElementById('readFullLink').href = '../' + item.articleUrl;
+        slideImg.src = item.image.startsWith('http') || item.image.startsWith('/') ? item.image : '../' + item.image;
+        slideImg.style.objectPosition = item.focus || 'center center';
+        slideImg.style.transform = 'scale(' + (item.zoom || 1) + ')';
+        slideImg.style.filter = 'brightness(' + (item.brightness || 100) + '%)';
+
+        const gradEl = document.querySelector('.slide-grad');
+        if (gradEl) {
+          const d = item.overlay ?? 0.85;
+          gradEl.style.background = 'linear-gradient(to top, rgba(7,22,43,' + d + ') 0%, rgba(7,22,43,' + (d * 0.42).toFixed(2) + ') 55%, rgba(0,0,0,0.35) 100%)';
+        }
+
+        slideBody.style.top = item.textPos === 'top' ? '64px' : item.textPos === 'middle' ? '50%' : 'auto';
+        slideBody.style.bottom = item.textPos === 'bottom' ? '24px' : 'auto';
+        slideBody.style.transform = item.textPos === 'middle' ? 'translateY(-50%)' : 'none';
+        slideBody.style.textAlign = item.textAlign || 'left';
+        slideBody.style.background = item.textPill ? 'rgba(7, 22, 43, 0.75)' : 'transparent';
+        slideBody.style.padding = item.textPill ? '14px 16px' : '0';
+        slideBody.style.borderRadius = item.textPill ? '12px' : '0';
+
+        const headEl = document.getElementById('slideHead');
+        headEl.textContent = item.heading;
+        headEl.style.fontSize = (item.headSize || 24) + 'px';
+        headEl.style.color = item.textColor || '#ffffff';
+
+        const txtEl = document.getElementById('slideText');
+        txtEl.textContent = item.text;
+        txtEl.style.color = item.textColor || '#dbeafe';
+
+        const linkEl = document.getElementById('readFullLink');
+        if (item.ctaText && item.ctaText.trim()) {
+          linkEl.style.display = 'inline-block';
+          linkEl.textContent = item.ctaText;
+          linkEl.style.background = item.ctaColor || '#0060a4';
+          const u = item.ctaUrl || item.articleUrl || 'index.html';
+          linkEl.href = u.startsWith('http') || u.startsWith('/') ? u : '../' + u;
+          if (u.startsWith('http')) linkEl.target = '_blank';
+          else linkEl.removeAttribute('target');
+        } else {
+          linkEl.style.display = 'none';
+        }
       }
     }
 
