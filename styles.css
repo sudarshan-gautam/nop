@@ -671,11 +671,17 @@ body.is-scrolled .sticky-ad-rail { top: 52px; }
   }
 }
 
+@media (max-width: 760px) {
+  .masthead-inner { justify-content: center; }
+  .brand { justify-content: center; width: 100%; }
+  .search-box { width: 100%; }
+  .search-box input { width: 100%; }
+  body.is-scrolled .sticky-nav-logo { display: none; }
+}
+
 @media (max-width: 600px) {
   .story-grid, .layout-3col, .layout-compact-2x2, .layout-dual-pair {
     grid-template-columns: 1fr;
   }
   .masthead-inner { padding: 12px 0; }
-  .search-box { width: 100%; }
-  .search-box input { width: 100%; }
 }
