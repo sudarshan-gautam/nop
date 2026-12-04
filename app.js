@@ -85,7 +85,7 @@ function cardHtml(a) {
   return `
     <article class="story-card">
       <a href="articles/${a.slug}.html">
-        <img src="${a.image}" alt="${a.title}" loading="lazy" />
+        <img src="${a.image}" alt="${a.imageAlt || a.title}" title="${a.imageAlt || a.title}" loading="lazy" decoding="async" />
         <span class="cat-tag">${a.category}${a.subcategory ? ` · ${a.subcategory}` : ''}</span>
         <h3>${a.title}</h3>
         <p>${a.deck}</p>
