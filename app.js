@@ -419,22 +419,37 @@ if (document.getElementById('frontPage')) {
         const catNames = Array.isArray(catsData) && catsData.length
           ? catsData.map((c) => c.name)
           : ['Politics', 'Business', 'Technology', 'Science', 'Sport', 'Health', 'Education', 'Weather', 'Entertainment', 'Opinion', 'Blogs'];
-        const seenSlugs = new Set((customStories || []).map((s) => s.slug));
-        const categoryLeads = [];
+        const customByCat = new Map();
+        const extraCustom = [];
+        for (const cs of (customStories || [])) {
+          if (catNames.includes(cs.category) && !customByCat.has(cs.category)) {
+            customByCat.set(cs.category, cs);
+          } else if (!catNames.includes(cs.category)) {
+            extraCustom.push(cs);
+          }
+        }
+        const categoryCards = [];
         for (const catName of catNames) {
           const catArticles = articles.filter((a) => a.category === catName).slice(0, 6);
-          if (!catArticles.length) continue;
-          const lead = catArticles[0];
-          if (seenSlugs.has(lead.slug)) continue;
-          seenSlugs.add(lead.slug);
-          categoryLeads.push({
-            slug: lead.slug,
-            title: lead.title,
-            category: `${lead.category} · ${catArticles.length}`,
-            cover: lead.image
-          });
+          const cs = customByCat.get(catName);
+          if (cs) {
+            categoryCards.push({
+              slug: cs.slug,
+              title: cs.title,
+              category: `${catName} · ${catArticles.length || 1}`,
+              cover: cs.cover
+            });
+          } else if (catArticles.length) {
+            const lead = catArticles[0];
+            categoryCards.push({
+              slug: lead.slug,
+              title: lead.title,
+              category: `${lead.category} · ${catArticles.length}`,
+              cover: lead.image
+            });
+          }
         }
-        const allStories = [...(customStories || []), ...categoryLeads];
+        const allStories = [...extraCustom, ...categoryCards];
         const showStoryAds = !adsCfg || adsCfg.enabled !== false;
         const storyAdHtml = (adsCfg && adsCfg.storyAdHtml)
           || '<div class="story-ad-inner"><span class="story-ad-badge">Sponsored</span><strong>Advertisement</strong><small>Google AdSense / Paid Ad</small></div>';
