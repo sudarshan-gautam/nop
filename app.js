@@ -592,8 +592,18 @@ if (document.getElementById('frontPage')) {
         <span class="nop-patrika">पत्रिका</span>
       </span>`;
     navInner.prepend(logoLink);
-    const syncSticky = () => document.body.classList.toggle('is-scrolled', window.scrollY > 65);
+    const syncSticky = () => {
+      document.body.classList.toggle('is-scrolled', window.scrollY > 65);
+      const footer = document.querySelector('.site-footer');
+      const rails = document.querySelectorAll('.sticky-ad-rail');
+      if (footer && rails.length) {
+        const footerTop = footer.getBoundingClientRect().top;
+        const hideRails = footerTop < 726;
+        rails.forEach((r) => r.classList.toggle('ad-hidden', hideRails));
+      }
+    };
     window.addEventListener('scroll', syncSticky, { passive: true });
+    window.addEventListener('resize', syncSticky, { passive: true });
     syncSticky();
   }
 
