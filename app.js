@@ -47,6 +47,8 @@ function renderSubNav() {
   });
 }
 
+const escHtml = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
 const HOME_CATEGORIES = [
   'Politics',
   'Business',
@@ -402,11 +404,11 @@ if (searchInput) {
       ? hits
           .map(
             (h) => `
-          <a class="live-search-item" href="${basePath}articles/${h.slug}.html">
-            <img src="${basePath}${h.image}" alt="" loading="lazy" />
+          <a class="live-search-item" href="${basePath}articles/${escHtml(h.slug)}.html">
+            <img src="${basePath}${escHtml(h.image)}" alt="" loading="lazy" />
             <div>
-              <div class="live-search-item-title">${h.title}</div>
-              <div class="live-search-item-meta">${h.category} · ${h.publishedAt ? h.publishedAt.slice(0, 10) : ''}</div>
+              <div class="live-search-item-title">${escHtml(h.title)}</div>
+              <div class="live-search-item-meta">${escHtml(h.category)} · ${h.publishedAt ? escHtml(h.publishedAt.slice(0, 10)) : ''}</div>
             </div>
           </a>`
           )
@@ -508,10 +510,10 @@ if (document.getElementById('frontPage')) {
         const tilesHtml = allStories
           .map((st, idx) => {
             const tile = `
-              <a class="story-tile" href="stories/${st.slug}.html">
-                <img src="${st.cover}" alt="${st.title}" loading="lazy" decoding="async" />
-                <span class="story-tile-badge">${st.category}</span>
-                <span class="story-tile-title">${st.title}</span>
+              <a class="story-tile" href="stories/${escHtml(st.slug)}.html">
+                <img src="${escHtml(st.cover)}" alt="${escHtml(st.title)}" loading="lazy" decoding="async" />
+                <span class="story-tile-badge">${escHtml(st.category)}</span>
+                <span class="story-tile-title">${escHtml(st.title)}</span>
               </a>`;
             const adTile = showStoryAds && (idx + 1) % 3 === 0
               ? `<div class="story-tile story-ad-tile" aria-label="Advertisement">${storyAdHtml}</div>`
@@ -687,11 +689,11 @@ if (document.getElementById('frontPage')) {
         (a) => `
       <div class="saved-row" style="align-items:center;">
         <div style="display:flex;gap:10px;align-items:center;">
-          <img src="${base}${a.image}" alt="" style="width:58px;height:42px;object-fit:cover;border-radius:4px;flex-shrink:0;" loading="lazy" />
+          <img src="${base}${escHtml(a.image)}" alt="" style="width:58px;height:42px;object-fit:cover;border-radius:4px;flex-shrink:0;" loading="lazy" />
           <div>
-            <span class="cat-tag" style="margin-bottom:2px;">${a.category}</span><br/>
-            <a href="${base}articles/${a.slug}.html">${a.title}</a>
-            <div style="font-size:11px;color:var(--muted);margin-top:2px;">${a.publishedAt ? a.publishedAt.slice(0, 10) : ''}</div>
+            <span class="cat-tag" style="margin-bottom:2px;">${escHtml(a.category)}</span><br/>
+            <a href="${base}articles/${escHtml(a.slug)}.html">${escHtml(a.title)}</a>
+            <div style="font-size:11px;color:var(--muted);margin-top:2px;">${a.publishedAt ? escHtml(a.publishedAt.slice(0, 10)) : ''}</div>
           </div>
         </div>
       </div>`
