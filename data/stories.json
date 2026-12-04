@@ -1,0 +1,69 @@
+[
+  {
+    "slug": "nepal-clean-hydropower-exports",
+    "title": "Nepal’s Clean Hydropower Export Surge",
+    "category": "Business",
+    "cover": "assets/articles/himalaya-hydropower.jpg",
+    "articleUrl": "articles/nepal-clean-energy-grid-expansion-regional-power-trade.html",
+    "slides": [
+      { "image": "assets/articles/himalaya-hydropower.jpg", "heading": "Clean Energy Milestone", "text": "High-capacity transmission upgrades connect central and eastern river basins to regional grids." },
+      { "image": "assets/articles/kathmandu-urban.jpg", "heading": "Dry-Season Stability", "text": "Grid reinforcement aims to stabilize domestic supply while scaling wet-season exports." },
+      { "image": "assets/articles/global-finance.jpg", "heading": "Green Investment", "text": "Clean electricity trade strengthens foreign exchange reserves and regional energy cooperation." }
+    ]
+  },
+  {
+    "slug": "kathmandu-electric-transit-corridors",
+    "title": "Electric Transit in Kathmandu Valley",
+    "category": "Politics",
+    "cover": "assets/articles/kathmandu-urban.jpg",
+    "articleUrl": "articles/kathmandu-valley-urban-mobility-digital-transit-reforms.html",
+    "slides": [
+      { "image": "assets/articles/kathmandu-urban.jpg", "heading": "Cleaner Valley Buses", "text": "Municipal planners expand electric bus corridors and digital fare systems across Kathmandu." },
+      { "image": "assets/articles/digital-payments.jpg", "heading": "Smart Ticketing", "text": "Contactless QR and transit cards cut boarding delays during peak office hours." }
+    ]
+  },
+  {
+    "slug": "qr-payments-transform-nepal-retail",
+    "title": "How QR Payments Reshaped Nepal Retail",
+    "category": "Technology",
+    "cover": "assets/articles/digital-payments.jpg",
+    "articleUrl": "articles/digital-payments-qr-adoption-transforms-small-business-nepal.html",
+    "slides": [
+      { "image": "assets/articles/digital-payments.jpg", "heading": "Cashless Everyday", "text": "From neighborhood tea stalls to major markets, instant QR transfers lead retail adoption." },
+      { "image": "assets/articles/tech-ai-datacenter.jpg", "heading": "Digital Trust", "text": "Zero-trust security and instant settlement boost confidence for small merchants." }
+    ]
+  },
+  {
+    "slug": "himalayan-sustainable-trekking-trails",
+    "title": "Sustainable Himalayan Trekking Trails",
+    "category": "Entertainment",
+    "cover": "assets/articles/himalayan-trekking.jpg",
+    "articleUrl": "articles/himalayan-sustainable-trekking-community-homestays-nepal.html",
+    "slides": [
+      { "image": "assets/articles/himalayan-trekking.jpg", "heading": "Community Homestays", "text": "Eco-certified trails distribute tourism income directly to mountain villages." },
+      { "image": "assets/articles/aviation-tourism.jpg", "heading": "Year-Round Travel", "text": "Improved regional flights open quieter shoulder-season treks across Nepal." }
+    ]
+  },
+  {
+    "slug": "nepal-cricket-home-series-prep",
+    "title": "Nepal Cricket Prepares for Home Series",
+    "category": "Sport",
+    "cover": "assets/articles/aviation-tourism.jpg",
+    "articleUrl": "articles/nepal-cricket-squad-sharpens-death-overs-bowling-ahead-of-home-series.html",
+    "slides": [
+      { "image": "assets/articles/aviation-tourism.jpg", "heading": "TU Ground Camp", "text": "National bowlers sharpen death-overs yorkers and fielding drills ahead of packed home fixtures." },
+      { "image": "assets/articles/kathmandu-urban.jpg", "heading": "Youth Momentum", "text": "Domestic T20 leagues continue feeding emerging pace and spin talent." }
+    ]
+  },
+  {
+    "slug": "patan-living-heritage-preservation",
+    "title": "Preserving Patan’s Living Heritage",
+    "category": "Opinion",
+    "cover": "assets/articles/kathmandu-heritage.jpg",
+    "articleUrl": "articles/preserving-living-heritage-patan-kathmandu-architecture.html",
+    "slides": [
+      { "image": "assets/articles/kathmandu-heritage.jpg", "heading": "Craft & Courtyards", "text": "Artisans and conservationists blend traditional timber joinery with seismic resilience." },
+      { "image": "assets/articles/himalayan-trekking.jpg", "heading": "Living Architecture", "text": "Historic bahals remain vibrant centers of daily community life in Lalitpur." }
+    ]
+  }
+]

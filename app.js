@@ -387,6 +387,33 @@ document.querySelectorAll('[data-cat]').forEach((btn) => {
 });
 
 if (document.getElementById('frontPage')) {
+  const storiesEl = document.getElementById('storiesStrip');
+  if (storiesEl) {
+    fetch('data/stories.json')
+      .then((r) => r.json())
+      .then((stories) => {
+        storiesEl.innerHTML = `
+          <div class="stories-head">
+            <h2>Stories</h2>
+            <span style="font-size:12px;color:var(--muted);font-weight:600;">Tap to view visual stories</span>
+          </div>
+          <div class="stories-track">
+            ${stories
+              .map(
+                (st) => `
+              <a class="story-tile" href="stories/${st.slug}.html">
+                <img src="${st.cover}" alt="${st.title}" loading="lazy" decoding="async" />
+                <span class="story-tile-badge">${st.category}</span>
+                <span class="story-tile-title">${st.title}</span>
+              </a>`
+              )
+              .join('')}
+          </div>`;
+      })
+      .catch(() => {
+        storiesEl.style.display = 'none';
+      });
+  }
   fetch('data/published.json')
     .then((r) => r.json())
     .then((data) => {
