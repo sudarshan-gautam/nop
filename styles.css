@@ -60,7 +60,7 @@ img { display: block; max-width: 100%; }
 .nop-tiles span {
   display: inline-flex; align-items: center; justify-content: center;
   width: 30px; height: 30px;
-  background: #0b4a9f; color: #ffffff;
+  background: #0060a4; color: #ffffff;
   font-family: 'Times New Roman', Times, Georgia, serif;
   font-weight: 800; font-size: 18px; border-radius: 2px;
 }
@@ -75,7 +75,7 @@ img { display: block; max-width: 100%; }
   font-weight: 700; font-size: 26px; color: var(--text);
 }
 .site-footer .nop-logo { justify-content: center; margin-bottom: 14px; }
-.site-footer .nop-tiles span { width: 24px; height: 24px; font-size: 14px; background: #135cc2; }
+.site-footer .nop-tiles span { width: 24px; height: 24px; font-size: 14px; background: #0060a4; }
 .site-footer .nop-online,
 .site-footer .nop-patrika,
 .site-footer .nop-sep { color: #ffffff; font-size: 21px; }
@@ -204,7 +204,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
   cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
   transition: background 0.15s ease, color 0.15s ease;
 }
-.stories-scroll-btn:hover { background: #0b4a9f; color: #fff; border-color: #0b4a9f; }
+.stories-scroll-btn:hover { background: #0060a4; color: #fff; border-color: #0060a4; }
 .stories-track {
   display: grid; grid-auto-flow: column; grid-auto-columns: 160px;
   gap: 12px; overflow-x: auto; padding-bottom: 4px; scroll-behavior: smooth;
@@ -246,7 +246,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
 }
 .story-tile-badge {
   position: absolute; top: 8px; left: 8px; z-index: 2;
-  background: #0b4a9f; color: #fff; font-size: 10px; font-weight: 800;
+  background: #0060a4; color: #fff; font-size: 10px; font-weight: 800;
   padding: 3px 7px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.05em;
 }
 .story-tile-title {
@@ -278,7 +278,7 @@ body.is-scrolled .sticky-nav-logo { display: inline-flex; }
   box-shadow: 0 1px 4px rgba(11, 74, 159, 0.08);
 }
 .trio-badge {
-  display: inline-block; background: #0b4a9f; color: #ffffff;
+  display: inline-block; background: #0060a4; color: #ffffff;
   font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
   padding: 4px 12px; border-radius: 3px; margin-bottom: 12px;
 }
