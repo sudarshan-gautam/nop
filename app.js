@@ -598,7 +598,8 @@ if (document.getElementById('frontPage')) {
       const rails = document.querySelectorAll('.sticky-ad-rail');
       if (footer && rails.length) {
         const footerTop = footer.getBoundingClientRect().top;
-        const hideRails = footerTop < 726;
+        const railBottom = rails[0].getBoundingClientRect().bottom;
+        const hideRails = railBottom + 12 > footerTop;
         rails.forEach((r) => r.classList.toggle('ad-hidden', hideRails));
       }
     };
