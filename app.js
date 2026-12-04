@@ -386,7 +386,7 @@ document.querySelectorAll('[data-cat]').forEach((btn) => {
 });
 
 if (document.getElementById('frontPage')) {
-  fetch('data/articles.json')
+  fetch('data/published.json')
     .then((r) => r.json())
     .then((data) => {
       allArticles = data.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
