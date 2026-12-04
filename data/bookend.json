@@ -1,0 +1,87 @@
+{
+  "bookendVersion": "v1.0",
+  "shareProviders": [
+    "facebook",
+    "twitter",
+    "linkedin",
+    "email"
+  ],
+  "components": [
+    {
+      "type": "heading",
+      "text": "More Stories from Nepal Online Patrika"
+    },
+    {
+      "type": "small",
+      "title": "Nepal’s Clean Hydropower Export Surge",
+      "url": "https://nop.com.np/stories/nepal-clean-hydropower-exports.html",
+      "image": "https://nop.com.np/assets/articles/himalaya-hydropower.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Electric Transit in Kathmandu Valley",
+      "url": "https://nop.com.np/stories/kathmandu-electric-transit-corridors.html",
+      "image": "https://nop.com.np/assets/articles/kathmandu-urban.jpg"
+    },
+    {
+      "type": "small",
+      "title": "How QR Payments Reshaped Nepal Retail",
+      "url": "https://nop.com.np/stories/qr-payments-transform-nepal-retail.html",
+      "image": "https://nop.com.np/assets/articles/digital-payments.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Sustainable Himalayan Trekking Trails",
+      "url": "https://nop.com.np/stories/himalayan-sustainable-trekking-trails.html",
+      "image": "https://nop.com.np/assets/articles/himalayan-trekking.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Nepal Cricket Prepares for Home Series",
+      "url": "https://nop.com.np/stories/nepal-cricket-home-series-prep.html",
+      "image": "https://nop.com.np/assets/articles/aviation-tourism.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Preserving Patan’s Living Heritage",
+      "url": "https://nop.com.np/stories/patan-living-heritage-preservation.html",
+      "image": "https://nop.com.np/assets/articles/kathmandu-heritage.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Rural Road Paving Connects Hill Districts Ahead of Monsoon",
+      "url": "https://nop.com.np/stories/rural-road-paving-connects-hill-districts-ahead-of-monsoon.html",
+      "image": "https://nop.com.np/assets/articles/himalaya-hydropower.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Parliamentary Committees Review Federal Civil Service Implementation",
+      "url": "https://nop.com.np/stories/parliamentary-committees-review-federal-civil-service-implementation.html",
+      "image": "https://nop.com.np/assets/articles/kathmandu-urban.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Provincial Assemblies Debate Fiscal Transfer Formulas for Next Budget",
+      "url": "https://nop.com.np/stories/provincial-assemblies-debate-fiscal-transfer-formulas-for-next-budget.html",
+      "image": "https://nop.com.np/assets/articles/global-finance.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Election Commission Updates Digital Voter Roll Verification Portal",
+      "url": "https://nop.com.np/stories/election-commission-updates-digital-voter-roll-verification-portal.html",
+      "image": "https://nop.com.np/assets/articles/digital-payments.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Local Mayors Push for Greater Urban Planning Autonomy",
+      "url": "https://nop.com.np/stories/local-mayors-push-for-greater-urban-planning-autonomy.html",
+      "image": "https://nop.com.np/assets/articles/kathmandu-urban.jpg"
+    },
+    {
+      "type": "small",
+      "title": "Bilateral Connectivity Talks Focus on Cross-Border Power and Transit",
+      "url": "https://nop.com.np/stories/bilateral-connectivity-talks-focus-on-cross-border-power-and-transit.html",
+      "image": "https://nop.com.np/assets/articles/himalaya-hydropower.jpg"
+    }
+  ]
+}
