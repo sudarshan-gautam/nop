@@ -375,10 +375,81 @@ if (loadMoreBtn) {
 
 const searchInput = document.getElementById('searchInput');
 if (searchInput) {
+  const searchBox = searchInput.closest('.search-box');
+  let dd = null;
+  if (searchBox) {
+    const ico = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    ico.setAttribute('viewBox', '0 0 24 24');
+    ico.setAttribute('fill', 'none');
+    ico.setAttribute('stroke', 'currentColor');
+    ico.setAttribute('stroke-width', '2');
+    ico.setAttribute('class', 'search-box-icon');
+    ico.setAttribute('aria-hidden', 'true');
+    ico.innerHTML = '<circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>';
+    searchBox.prepend(ico);
+
+    dd = document.createElement('div');
+    dd.className = 'live-search-dd';
+    dd.id = 'liveSearchDropdown';
+    searchBox.appendChild(dd);
+    document.addEventListener('click', (e) => {
+      if (!searchBox.contains(e.target)) dd.classList.remove('open');
+    });
+  }
+
+  let cachedPosts = null;
+  const isNestedPage = window.location.pathname.includes('/articles/') || window.location.pathname.includes('/category/');
+  const basePath = isNestedPage ? '../' : '';
+
+  const renderLivePostResults = (qVal) => {
+    if (!dd) return;
+    const term = qVal.trim().toLowerCase();
+    if (!term) {
+      dd.classList.remove('open');
+      dd.innerHTML = '';
+      return;
+    }
+    const source = allArticles.length ? allArticles : (cachedPosts || []);
+    const hits = source
+      .filter((a) =>
+        a.title.toLowerCase().includes(term) ||
+        (a.deck && a.deck.toLowerCase().includes(term)) ||
+        (a.author && a.author.toLowerCase().includes(term)) ||
+        (Array.isArray(a.tags) && a.tags.some((t) => t.toLowerCase().includes(term)))
+      )
+      .slice(0, 8);
+    dd.innerHTML = hits.length
+      ? hits
+          .map(
+            (h) => `
+          <a class="live-search-item" href="${basePath}articles/${h.slug}.html">
+            <img src="${basePath}${h.image}" alt="" loading="lazy" />
+            <div>
+              <div class="live-search-item-title">${h.title}</div>
+              <div class="live-search-item-meta">${h.category} · ${h.publishedAt ? h.publishedAt.slice(0, 10) : ''}</div>
+            </div>
+          </a>`
+          )
+          .join('')
+      : '<div style="padding:12px;font-size:13px;color:var(--muted);">No matching posts found.</div>';
+    dd.classList.add('open');
+  };
+
   searchInput.oninput = (e) => {
     query = e.target.value;
     catVisibleCount = 8;
-    renderNewsroom();
+    if (document.getElementById('frontPage')) renderNewsroom();
+    if (!allArticles.length && !cachedPosts) {
+      fetch(`${basePath}data/published.json`)
+        .then((r) => r.json())
+        .then((data) => {
+          cachedPosts = data.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+          renderLivePostResults(e.target.value);
+        })
+        .catch(() => {});
+    } else {
+      renderLivePostResults(e.target.value);
+    }
   };
 }
 
@@ -501,48 +572,52 @@ if (document.getElementById('frontPage')) {
     });
 }
 
-// App-Like Mobile/Tablet Bottom Bar, Sections Drawer & Saved Stories (No PWA)
+// App-Like Mobile/Tablet/Desktop Bottom Bar, Sticky Nav Logo, Categories, Recent & Trending
 (function initAppShell() {
   const isNested = window.location.pathname.includes('/articles/') || window.location.pathname.includes('/category/');
   const base = isNested ? '../' : '';
-  const SAVED_KEY = 'nop_saved_articles';
 
-  function getSaved() {
-    try { return JSON.parse(localStorage.getItem(SAVED_KEY) || '[]'); } catch { return []; }
-  }
-  function setSaved(list) {
-    localStorage.setItem(SAVED_KEY, JSON.stringify(list));
-  }
-
-  // Article Save Bookmark Button
-  const saveBtn = document.getElementById('saveArticleBtn');
-  if (saveBtn) {
-    const slug = saveBtn.dataset.slug;
-    const syncSaveBtn = () => {
-      const exists = getSaved().some((x) => x.slug === slug);
-      saveBtn.classList.toggle('saved', exists);
-      saveBtn.textContent = exists ? '★ Saved' : '☆ Save';
-    };
-    syncSaveBtn();
-    saveBtn.onclick = () => {
-      const list = getSaved();
-      const idx = list.findIndex((x) => x.slug === slug);
-      if (idx >= 0) list.splice(idx, 1);
-      else list.unshift({ slug, title: saveBtn.dataset.title, category: saveBtn.dataset.category });
-      setSaved(list);
-      syncSaveBtn();
-    };
+  // Inject compact logo into sticky header nav when scrolling
+  const navInner = document.querySelector('.nav-inner');
+  if (navInner && !navInner.querySelector('.sticky-nav-logo')) {
+    const logoLink = document.createElement('a');
+    logoLink.className = 'sticky-nav-logo';
+    logoLink.href = `${base}index.html`;
+    logoLink.setAttribute('aria-label', 'Nepal Online Patrika Home');
+    logoLink.innerHTML = `
+      <span class="nop-logo">
+        <span class="nop-tiles"><span>N</span><span>E</span><span>P</span><span>A</span><span>L</span></span>
+        <span class="nop-online">ONLINE</span>
+        <span class="nop-sep" aria-hidden="true">|</span>
+        <span class="nop-patrika">पत्रिका</span>
+      </span>`;
+    navInner.prepend(logoLink);
+    const syncSticky = () => document.body.classList.toggle('is-scrolled', window.scrollY > 65);
+    window.addEventListener('scroll', syncSticky, { passive: true });
+    syncSticky();
   }
 
-  // Inject Mobile/Tablet Bottom App Bar & Drawer
+  // Inject Bottom App Bar with monochrome off-white icons (Home, Categories, Recent, Trending)
   const bar = document.createElement('nav');
   bar.className = 'mob-app-bar';
-  bar.setAttribute('aria-label', 'Mobile navigation');
+  bar.setAttribute('aria-label', 'App navigation');
   bar.innerHTML = `
-    <a class="mob-tab${!isNested ? ' active' : ''}" href="${base}index.html"><span class="ico">🏠</span><span>Home</span></a>
-    <button class="mob-tab" id="mobSectionsBtn" type="button"><span class="ico">🗂️</span><span>Sections</span></button>
-    <button class="mob-tab" id="mobSearchBtn" type="button"><span class="ico">🔍</span><span>Search</span></button>
-    <button class="mob-tab" id="mobSavedBtn" type="button"><span class="ico">🔖</span><span>Saved</span></button>
+    <a class="mob-tab${!isNested ? ' active' : ''}" href="${base}index.html">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg></span>
+      <span>Home</span>
+    </a>
+    <button class="mob-tab" id="mobCategoriesBtn" type="button">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+      <span>Categories</span>
+    </button>
+    <button class="mob-tab" id="mobRecentBtn" type="button">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg></span>
+      <span>Recent</span>
+    </button>
+    <button class="mob-tab" id="mobTrendingBtn" type="button">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>
+      <span>Trending</span>
+    </button>
   `;
   document.body.appendChild(bar);
 
@@ -551,7 +626,7 @@ if (document.getElementById('frontPage')) {
   drawerBg.innerHTML = `
     <div class="app-drawer" role="dialog" aria-modal="true">
       <div class="app-drawer-head">
-        <strong id="appDrawerTitle" style="font-size:18px;">Sections</strong>
+        <strong id="appDrawerTitle" style="font-size:18px;">Categories</strong>
         <button id="appDrawerClose" type="button" style="background:transparent;border:none;font-size:20px;cursor:pointer;color:var(--text);">✕</button>
       </div>
       <div id="appDrawerBody"></div>
@@ -563,8 +638,31 @@ if (document.getElementById('frontPage')) {
   drawerBg.onclick = (e) => { if (e.target === drawerBg) closeDrawer(); };
   document.getElementById('appDrawerClose').onclick = closeDrawer;
 
-  document.getElementById('mobSectionsBtn').onclick = () => {
-    document.getElementById('appDrawerTitle').textContent = 'News Sections';
+  const getPosts = async () => {
+    if (allArticles.length) return allArticles;
+    const data = await fetch(`${base}data/published.json`).then((r) => r.json());
+    return data.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  };
+
+  const renderDrawerPosts = (list) =>
+    list
+      .map(
+        (a) => `
+      <div class="saved-row" style="align-items:center;">
+        <div style="display:flex;gap:10px;align-items:center;">
+          <img src="${base}${a.image}" alt="" style="width:58px;height:42px;object-fit:cover;border-radius:4px;flex-shrink:0;" loading="lazy" />
+          <div>
+            <span class="cat-tag" style="margin-bottom:2px;">${a.category}</span><br/>
+            <a href="${base}articles/${a.slug}.html">${a.title}</a>
+            <div style="font-size:11px;color:var(--muted);margin-top:2px;">${a.publishedAt ? a.publishedAt.slice(0, 10) : ''}</div>
+          </div>
+        </div>
+      </div>`
+      )
+      .join('');
+
+  document.getElementById('mobCategoriesBtn').onclick = () => {
+    document.getElementById('appDrawerTitle').textContent = 'Categories';
     document.getElementById('appDrawerBody').innerHTML = `
       <div class="app-drawer-grid">
         ${HOME_CATEGORIES.map((c) => {
@@ -575,55 +673,29 @@ if (document.getElementById('frontPage')) {
     drawerBg.classList.add('open');
   };
 
-  document.getElementById('mobSavedBtn').onclick = () => {
-    document.getElementById('appDrawerTitle').textContent = 'Saved Articles';
-    const renderSaved = () => {
-      const list = getSaved();
-      document.getElementById('appDrawerBody').innerHTML = list.length
-        ? list.map((s) => `
-          <div class="saved-row">
-            <div>
-              <span class="cat-tag" style="margin-bottom:2px;">${s.category || 'News'}</span><br/>
-              <a href="${base}articles/${s.slug}.html">${s.title}</a>
-            </div>
-            <button class="save-story-btn" type="button" data-rm="${s.slug}">Remove</button>
-          </div>`).join('')
-        : '<p style="color:var(--muted);font-size:15px;">No saved stories yet. Tap <strong>☆ Save</strong> on any article to bookmark it here.</p>';
-      document.querySelectorAll('[data-rm]').forEach((b) => {
-        b.onclick = () => {
-          setSaved(getSaved().filter((x) => x.slug !== b.dataset.rm));
-          renderSaved();
-        };
-      });
-    };
-    renderSaved();
+  document.getElementById('mobRecentBtn').onclick = async () => {
+    document.getElementById('appDrawerTitle').textContent = 'Recent Posts';
+    document.getElementById('appDrawerBody').innerHTML = '<p style="color:var(--muted);">Loading recent posts...</p>';
     drawerBg.classList.add('open');
+    const posts = await getPosts();
+    document.getElementById('appDrawerBody').innerHTML = renderDrawerPosts(posts.slice(0, 20));
   };
 
-  document.getElementById('mobSearchBtn').onclick = () => {
-    const deskSearch = document.getElementById('searchInput');
-    if (deskSearch && !isNested) {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      setTimeout(() => deskSearch.focus(), 250);
-      return;
-    }
-    document.getElementById('appDrawerTitle').textContent = 'Search Nepal Online Patrika';
-    document.getElementById('appDrawerBody').innerHTML = `
-      <input id="mobSearchInput" type="search" placeholder="Type keyword (e.g. Kathmandu, Cricket, AI)..." style="width:100%;padding:10px 12px;font-size:15px;border:1px solid var(--border);border-radius:6px;background:var(--bg-alt);color:var(--text);margin-bottom:12px;" />
-      <div id="mobSearchResults"></div>
-    `;
+  document.getElementById('mobTrendingBtn').onclick = async () => {
+    document.getElementById('appDrawerTitle').textContent = 'Trending News';
+    document.getElementById('appDrawerBody').innerHTML = '<p style="color:var(--muted);">Loading trending news...</p>';
     drawerBg.classList.add('open');
-    const inp = document.getElementById('mobSearchInput');
-    inp.focus();
-    fetch(`${base}data/published.json`).then((r) => r.json()).then((data) => {
-      inp.oninput = () => {
-        const q = inp.value.trim().toLowerCase();
-        if (!q) { document.getElementById('mobSearchResults').innerHTML = ''; return; }
-        const hits = data.filter((a) => a.title.toLowerCase().includes(q) || a.deck.toLowerCase().includes(q)).slice(0, 8);
-        document.getElementById('mobSearchResults').innerHTML = hits.length
-          ? hits.map((h) => `<div class="saved-row"><a href="${base}articles/${h.slug}.html">${h.title}</a></div>`).join('')
-          : '<p style="color:var(--muted);">No matching stories found.</p>';
-      };
-    });
+    const posts = await getPosts();
+    // Pick top diverse trending stories across categories
+    const seenCats = new Set();
+    const trending = [];
+    for (const p of posts) {
+      if (!seenCats.has(p.category)) {
+        seenCats.add(p.category);
+        trending.push(p);
+      }
+      if (trending.length >= 11) break;
+    }
+    document.getElementById('appDrawerBody').innerHTML = renderDrawerPosts(trending);
   };
 })();
