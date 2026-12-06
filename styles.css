@@ -551,6 +551,40 @@ body.is-scrolled .sticky-ad-rail { top: 52px; }
   color: #8cc9f7;
   text-decoration-color: #8cc9f7;
 }
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0 24px;
+  font-size: 15px;
+  line-height: 1.5;
+  background: var(--bg);
+  border: 1.5px solid #0060a4;
+}
+.article-body thead th {
+  background: #0060a4;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 11px 14px;
+  border: 1px solid #0b4f86;
+}
+.article-body tbody td {
+  padding: 10px 14px;
+  border: 1px solid rgba(0, 96, 164, 0.45);
+  color: var(--text);
+  vertical-align: top;
+}
+.article-body tbody tr:nth-child(even) {
+  background: rgba(0, 96, 164, 0.08);
+}
+@media (max-width: 720px) {
+  .article-body table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-size: 14px;
+  }
+}
 .inline-related {
   margin: 18px 0; padding: 4px 0 4px 14px;
   background: transparent; border: none;
