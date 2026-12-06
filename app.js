@@ -13,6 +13,8 @@ let activeCategory = 'All';
 let activeSubcategory = 'All';
 let catVisibleCount = 8;
 let query = '';
+const toCatSlug = (cat) => String(cat || 'news').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const articleHref = (a) => `news/${toCatSlug(a.category)}/${a.slug}.html`;
 
 const SUBCATEGORIES = {
   Sport: ['Cricket', 'Football', 'Athletics', 'Volleyball'],
@@ -66,7 +68,7 @@ const HOME_CATEGORIES = [
 function cardHtml(a) {
   return `
     <article class="story-card">
-      <a href="articles/${a.slug}.html">
+      <a href="${articleHref(a)}">
         <img src="${a.image}" alt="${a.imageAlt || a.title}" title="${a.imageAlt || a.title}" loading="lazy" decoding="async" />
         <span class="cat-tag">${a.category}${a.subcategory ? ` · ${a.subcategory}` : ''}</span>
         <h3>${a.title}</h3>
@@ -143,7 +145,7 @@ function renderNewsroom() {
         const Heading = idx === 0 ? 'h1' : 'h2';
         return `
       <article class="trio-story">
-        <a href="articles/${item.slug}.html">
+        <a href="${articleHref(item)}">
           <span class="trio-badge">${item.category}${item.subcategory ? ` · ${item.subcategory}` : ''}</span>
           <${Heading}>${item.title}</${Heading}>
           <img src="${item.image}" alt="${item.title}" ${idx > 0 ? 'loading="lazy"' : ''} />
@@ -188,7 +190,7 @@ function renderNewsroom() {
         return `
           <div class="dual-col">
             ${secHead(cat)}
-            <a class="dual-lead" href="articles/${first.slug}.html">
+            <a class="dual-lead" href="${articleHref(first)}">
               <img src="${first.image}" alt="${first.title}" loading="lazy" />
               <h3>${first.title}</h3>
               <p>${first.deck}</p>
@@ -196,7 +198,7 @@ function renderNewsroom() {
             ${rest
               .map(
                 (r) => `
-              <a class="dual-list-item" href="articles/${r.slug}.html">
+              <a class="dual-list-item" href="${articleHref(r)}">
                 <h4>${r.title}</h4>
               </a>`
               )
@@ -208,14 +210,14 @@ function renderNewsroom() {
         <section class="section-block" aria-label="Politics">
           ${secHead('Politics')}
           <div class="layout-bbc-feature">
-            <a class="bbc-lead" href="articles/${pol[0].slug}.html">
+            <a class="bbc-lead" href="${articleHref(pol[0])}">
               <img src="${pol[0].image}" alt="${pol[0].title}" loading="lazy" />
               <h3>${pol[0].title}</h3>
               <p>${pol[0].deck}</p>
             </a>
             ${pol.length > 1 ? `<div class="bbc-side-list">
               ${pol.slice(1).map((p) => `
-                <a class="bbc-side-row" href="articles/${p.slug}.html">
+                <a class="bbc-side-row" href="${articleHref(p)}">
                   <h4>${p.title}</h4>
                   <img src="${p.image}" alt="${p.title}" loading="lazy" />
                 </a>`).join('')}
@@ -228,14 +230,14 @@ function renderNewsroom() {
           ${secHead('Business')}
           <div class="layout-nyt-columns">
             <div class="nyt-col">
-              <a href="articles/${bus[0].slug}.html">
+              <a href="${articleHref(bus[0])}">
                 <img src="${bus[0].image}" alt="${bus[0].title}" loading="lazy" />
                 <h3>${bus[0].title}</h3>
                 <p>${bus[0].deck}</p>
               </a>
             </div>
             ${bus[1] ? `<div class="nyt-col">
-              <a href="articles/${bus[1].slug}.html">
+              <a href="${articleHref(bus[1])}">
                 <img src="${bus[1].image}" alt="${bus[1].title}" loading="lazy" />
                 <h3>${bus[1].title}</h3>
                 <p>${bus[1].deck}</p>
@@ -243,7 +245,7 @@ function renderNewsroom() {
             </div>` : ''}
             ${bus.length > 2 ? `<div class="nyt-col">
               ${bus.slice(2, 4).map((b) => `
-                <a class="nyt-brief" href="articles/${b.slug}.html">
+                <a class="nyt-brief" href="${articleHref(b)}">
                   <h4>${b.title}</h4>
                   <p>${b.deck}</p>
                 </a>`).join('')}
@@ -262,7 +264,7 @@ function renderNewsroom() {
       const secSport = spt.length ? `
         <section class="section-block" aria-label="Sport">
           ${secHead('Sport')}
-          <a class="layout-sport-hero" href="articles/${spt[0].slug}.html">
+          <a class="layout-sport-hero" href="${articleHref(spt[0])}">
             <img src="${spt[0].image}" alt="${spt[0].title}" loading="lazy" />
             <div>
               <span class="cat-tag">${spt[0].subcategory || 'Sport'}</span>
@@ -294,7 +296,7 @@ function renderNewsroom() {
           ${secHead('Weather')}
           <div class="layout-compact-2x2">
             ${wth.map((w) => `
-              <a class="compact-card" href="articles/${w.slug}.html">
+              <a class="compact-card" href="${articleHref(w)}">
                 <img src="${w.image}" alt="${w.title}" loading="lazy" />
                 <div>
                   <h3>${w.title}</h3>
@@ -375,8 +377,7 @@ if (searchInput) {
   }
 
   let cachedPosts = null;
-  const isNestedPage = window.location.pathname.includes('/articles/') || window.location.pathname.includes('/category/');
-  const basePath = isNestedPage ? '../' : '';
+  const basePath = window.location.pathname.includes('/news/') ? '../../' : (window.location.pathname.includes('/category/') || window.location.pathname.includes('/articles/')) ? '../' : '';
 
   const renderLivePostResults = (qVal) => {
     if (!dd) return;
@@ -399,7 +400,7 @@ if (searchInput) {
       ? hits
           .map(
             (h) => `
-          <a class="live-search-item" href="${basePath}articles/${escHtml(h.slug)}.html">
+          <a class="live-search-item" href="${basePath}${articleHref(h)}">
             <img src="${basePath}${escHtml(h.image)}" alt="" loading="lazy" />
             <div>
               <div class="live-search-item-title">${escHtml(h.title)}</div>
@@ -579,9 +580,9 @@ if (document.getElementById('frontPage')) {
                 title: a.title,
                 text: a.deck || '',
                 image: a.image,
-                url: `articles/${a.slug}.html`
+                url: articleHref(a)
               }))
-            : [{ category: st.category, title: st.title, text: '', image: st.cover, url: `articles/${st.slug}.html` }];
+            : [{ category: st.category, title: st.title, text: '', image: st.cover, url: `news/${toCatSlug(st.category)}/${st.slug}.html` }];
           items.forEach((item) => {
             allStorySlides.push(item);
             storyCount++;
@@ -662,8 +663,7 @@ if (document.getElementById('frontPage')) {
 
 // App-Like Mobile/Tablet/Desktop Bottom Bar, Sticky Nav Logo, Categories, Recent & Trending
 (function initAppShell() {
-  const isNested = window.location.pathname.includes('/articles/') || window.location.pathname.includes('/category/');
-  const base = isNested ? '../' : '';
+  const base = window.location.pathname.includes('/news/') ? '../../' : (window.location.pathname.includes('/category/') || window.location.pathname.includes('/articles/')) ? '../' : '';
 
   // Inject compact logo into sticky header nav when scrolling
   const navInner = document.querySelector('.nav-inner');
@@ -798,7 +798,7 @@ if (document.getElementById('frontPage')) {
           <img src="${base}${escHtml(a.image)}" alt="" style="width:58px;height:42px;object-fit:cover;border-radius:4px;flex-shrink:0;" loading="lazy" />
           <div>
             <span class="cat-tag" style="margin-bottom:2px;">${escHtml(a.category)}</span><br/>
-            <a href="${base}articles/${escHtml(a.slug)}.html">${escHtml(a.title)}</a>
+            <a href="${base}${articleHref(a)}">${escHtml(a.title)}</a>
             <div style="font-size:11px;color:var(--muted);margin-top:2px;">${a.publishedAt ? escHtml(a.publishedAt.slice(0, 10)) : ''}</div>
           </div>
         </div>

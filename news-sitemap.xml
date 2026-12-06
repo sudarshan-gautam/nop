@@ -3,7 +3,7 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://nop.com.np/articles/gta-6-launch-patches-pc-release-guide-2026.html</loc>
+    <loc>https://nop.com.np/news/blogs/gta-6-launch-patches-pc-release-guide-2026.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -19,7 +19,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/best-budget-phone-2026-pixel-9a-galaxy-a56-nothing-phone-review.html</loc>
+    <loc>https://nop.com.np/news/blogs/best-budget-phone-2026-pixel-9a-galaxy-a56-nothing-phone-review.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -35,7 +35,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/best-coffee-maker-2026-moccamaster-breville-oxo-ninja-guide.html</loc>
+    <loc>https://nop.com.np/news/blogs/best-coffee-maker-2026-moccamaster-breville-oxo-ninja-guide.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -51,7 +51,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/tottenham-vs-arsenal-newcastle-sunderland-real-madrid-results-dec-6-2026.html</loc>
+    <loc>https://nop.com.np/news/sport/tottenham-vs-arsenal-newcastle-sunderland-real-madrid-results-dec-6-2026.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -67,7 +67,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/best-travel-backpack-2026-peak-design-osprey-aer-cotopaxi-guide.html</loc>
+    <loc>https://nop.com.np/news/blogs/best-travel-backpack-2026-peak-design-osprey-aer-cotopaxi-guide.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -83,7 +83,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/best-hiking-boots-2026-salomon-merrell-hoka-scarpa-guide.html</loc>
+    <loc>https://nop.com.np/news/blogs/best-hiking-boots-2026-salomon-merrell-hoka-scarpa-guide.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -99,7 +99,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/best-office-chair-2026-herman-miller-steelcase-branch-secretlab-guide.html</loc>
+    <loc>https://nop.com.np/news/blogs/best-office-chair-2026-herman-miller-steelcase-branch-secretlab-guide.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -115,7 +115,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/nepal-10th-national-games-karnali-stadium-npl-floodlit-grounds-2026.html</loc>
+    <loc>https://nop.com.np/news/sport/nepal-10th-national-games-karnali-stadium-npl-floodlit-grounds-2026.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -131,7 +131,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/uefa-champions-league-matchday-6-barcelona-man-city-arsenal-real-madrid-2026.html</loc>
+    <loc>https://nop.com.np/news/sport/uefa-champions-league-matchday-6-barcelona-man-city-arsenal-real-madrid-2026.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -147,7 +147,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/nepal-dhm-weather-forecast-himalayan-snowfall-subzero-jumla-2026.html</loc>
+    <loc>https://nop.com.np/news/weather/nepal-dhm-weather-forecast-himalayan-snowfall-subzero-jumla-2026.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -163,7 +163,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/nrn-global-health-conference-janakpurdham-declaration-reverse-migration-2026.html</loc>
+    <loc>https://nop.com.np/news/health/nrn-global-health-conference-janakpurdham-declaration-reverse-migration-2026.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -179,7 +179,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/opinion-nepal-brain-drain-paradox-uk-student-visas-health-diaspora-2026.html</loc>
+    <loc>https://nop.com.np/news/opinion/opinion-nepal-brain-drain-paradox-uk-student-visas-health-diaspora-2026.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -195,7 +195,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/blog-nepal-2026-infrastructure-pivot-hydropower-stadiums-ai-compute.html</loc>
+    <loc>https://nop.com.np/news/blogs/blog-nepal-2026-infrastructure-pivot-hydropower-stadiums-ai-compute.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -211,7 +211,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/oxford-cari-heart-ai-nhs-heart-attack-prediction-2026.html</loc>
+    <loc>https://nop.com.np/news/science/oxford-cari-heart-ai-nhs-heart-attack-prediction-2026.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -227,7 +227,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/uk-revokes-university-sponsor-licences-student-protests-psw-crisis.html</loc>
+    <loc>https://nop.com.np/news/education/uk-revokes-university-sponsor-licences-student-protests-psw-crisis.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -243,7 +243,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/kakakiki-nepali-film-box-office-collapse-staged-police-stunt-backlash.html</loc>
+    <loc>https://nop.com.np/news/entertainment/kakakiki-nepali-film-box-office-collapse-staged-police-stunt-backlash.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -259,7 +259,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/kalikot-court-grants-bail-khagendra-neupane-deuda-singer-video-leak-case.html</loc>
+    <loc>https://nop.com.np/news/entertainment/kalikot-court-grants-bail-khagendra-neupane-deuda-singer-video-leak-case.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -275,7 +275,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/nepal-seeks-3-71-trillion-infrastructure-investment-ai-data-centres.html</loc>
+    <loc>https://nop.com.np/news/technology/nepal-seeks-3-71-trillion-infrastructure-investment-ai-data-centres.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -291,7 +291,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/nepali-congress-split-deuba-faction-rival-convention-gagan-thapa-warnings.html</loc>
+    <loc>https://nop.com.np/news/politics/nepali-congress-split-deuba-faction-rival-convention-gagan-thapa-warnings.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
@@ -307,7 +307,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/nvidia-jensen-huang-senate-hearing-smuggled-chips-market-slide.html</loc>
+    <loc>https://nop.com.np/news/business/nvidia-jensen-huang-senate-hearing-smuggled-chips-market-slide.html</loc>
     <news:news>
       <news:publication>
         <news:name>Nepal Online Patrika</news:name>
