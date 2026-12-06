@@ -747,7 +747,7 @@ if (document.getElementById('frontPage')) {
   bar.className = 'mob-app-bar';
   bar.setAttribute('aria-label', 'App navigation');
   bar.innerHTML = `
-    <a class="mob-tab${!isNested ? ' active' : ''}" href="${base}index.html">
+    <a class="mob-tab${!base ? ' active' : ''}" href="${base}index.html">
       <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg></span>
       <span>Home</span>
     </a>
