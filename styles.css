@@ -519,7 +519,19 @@ body.is-scrolled .sticky-ad-rail { top: 52px; }
 }
 .article-author { color: var(--text); font-size: 14.5px; }
 .article-submeta { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; color: var(--muted); }
-.article-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.article-hero img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-radius: 6px; }
+@media (max-width: 720px) {
+  .container { width: 100%; padding-left: 12px; padding-right: 12px; }
+  .article-wrap {
+    width: 100%;
+    margin: 10px 0 24px;
+    padding: 16px 14px;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+  }
+  .article-body p { font-size: 17px; line-height: 1.68; text-align: left; }
+}
 .article-caption { font-size: 12.5px; color: var(--muted); margin: 6px 0 22px; }
 .article-body p {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
