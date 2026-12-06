@@ -1,5 +1,7 @@
 # Private local files & local CMS — never commit to public repo
 PROJECT_MEMORY.md
+news-writing-rules.md
+how-to-write.md
 admin/
 .env
 .env.*

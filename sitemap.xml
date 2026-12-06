@@ -3,1910 +3,196 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nop.com.np/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://nop.com.np/about.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/ownership.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/editorial-policy.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/editorial-team.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/fact-checking.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/correction-policy.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/ethics-policy.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/code-of-conduct.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/advertising-policy.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://nop.com.np/disclaimer.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://nop.com.np/privacy-policy.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://nop.com.np/terms.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://nop.com.np/contact.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/politics.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/business.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/technology.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/science.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/sport.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/health.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/education.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/weather.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/entertainment.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/opinion.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://nop.com.np/category/blogs.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://nop.com.np/stories/index.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/nepal-clean-hydropower-exports.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/kathmandu-electric-transit-corridors.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/qr-payments-transform-nepal-retail.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/himalayan-sustainable-trekking-trails.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/nepal-cricket-home-series-prep.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/patan-living-heritage-preservation.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/rural-road-paving-connects-hill-districts-ahead-of-monsoon.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/parliamentary-committees-review-federal-civil-service-implementation.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/provincial-assemblies-debate-fiscal-transfer-formulas-for-next-budget.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/election-commission-updates-digital-voter-roll-verification-portal.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/local-mayors-push-for-greater-urban-planning-autonomy.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/bilateral-connectivity-talks-focus-on-cross-border-power-and-transit.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/nepal-clean-energy-grid-expansion-regional-power-trade.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/pokhara-regional-airport-expands-domestic-mountain-connectivity.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/biratnagar-industrial-corridor-accelerates-customs-digitization.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/commercial-banks-strengthen-digital-lending-workflows-for-smes.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/nepal-s-hydropower-developers-explore-green-bond-financing.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/remittance-inflows-support-foreign-exchange-reserves-and-liquidity.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/kathmandu-cybersecurity-teams-adopt-zero-trust-banking-defenses.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/cross-border-qr-interoperability-expands-for-travelers-in-nepal.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/nepali-saas-startups-build-automated-accounting-tools-for-retail.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/flagship-smartphones-shift-focus-to-on-device-ai-and-battery-life.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/universities-launch-open-source-nepali-nlp-benchmarks.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/telecom-operators-upgrade-fiber-backhaul-in-mid-hill-districts.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/chitwan-community-forests-report-steady-wildlife-corridor-recovery.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/glaciologists-deploy-automated-sensors-across-high-himalayan-basins.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/astronomers-map-high-altitude-sky-clarity-for-regional-observatories.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/botanists-catalog-endemic-medicinal-flora-in-mid-hill-forests.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/seismic-monitoring-network-adds-low-latency-valley-stations.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/solar-microgrid-trials-test-high-efficiency-bifacial-panels.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/nepal-cricket-squad-sharpens-death-overs-bowling-ahead-of-home-series.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/domestic-t20-franchise-league-draws-record-youth-attendance.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/national-women-s-cricket-team-expands-regional-tour-schedule.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/a-division-football-clubs-invest-in-youth-academy-pipelines.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/national-football-camp-focuses-on-high-press-tactical-transitions.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/pokhara-hosts-high-altitude-trail-running-championship.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/municipal-water-supply-upgrades-reach-outer-kathmandu-wards.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/kathmandu-hospitals-expand-telemedicine-links-to-mountain-clinics.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/public-health-drive-promotes-early-screening-for-hypertension-and-diabet.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/nutritionists-highlight-benefits-of-traditional-millet-and-buckwheat-die.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/maternal-care-units-upgrade-neonatal-intensive-support-in-provinces.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/doctors-urge-masking-and-indoor-filtration-during-winter-smog-peaks.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/engineering-colleges-integrate-cloud-labs-and-ai-capstone-projects.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/community-schools-adopt-solar-powered-smart-classrooms-in-hills.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/vocational-institutes-expand-hospitality-and-culinary-apprenticeships.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/universities-streamline-online-transcript-and-equivalency-services.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/early-childhood-educators-emphasize-play-based-reading-programs.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/scholarship-portals-centralize-stem-opportunities-for-undergraduates.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/meteorology-division-tracks-dry-winter-westerly-wind-pattern.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/morning-fog-advisory-issued-for-terai-highways-and-regional-airports.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/early-snowfall-boosts-winter-moisture-reserves-in-mustang-and-manang.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/kathmandu-valley-records-crisp-sunny-afternoons-after-chilly-dawns.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/pre-monsoon-thunderstorm-readiness-checklist-released-for-hill-districts.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/river-basin-hydrology-stations-calibrated-ahead-of-snowmelt-season.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/patan-artisan-cooperatives-launch-digital-craft-registry.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/nepali-independent-cinema-gains-attention-at-asian-film-festivals.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/kathmandu-music-venues-host-acoustic-fusion-nights.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/streaming-platforms-invest-in-original-nepali-drama-mini-series.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/patan-heritage-walk-combines-street-theater-and-local-gastronomy.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/pokhara-literature-and-arts-festival-announces-author-lineup.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/why-reliable-public-transit-is-kathmandu-s-smartest-economic-investment.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/balancing-clean-energy-exports-with-domestic-industrial-power.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/digital-public-infrastructure-needs-privacy-safeguards-from-day-one.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/reimagining-tourism-beyond-peak-season-crowds.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/investing-in-public-libraries-pays-dividends-for-generations.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/why-local-governments-need-stronger-climate-adaptation-budgets.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/inside-a-morning-walk-through-patan-s-quiet-stone-courtyards.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/how-cashless-tea-stalls-changed-my-daily-routine-in-kathmandu.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/notes-from-a-slow-bus-ride-along-the-mid-hill-highway.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/lessons-learned-building-a-remote-software-team-in-pokhara.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/a-weekend-guide-to-winter-birdwatching-in-chitwan-s-wetlands.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/stories/why-i-switched-back-to-cooking-with-traditional-cast-iron.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/nepal-clean-energy-grid-expansion-regional-power-trade.html</loc>
-    <lastmod>2026-12-03T08:00:00+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Nepal Accelerates Clean Hydropower Grid Expansion as Regional Electricity Exports Reach New Milestone</image:title>
-      <image:caption>Nepal Accelerates Clean Hydropower Grid Expansion as Regional Electricity Exports Reach New Milestone</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/pokhara-regional-airport-expands-domestic-mountain-connectivity.html</loc>
-    <lastmod>2026-12-03T07:50:15+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/aviation-tourism.jpg</image:loc>
-      <image:title>Pokhara Regional Airport Expands Domestic Mountain Connectivity</image:title>
-      <image:caption>Pokhara Regional Airport Expands Domestic Mountain Connectivity — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/municipal-water-supply-upgrades-reach-outer-kathmandu-wards.html</loc>
-    <lastmod>2026-12-03T07:13:02+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Municipal Water Supply Upgrades Reach Outer Kathmandu Wards</image:title>
-      <image:caption>Municipal Water Supply Upgrades Reach Outer Kathmandu Wards — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/biratnagar-industrial-corridor-accelerates-customs-digitization.html</loc>
-    <lastmod>2026-12-03T06:35:49+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/global-finance.jpg</image:loc>
-      <image:title>Biratnagar Industrial Corridor Accelerates Customs Digitization</image:title>
-      <image:caption>Biratnagar Industrial Corridor Accelerates Customs Digitization — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/chitwan-community-forests-report-steady-wildlife-corridor-recovery.html</loc>
-    <lastmod>2026-12-03T05:58:36+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Chitwan Community Forests Report Steady Wildlife Corridor Recovery</image:title>
-      <image:caption>Chitwan Community Forests Report Steady Wildlife Corridor Recovery — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/rural-road-paving-connects-hill-districts-ahead-of-monsoon.html</loc>
-    <lastmod>2026-12-03T05:21:23+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Rural Road Paving Connects Hill Districts Ahead of Monsoon</image:title>
-      <image:caption>Rural Road Paving Connects Hill Districts Ahead of Monsoon — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/patan-artisan-cooperatives-launch-digital-craft-registry.html</loc>
-    <lastmod>2026-12-03T04:45:09+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Patan Artisan Cooperatives Launch Digital Craft Registry</image:title>
-      <image:caption>Patan Artisan Cooperatives Launch Digital Craft Registry — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/parliamentary-committees-review-federal-civil-service-implementation.html</loc>
-    <lastmod>2026-12-03T04:07:56+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Parliamentary Committees Review Federal Civil Service Implementation</image:title>
-      <image:caption>Parliamentary Committees Review Federal Civil Service Implementation — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/provincial-assemblies-debate-fiscal-transfer-formulas-for-next-budget.html</loc>
-    <lastmod>2026-12-03T03:30:43+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/global-finance.jpg</image:loc>
-      <image:title>Provincial Assemblies Debate Fiscal Transfer Formulas for Next Budget</image:title>
-      <image:caption>Provincial Assemblies Debate Fiscal Transfer Formulas for Next Budget — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/election-commission-updates-digital-voter-roll-verification-portal.html</loc>
-    <lastmod>2026-12-03T02:53:30+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Election Commission Updates Digital Voter Roll Verification Portal</image:title>
-      <image:caption>Election Commission Updates Digital Voter Roll Verification Portal — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/local-mayors-push-for-greater-urban-planning-autonomy.html</loc>
-    <lastmod>2026-12-03T02:16:17+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Local Mayors Push for Greater Urban Planning Autonomy</image:title>
-      <image:caption>Local Mayors Push for Greater Urban Planning Autonomy — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/bilateral-connectivity-talks-focus-on-cross-border-power-and-transit.html</loc>
-    <lastmod>2026-12-03T01:40:03+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Bilateral Connectivity Talks Focus on Cross-Border Power and Transit</image:title>
-      <image:caption>Bilateral Connectivity Talks Focus on Cross-Border Power and Transit — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/house-panel-calls-for-faster-public-procurement-reforms.html</loc>
-    <lastmod>2026-12-03T01:02:50+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>House Panel Calls for Faster Public Procurement Reforms</image:title>
-      <image:caption>House Panel Calls for Faster Public Procurement Reforms — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/constitutional-bench-schedules-hearings-on-provincial-policing-powers.html</loc>
-    <lastmod>2026-12-03T00:25:37+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Constitutional Bench Schedules Hearings on Provincial Policing Powers</image:title>
-      <image:caption>Constitutional Bench Schedules Hearings on Provincial Policing Powers — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/foreign-policy-think-tanks-assess-nepal-s-regional-trade-diplomacy.html</loc>
-    <lastmod>2026-12-02T23:48:24+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/aviation-tourism.jpg</image:loc>
-      <image:title>Foreign Policy Think Tanks Assess Nepal’s Regional Trade Diplomacy</image:title>
-      <image:caption>Foreign Policy Think Tanks Assess Nepal’s Regional Trade Diplomacy — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/public-accounts-committee-audits-capital-expenditure-bottlenecks.html</loc>
-    <lastmod>2026-12-02T23:12:10+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/global-finance.jpg</image:loc>
-      <image:title>Public Accounts Committee Audits Capital Expenditure Bottlenecks</image:title>
-      <image:caption>Public Accounts Committee Audits Capital Expenditure Bottlenecks — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/youth-civic-groups-advocate-transparent-municipal-open-data.html</loc>
-    <lastmod>2026-12-02T22:34:57+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Youth Civic Groups Advocate Transparent Municipal Open Data</image:title>
-      <image:caption>Youth Civic Groups Advocate Transparent Municipal Open Data — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/commercial-banks-strengthen-digital-lending-workflows-for-smes.html</loc>
-    <lastmod>2026-12-02T21:57:44+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Commercial Banks Strengthen Digital Lending Workflows for SMEs</image:title>
-      <image:caption>Commercial Banks Strengthen Digital Lending Workflows for SMEs — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/nepal-s-hydropower-developers-explore-green-bond-financing.html</loc>
-    <lastmod>2026-12-02T21:20:31+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Nepal’s Hydropower Developers Explore Green Bond Financing</image:title>
-      <image:caption>Nepal’s Hydropower Developers Explore Green Bond Financing — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/remittance-inflows-support-foreign-exchange-reserves-and-liquidity.html</loc>
-    <lastmod>2026-12-02T20:43:18+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/global-finance.jpg</image:loc>
-      <image:title>Remittance Inflows Support Foreign Exchange Reserves and Liquidity</image:title>
-      <image:caption>Remittance Inflows Support Foreign Exchange Reserves and Liquidity — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/hospitality-sector-invests-in-boutique-eco-resorts-outside-valley.html</loc>
-    <lastmod>2026-12-02T20:07:04+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Hospitality Sector Invests in Boutique Eco-Resorts Outside Valley</image:title>
-      <image:caption>Hospitality Sector Invests in Boutique Eco-Resorts Outside Valley — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/carpet-and-pashmina-exporters-target-european-specialty-retail.html</loc>
-    <lastmod>2026-12-02T19:29:51+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Carpet and Pashmina Exporters Target European Specialty Retail</image:title>
-      <image:caption>Carpet and Pashmina Exporters Target European Specialty Retail — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/insurance-regulators-roll-out-micro-policy-guidelines-for-farmers.html</loc>
-    <lastmod>2026-12-02T18:52:38+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Insurance Regulators Roll Out Micro-Policy Guidelines for Farmers</image:title>
-      <image:caption>Insurance Regulators Roll Out Micro-Policy Guidelines for Farmers — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/it-outsourcing-firms-expand-engineering-teams-in-kathmandu-and-pokhara.html</loc>
-    <lastmod>2026-12-02T18:15:25+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>IT Outsourcing Firms Expand Engineering Teams in Kathmandu and Pokhara</image:title>
-      <image:caption>IT Outsourcing Firms Expand Engineering Teams in Kathmandu and Pokhara — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/domestic-cement-producers-seek-regional-export-corridors.html</loc>
-    <lastmod>2026-12-02T17:39:11+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Domestic Cement Producers Seek Regional Export Corridors</image:title>
-      <image:caption>Domestic Cement Producers Seek Regional Export Corridors — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/cold-storage-hubs-reduce-post-harvest-losses-in-terai-markets.html</loc>
-    <lastmod>2026-12-02T17:01:58+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/global-finance.jpg</image:loc>
-      <image:title>Cold Storage Hubs Reduce Post-Harvest Losses in Terai Markets</image:title>
-      <image:caption>Cold Storage Hubs Reduce Post-Harvest Losses in Terai Markets — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/kathmandu-cybersecurity-teams-adopt-zero-trust-banking-defenses.html</loc>
-    <lastmod>2026-12-02T16:24:45+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Kathmandu Cybersecurity Teams Adopt Zero-Trust Banking Defenses</image:title>
-      <image:caption>Kathmandu Cybersecurity Teams Adopt Zero-Trust Banking Defenses — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/cross-border-qr-interoperability-expands-for-travelers-in-nepal.html</loc>
-    <lastmod>2026-12-02T15:47:32+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Cross-Border QR Interoperability Expands for Travelers in Nepal</image:title>
-      <image:caption>Cross-Border QR Interoperability Expands for Travelers in Nepal — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/nepali-saas-startups-build-automated-accounting-tools-for-retail.html</loc>
-    <lastmod>2026-12-02T15:10:19+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Nepali SaaS Startups Build Automated Accounting Tools for Retail</image:title>
-      <image:caption>Nepali SaaS Startups Build Automated Accounting Tools for Retail — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/flagship-smartphones-shift-focus-to-on-device-ai-and-battery-life.html</loc>
-    <lastmod>2026-12-02T14:34:05+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Flagship Smartphones Shift Focus to On-Device AI and Battery Life</image:title>
-      <image:caption>Flagship Smartphones Shift Focus to On-Device AI and Battery Life — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/universities-launch-open-source-nepali-nlp-benchmarks.html</loc>
-    <lastmod>2026-12-02T13:56:52+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Universities Launch Open-Source Nepali NLP Benchmarks</image:title>
-      <image:caption>Universities Launch Open-Source Nepali NLP Benchmarks — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/telecom-operators-upgrade-fiber-backhaul-in-mid-hill-districts.html</loc>
-    <lastmod>2026-12-02T13:19:39+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Telecom Operators Upgrade Fiber Backhaul in Mid-Hill Districts</image:title>
-      <image:caption>Telecom Operators Upgrade Fiber Backhaul in Mid-Hill Districts — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/wearable-health-trackers-gain-popularity-among-urban-runners.html</loc>
-    <lastmod>2026-12-02T12:42:26+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Wearable Health Trackers Gain Popularity Among Urban Runners</image:title>
-      <image:caption>Wearable Health Trackers Gain Popularity Among Urban Runners — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/government-cloud-audit-recommends-automated-backup-standards.html</loc>
-    <lastmod>2026-12-02T12:06:12+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Government Cloud Audit Recommends Automated Backup Standards</image:title>
-      <image:caption>Government Cloud Audit Recommends Automated Backup Standards — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/glaciologists-deploy-automated-sensors-across-high-himalayan-basins.html</loc>
-    <lastmod>2026-12-02T11:28:59+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Glaciologists Deploy Automated Sensors Across High Himalayan Basins</image:title>
-      <image:caption>Glaciologists Deploy Automated Sensors Across High Himalayan Basins — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/astronomers-map-high-altitude-sky-clarity-for-regional-observatories.html</loc>
-    <lastmod>2026-12-02T10:51:46+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Astronomers Map High-Altitude Sky Clarity for Regional Observatories</image:title>
-      <image:caption>Astronomers Map High-Altitude Sky Clarity for Regional Observatories — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/botanists-catalog-endemic-medicinal-flora-in-mid-hill-forests.html</loc>
-    <lastmod>2026-12-02T10:14:33+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Botanists Catalog Endemic Medicinal Flora in Mid-Hill Forests</image:title>
-      <image:caption>Botanists Catalog Endemic Medicinal Flora in Mid-Hill Forests — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/seismic-monitoring-network-adds-low-latency-valley-stations.html</loc>
-    <lastmod>2026-12-02T09:37:20+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Seismic Monitoring Network Adds Low-Latency Valley Stations</image:title>
-      <image:caption>Seismic Monitoring Network Adds Low-Latency Valley Stations — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/solar-microgrid-trials-test-high-efficiency-bifacial-panels.html</loc>
-    <lastmod>2026-12-02T09:01:06+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Solar Microgrid Trials Test High-Efficiency Bifacial Panels</image:title>
-      <image:caption>Solar Microgrid Trials Test High-Efficiency Bifacial Panels — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/freshwater-ecologists-study-riverine-biodiversity-in-koshi-basin.html</loc>
-    <lastmod>2026-12-02T08:23:53+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Freshwater Ecologists Study Riverine Biodiversity in Koshi Basin</image:title>
-      <image:caption>Freshwater Ecologists Study Riverine Biodiversity in Koshi Basin — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/kathmandu-valley-urban-mobility-digital-transit-reforms.html</loc>
-    <lastmod>2026-12-02T08:00:00+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Kathmandu Valley Explores Integrated Electric Transit and Smarter Urban Corridors</image:title>
-      <image:caption>Kathmandu's rapid urban growth has renewed focus on cleaner, higher-capacity public transit.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/global-central-banks-navigate-steady-growth-inflation-outlook.html</loc>
-    <lastmod>2026-12-02T08:00:00+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/global-finance.jpg</image:loc>
-      <image:title>Global Markets Eye Steady Growth as Central Banks Signal Measured Policy Path</image:title>
-      <image:caption>Global equity and bond desks remain focused on inflation prints and cross-border trade flows.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/atmospheric-researchers-track-winter-aerosol-transport-in-kathmandu.html</loc>
-    <lastmod>2026-12-02T07:46:40+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Atmospheric Researchers Track Winter Aerosol Transport in Kathmandu</image:title>
-      <image:caption>Atmospheric Researchers Track Winter Aerosol Transport in Kathmandu — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/soil-microbiome-research-boosts-organic-tea-yields-in-ilam.html</loc>
-    <lastmod>2026-12-02T07:09:27+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Soil Microbiome Research Boosts Organic Tea Yields in Ilam</image:title>
-      <image:caption>Soil Microbiome Research Boosts Organic Tea Yields in Ilam — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/clean-hydrogen-feasibility-explored-using-surplus-wet-season-power.html</loc>
-    <lastmod>2026-12-02T06:33:13+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Clean Hydrogen Feasibility Explored Using Surplus Wet-Season Power</image:title>
-      <image:caption>Clean Hydrogen Feasibility Explored Using Surplus Wet-Season Power — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/paleoclimate-cores-reveal-centuries-of-monsoon-variability.html</loc>
-    <lastmod>2026-12-02T05:56:00+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Paleoclimate Cores Reveal Centuries of Monsoon Variability</image:title>
-      <image:caption>Paleoclimate Cores Reveal Centuries of Monsoon Variability — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/nepal-cricket-squad-sharpens-death-overs-bowling-ahead-of-home-series.html</loc>
-    <lastmod>2026-12-02T05:18:47+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Nepal Cricket Squad Sharpens Death-Overs Bowling Ahead of Home Series</image:title>
-      <image:caption>Nepal Cricket Squad Sharpens Death-Overs Bowling Ahead of Home Series — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/domestic-t20-franchise-league-draws-record-youth-attendance.html</loc>
-    <lastmod>2026-12-02T04:41:34+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/aviation-tourism.jpg</image:loc>
-      <image:title>Domestic T20 Franchise League Draws Record Youth Attendance</image:title>
-      <image:caption>Domestic T20 Franchise League Draws Record Youth Attendance — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/national-women-s-cricket-team-expands-regional-tour-schedule.html</loc>
-    <lastmod>2026-12-02T04:04:21+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>National Women’s Cricket Team Expands Regional Tour Schedule</image:title>
-      <image:caption>National Women’s Cricket Team Expands Regional Tour Schedule — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/a-division-football-clubs-invest-in-youth-academy-pipelines.html</loc>
-    <lastmod>2026-12-02T03:28:07+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>A-Division Football Clubs Invest in Youth Academy Pipelines</image:title>
-      <image:caption>A-Division Football Clubs Invest in Youth Academy Pipelines — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/national-football-camp-focuses-on-high-press-tactical-transitions.html</loc>
-    <lastmod>2026-12-02T02:50:54+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>National Football Camp Focuses on High-Press Tactical Transitions</image:title>
-      <image:caption>National Football Camp Focuses on High-Press Tactical Transitions — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/pokhara-hosts-high-altitude-trail-running-championship.html</loc>
-    <lastmod>2026-12-02T02:13:41+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Pokhara Hosts High-Altitude Trail Running Championship</image:title>
-      <image:caption>Pokhara Hosts High-Altitude Trail Running Championship — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/national-marathon-trials-highlight-emerging-distance-runners.html</loc>
-    <lastmod>2026-12-02T01:36:28+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>National Marathon Trials Highlight Emerging Distance Runners</image:title>
-      <image:caption>National Marathon Trials Highlight Emerging Distance Runners — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/provincial-volleyball-league-expands-to-seven-city-home-and-away-format.html</loc>
-    <lastmod>2026-12-02T01:00:14+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Provincial Volleyball League Expands to Seven-City Home-and-Away Format</image:title>
-      <image:caption>Provincial Volleyball League Expands to Seven-City Home-and-Away Format — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/school-sports-councils-standardize-grassroots-coaching-clinics.html</loc>
-    <lastmod>2026-12-02T00:23:01+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>School Sports Councils Standardize Grassroots Coaching Clinics</image:title>
-      <image:caption>School Sports Councils Standardize Grassroots Coaching Clinics — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/himalayan-mountain-bike-stage-race-attracts-global-endurance-riders.html</loc>
-    <lastmod>2026-12-01T23:45:48+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Himalayan Mountain Bike Stage Race Attracts Global Endurance Riders</image:title>
-      <image:caption>Himalayan Mountain Bike Stage Race Attracts Global Endurance Riders — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/kathmandu-hospitals-expand-telemedicine-links-to-mountain-clinics.html</loc>
-    <lastmod>2026-12-01T23:08:35+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Kathmandu Hospitals Expand Telemedicine Links to Mountain Clinics</image:title>
-      <image:caption>Kathmandu Hospitals Expand Telemedicine Links to Mountain Clinics — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/public-health-drive-promotes-early-screening-for-hypertension-and-diabet.html</loc>
-    <lastmod>2026-12-01T22:31:22+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Public Health Drive Promotes Early Screening for Hypertension and Diabetes</image:title>
-      <image:caption>Public Health Drive Promotes Early Screening for Hypertension and Diabetes — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/nutritionists-highlight-benefits-of-traditional-millet-and-buckwheat-die.html</loc>
-    <lastmod>2026-12-01T21:55:08+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Nutritionists Highlight Benefits of Traditional Millet and Buckwheat Diets</image:title>
-      <image:caption>Nutritionists Highlight Benefits of Traditional Millet and Buckwheat Diets — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/maternal-care-units-upgrade-neonatal-intensive-support-in-provinces.html</loc>
-    <lastmod>2026-12-01T21:17:55+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Maternal Care Units Upgrade Neonatal Intensive Support in Provinces</image:title>
-      <image:caption>Maternal Care Units Upgrade Neonatal Intensive Support in Provinces — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/doctors-urge-masking-and-indoor-filtration-during-winter-smog-peaks.html</loc>
-    <lastmod>2026-12-01T20:40:42+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Doctors Urge Masking and Indoor Filtration During Winter Smog Peaks</image:title>
-      <image:caption>Doctors Urge Masking and Indoor Filtration During Winter Smog Peaks — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/mental-health-helplines-expand-multilingual-counseling-hours.html</loc>
-    <lastmod>2026-12-01T20:03:29+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Mental Health Helplines Expand Multilingual Counseling Hours</image:title>
-      <image:caption>Mental Health Helplines Expand Multilingual Counseling Hours — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/vector-borne-disease-prevention-campaigns-target-pre-monsoon-drainage.html</loc>
-    <lastmod>2026-12-01T19:27:15+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Vector-Borne Disease Prevention Campaigns Target Pre-Monsoon Drainage</image:title>
-      <image:caption>Vector-Borne Disease Prevention Campaigns Target Pre-Monsoon Drainage — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/digital-immunization-records-streamline-childhood-vaccine-tracking.html</loc>
-    <lastmod>2026-12-01T18:50:02+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Digital Immunization Records Streamline Childhood Vaccine Tracking</image:title>
-      <image:caption>Digital Immunization Records Streamline Childhood Vaccine Tracking — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/orthopedic-centers-introduce-minimally-invasive-sports-rehab.html</loc>
-    <lastmod>2026-12-01T18:12:49+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Orthopedic Centers Introduce Minimally Invasive Sports Rehab</image:title>
-      <image:caption>Orthopedic Centers Introduce Minimally Invasive Sports Rehab — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/safe-drinking-water-testing-expands-across-peri-urban-settlements.html</loc>
-    <lastmod>2026-12-01T17:35:36+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Safe Drinking Water Testing Expands Across Peri-Urban Settlements</image:title>
-      <image:caption>Safe Drinking Water Testing Expands Across Peri-Urban Settlements — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/engineering-colleges-integrate-cloud-labs-and-ai-capstone-projects.html</loc>
-    <lastmod>2026-12-01T16:58:23+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Engineering Colleges Integrate Cloud Labs and AI Capstone Projects</image:title>
-      <image:caption>Engineering Colleges Integrate Cloud Labs and AI Capstone Projects — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/community-schools-adopt-solar-powered-smart-classrooms-in-hills.html</loc>
-    <lastmod>2026-12-01T16:22:09+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Community Schools Adopt Solar-Powered Smart Classrooms in Hills</image:title>
-      <image:caption>Community Schools Adopt Solar-Powered Smart Classrooms in Hills — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/vocational-institutes-expand-hospitality-and-culinary-apprenticeships.html</loc>
-    <lastmod>2026-12-01T15:44:56+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/aviation-tourism.jpg</image:loc>
-      <image:title>Vocational Institutes Expand Hospitality and Culinary Apprenticeships</image:title>
-      <image:caption>Vocational Institutes Expand Hospitality and Culinary Apprenticeships — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/universities-streamline-online-transcript-and-equivalency-services.html</loc>
-    <lastmod>2026-12-01T15:07:43+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Universities Streamline Online Transcript and Equivalency Services</image:title>
-      <image:caption>Universities Streamline Online Transcript and Equivalency Services — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/early-childhood-educators-emphasize-play-based-reading-programs.html</loc>
-    <lastmod>2026-12-01T14:30:30+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Early Childhood Educators Emphasize Play-Based Reading Programs</image:title>
-      <image:caption>Early Childhood Educators Emphasize Play-Based Reading Programs — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/scholarship-portals-centralize-stem-opportunities-for-undergraduates.html</loc>
-    <lastmod>2026-12-01T13:53:17+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Scholarship Portals Centralize STEM Opportunities for Undergraduates</image:title>
-      <image:caption>Scholarship Portals Centralize STEM Opportunities for Undergraduates — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/school-coding-clubs-host-national-robotics-and-hardware-expo.html</loc>
-    <lastmod>2026-12-01T13:17:03+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>School Coding Clubs Host National Robotics and Hardware Expo</image:title>
-      <image:caption>School Coding Clubs Host National Robotics and Hardware Expo — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/teacher-training-workshops-focus-on-formative-classroom-assessment.html</loc>
-    <lastmod>2026-12-01T12:39:50+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Teacher Training Workshops Focus on Formative Classroom Assessment</image:title>
-      <image:caption>Teacher Training Workshops Focus on Formative Classroom Assessment — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/agricultural-universities-test-climate-resilient-seed-varieties-with-far.html</loc>
-    <lastmod>2026-12-01T12:02:37+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Agricultural Universities Test Climate-Resilient Seed Varieties with Farmers</image:title>
-      <image:caption>Agricultural Universities Test Climate-Resilient Seed Varieties with Farmers — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/public-libraries-modernize-digital-archives-and-study-spaces.html</loc>
-    <lastmod>2026-12-01T11:25:24+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Public Libraries Modernize Digital Archives and Study Spaces</image:title>
-      <image:caption>Public Libraries Modernize Digital Archives and Study Spaces — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/meteorology-division-tracks-dry-winter-westerly-wind-pattern.html</loc>
-    <lastmod>2026-12-01T10:49:10+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Meteorology Division Tracks Dry Winter Westerly Wind Pattern</image:title>
-      <image:caption>Meteorology Division Tracks Dry Winter Westerly Wind Pattern — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/morning-fog-advisory-issued-for-terai-highways-and-regional-airports.html</loc>
-    <lastmod>2026-12-01T10:11:57+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/aviation-tourism.jpg</image:loc>
-      <image:title>Morning Fog Advisory Issued for Terai Highways and Regional Airports</image:title>
-      <image:caption>Morning Fog Advisory Issued for Terai Highways and Regional Airports — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/early-snowfall-boosts-winter-moisture-reserves-in-mustang-and-manang.html</loc>
-    <lastmod>2026-12-01T09:34:44+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Early Snowfall Boosts Winter Moisture Reserves in Mustang and Manang</image:title>
-      <image:caption>Early Snowfall Boosts Winter Moisture Reserves in Mustang and Manang — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/kathmandu-valley-records-crisp-sunny-afternoons-after-chilly-dawns.html</loc>
-    <lastmod>2026-12-01T08:57:31+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Kathmandu Valley Records Crisp Sunny Afternoons After Chilly Dawns</image:title>
-      <image:caption>Kathmandu Valley Records Crisp Sunny Afternoons After Chilly Dawns — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/pre-monsoon-thunderstorm-readiness-checklist-released-for-hill-districts.html</loc>
-    <lastmod>2026-12-01T08:20:18+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Pre-Monsoon Thunderstorm Readiness Checklist Released for Hill Districts</image:title>
-      <image:caption>Pre-Monsoon Thunderstorm Readiness Checklist Released for Hill Districts — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/digital-payments-qr-adoption-transforms-small-business-nepal.html</loc>
-    <lastmod>2026-12-01T08:00:00+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>How Instant QR Payments Are Reshaping Everyday Retail Across Nepal</image:title>
-      <image:caption>Smartphone QR transactions have become standard across both urban centers and district towns.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/river-basin-hydrology-stations-calibrated-ahead-of-snowmelt-season.html</loc>
-    <lastmod>2026-12-01T07:44:04+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>River Basin Hydrology Stations Calibrated Ahead of Snowmelt Season</image:title>
-      <image:caption>River Basin Hydrology Stations Calibrated Ahead of Snowmelt Season — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/high-altitude-trekking-weather-bulletins-updated-twice-daily.html</loc>
-    <lastmod>2026-12-01T07:06:51+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>High-Altitude Trekking Weather Bulletins Updated Twice Daily</image:title>
-      <image:caption>High-Altitude Trekking Weather Bulletins Updated Twice Daily — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/air-quality-dispersion-improves-briefly-following-afternoon-valley-winds.html</loc>
-    <lastmod>2026-12-01T06:29:38+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Air Quality Dispersion Improves Briefly Following Afternoon Valley Winds</image:title>
-      <image:caption>Air Quality Dispersion Improves Briefly Following Afternoon Valley Winds — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/seasonal-agro-weather-advisories-guide-winter-wheat-irrigation.html</loc>
-    <lastmod>2026-12-01T05:52:25+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Seasonal Agro-Weather Advisories Guide Winter Wheat Irrigation</image:title>
-      <image:caption>Seasonal Agro-Weather Advisories Guide Winter Wheat Irrigation — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/lightning-detection-network-expands-coverage-across-eastern-hills.html</loc>
-    <lastmod>2026-12-01T05:16:11+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Lightning Detection Network Expands Coverage Across Eastern Hills</image:title>
-      <image:caption>Lightning Detection Network Expands Coverage Across Eastern Hills — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/nepali-independent-cinema-gains-attention-at-asian-film-festivals.html</loc>
-    <lastmod>2026-12-01T04:38:58+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Nepali Independent Cinema Gains Attention at Asian Film Festivals</image:title>
-      <image:caption>Nepali Independent Cinema Gains Attention at Asian Film Festivals — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/kathmandu-music-venues-host-acoustic-fusion-nights.html</loc>
-    <lastmod>2026-12-01T04:01:45+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Kathmandu Music Venues Host Acoustic Fusion Nights</image:title>
-      <image:caption>Kathmandu Music Venues Host Acoustic Fusion Nights — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/streaming-platforms-invest-in-original-nepali-drama-mini-series.html</loc>
-    <lastmod>2026-12-01T03:24:32+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Streaming Platforms Invest in Original Nepali Drama Mini-Series</image:title>
-      <image:caption>Streaming Platforms Invest in Original Nepali Drama Mini-Series — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/patan-heritage-walk-combines-street-theater-and-local-gastronomy.html</loc>
-    <lastmod>2026-12-01T02:47:19+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Patan Heritage Walk Combines Street Theater and Local Gastronomy</image:title>
-      <image:caption>Patan Heritage Walk Combines Street Theater and Local Gastronomy — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/pokhara-literature-and-arts-festival-announces-author-lineup.html</loc>
-    <lastmod>2026-12-01T02:11:05+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Pokhara Literature and Arts Festival Announces Author Lineup</image:title>
-      <image:caption>Pokhara Literature and Arts Festival Announces Author Lineup — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/emerging-animation-studios-craft-folklore-inspired-short-films.html</loc>
-    <lastmod>2026-12-01T01:33:52+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Emerging Animation Studios Craft Folklore-Inspired Short Films</image:title>
-      <image:caption>Emerging Animation Studios Craft Folklore-Inspired Short Films — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/national-theatre-stages-modern-adaptation-of-classic-nepali-play.html</loc>
-    <lastmod>2026-12-01T00:56:39+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>National Theatre Stages Modern Adaptation of Classic Nepali Play</image:title>
-      <image:caption>National Theatre Stages Modern Adaptation of Classic Nepali Play — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/regional-folk-singers-document-endangered-hill-ballads-online.html</loc>
-    <lastmod>2026-12-01T00:19:26+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Regional Folk Singers Document Endangered Hill Ballads Online</image:title>
-      <image:caption>Regional Folk Singers Document Endangered Hill Ballads Online — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/photography-exhibition-celebrates-everyday-architecture-of-bhaktapur.html</loc>
-    <lastmod>2026-11-30T23:43:12+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Photography Exhibition Celebrates Everyday Architecture of Bhaktapur</image:title>
-      <image:caption>Photography Exhibition Celebrates Everyday Architecture of Bhaktapur — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/weekend-comedy-and-spoken-word-nights-grow-in-urban-cafes.html</loc>
-    <lastmod>2026-11-30T23:05:59+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Weekend Comedy and Spoken-Word Nights Grow in Urban Cafes</image:title>
-      <image:caption>Weekend Comedy and Spoken-Word Nights Grow in Urban Cafes — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/why-reliable-public-transit-is-kathmandu-s-smartest-economic-investment.html</loc>
-    <lastmod>2026-11-30T22:28:46+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Why Reliable Public Transit Is Kathmandu’s Smartest Economic Investment</image:title>
-      <image:caption>Why Reliable Public Transit Is Kathmandu’s Smartest Economic Investment — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/balancing-clean-energy-exports-with-domestic-industrial-power.html</loc>
-    <lastmod>2026-11-30T21:51:33+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Balancing Clean Energy Exports with Domestic Industrial Power</image:title>
-      <image:caption>Balancing Clean Energy Exports with Domestic Industrial Power — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/digital-public-infrastructure-needs-privacy-safeguards-from-day-one.html</loc>
-    <lastmod>2026-11-30T21:14:20+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Digital Public Infrastructure Needs Privacy Safeguards From Day One</image:title>
-      <image:caption>Digital Public Infrastructure Needs Privacy Safeguards From Day One — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/reimagining-tourism-beyond-peak-season-crowds.html</loc>
-    <lastmod>2026-11-30T20:38:06+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Reimagining Tourism Beyond Peak-Season Crowds</image:title>
-      <image:caption>Reimagining Tourism Beyond Peak-Season Crowds — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/investing-in-public-libraries-pays-dividends-for-generations.html</loc>
-    <lastmod>2026-11-30T20:00:53+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Investing in Public Libraries Pays Dividends for Generations</image:title>
-      <image:caption>Investing in Public Libraries Pays Dividends for Generations — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/why-local-governments-need-stronger-climate-adaptation-budgets.html</loc>
-    <lastmod>2026-11-30T19:23:40+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalaya-hydropower.jpg</image:loc>
-      <image:title>Why Local Governments Need Stronger Climate Adaptation Budgets</image:title>
-      <image:caption>Why Local Governments Need Stronger Climate Adaptation Budgets — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/encouraging-research-culture-in-nepali-universities.html</loc>
-    <lastmod>2026-11-30T18:46:27+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Encouraging Research Culture in Nepali Universities</image:title>
-      <image:caption>Encouraging Research Culture in Nepali Universities — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/protecting-agricultural-land-amid-rapid-urban-sprawl.html</loc>
-    <lastmod>2026-11-30T18:10:13+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-urban.jpg</image:loc>
-      <image:title>Protecting Agricultural Land Amid Rapid Urban Sprawl</image:title>
-      <image:caption>Protecting Agricultural Land Amid Rapid Urban Sprawl — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/media-literacy-matters-more-than-ever-in-the-age-of-instant-sharing.html</loc>
-    <lastmod>2026-11-30T17:33:00+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>Media Literacy Matters More Than Ever in the Age of Instant Sharing</image:title>
-      <image:caption>Media Literacy Matters More Than Ever in the Age of Instant Sharing — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/inside-a-morning-walk-through-patan-s-quiet-stone-courtyards.html</loc>
-    <lastmod>2026-11-30T16:55:47+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Inside a Morning Walk Through Patan’s Quiet Stone Courtyards</image:title>
-      <image:caption>Inside a Morning Walk Through Patan’s Quiet Stone Courtyards — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/how-cashless-tea-stalls-changed-my-daily-routine-in-kathmandu.html</loc>
-    <lastmod>2026-11-30T16:18:34+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/digital-payments.jpg</image:loc>
-      <image:title>How Cashless Tea Stalls Changed My Daily Routine in Kathmandu</image:title>
-      <image:caption>How Cashless Tea Stalls Changed My Daily Routine in Kathmandu — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/notes-from-a-slow-bus-ride-along-the-mid-hill-highway.html</loc>
-    <lastmod>2026-11-30T15:41:21+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Notes From a Slow Bus Ride Along the Mid-Hill Highway</image:title>
-      <image:caption>Notes From a Slow Bus Ride Along the Mid-Hill Highway — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/lessons-learned-building-a-remote-software-team-in-pokhara.html</loc>
-    <lastmod>2026-11-30T15:05:07+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Lessons Learned Building a Remote Software Team in Pokhara</image:title>
-      <image:caption>Lessons Learned Building a Remote Software Team in Pokhara — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/a-weekend-guide-to-winter-birdwatching-in-chitwan-s-wetlands.html</loc>
-    <lastmod>2026-11-30T14:27:54+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>A Weekend Guide to Winter Birdwatching in Chitwan’s Wetlands</image:title>
-      <image:caption>A Weekend Guide to Winter Birdwatching in Chitwan’s Wetlands — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/why-i-switched-back-to-cooking-with-traditional-cast-iron.html</loc>
-    <lastmod>2026-11-30T13:50:41+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Why I Switched Back to Cooking With Traditional Cast Iron</image:title>
-      <image:caption>Why I Switched Back to Cooking With Traditional Cast Iron — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/capturing-golden-hour-over-the-kathmandu-valley-rim.html</loc>
-    <lastmod>2026-11-30T13:13:28+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Capturing Golden Hour Over the Kathmandu Valley Rim</image:title>
-      <image:caption>Capturing Golden Hour Over the Kathmandu Valley Rim — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/five-practical-habits-for-staying-productive-without-burnout.html</loc>
-    <lastmod>2026-11-30T12:37:14+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Five Practical Habits for Staying Productive Without Burnout</image:title>
-      <image:caption>Five Practical Habits for Staying Productive Without Burnout — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/rediscovering-classic-nepali-short-stories-on-rainy-evenings.html</loc>
-    <lastmod>2026-11-30T12:00:01+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Rediscovering Classic Nepali Short Stories on Rainy Evenings</image:title>
-      <image:caption>Rediscovering Classic Nepali Short Stories on Rainy Evenings — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/what-hosting-international-travelers-taught-our-family-homestay.html</loc>
-    <lastmod>2026-11-30T11:22:48+05:45</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>What Hosting International Travelers Taught Our Family Homestay</image:title>
-      <image:caption>What Hosting International Travelers Taught Our Family Homestay — Nepal Online Patrika</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://nop.com.np/articles/ai-cloud-infrastructure-efficiency-enterprise-adoption.html</loc>
-    <lastmod>2026-11-30T08:00:00+05:45</lastmod>
+    <loc>https://nop.com.np/articles/kalikot-court-grants-bail-khagendra-neupane-deuda-singer-video-leak-case.html</loc>
+    <lastmod>2026-12-06T18:00:00+05:45</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://nop.com.np/assets/articles/tech-ai-datacenter.jpg</image:loc>
-      <image:title>Why Energy-Efficient AI Infrastructure Is Becoming Tech's Defining Challenge</image:title>
-      <image:caption>Modern data centers face growing pressure to balance compute speed with clean-energy efficiency.</image:caption>
+      <image:loc>https://nop.com.np/assets/articles/nepal-cyber-court-kalikot-case-2026.jpg</image:loc>
+      <image:title>Supreme Court of Nepal building in Kathmandu (illustrative legal photograph). Photo: Sandeep Raut via Wikimedia Commons (CC BY-SA 4.0)</image:title>
+      <image:caption>Whilst Kalikot District Court ordered bail on 9 Mangsir 2083 for 37-year-old Khagendra Prasad Neupane, prosecutors have rejected his claim that he does not know how the explicit Messenger recording leaked—as the cyber-crime trial continues.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/himalayan-sustainable-trekking-community-homestays-nepal.html</loc>
-    <lastmod>2026-11-29T08:00:00+05:45</lastmod>
+    <loc>https://nop.com.np/articles/nepal-seeks-3-71-trillion-infrastructure-investment-ai-data-centres.html</loc>
+    <lastmod>2026-12-06T17:48:00+05:45</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://nop.com.np/assets/articles/himalayan-trekking.jpg</image:loc>
-      <image:title>Sustainable Trekking and Community Homestays Gain Momentum in the Himalayas</image:title>
-      <image:caption>Community-managed mountain trails aim to protect fragile alpine ecosystems while supporting local livelihoods.</image:caption>
+      <image:loc>https://nop.com.np/assets/articles/nepal-ai-data-center-infrastructure-2026.jpg</image:loc>
+      <image:title>Server racks inside a modern data centre (illustrative). Photo: Carl Lender via Wikimedia Commons (CC BY 2.0)</image:title>
+      <image:caption>Ahead of the 9–10 December 2026 Nepal Infrastructure Summit in Kathmandu, officials are seeking domestic and foreign capital for 45 mega-projects—anchored by a NPR 50 billion Himalayan AI data centre and sweeping digital policy reforms.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/world-aviation-airports-upgrade-connectivity-south-asia.html</loc>
-    <lastmod>2026-11-28T08:00:00+05:45</lastmod>
+    <loc>https://nop.com.np/articles/nepali-congress-split-deuba-faction-rival-convention-gagan-thapa-warnings.html</loc>
+    <lastmod>2026-12-06T17:35:00+05:45</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://nop.com.np/assets/articles/aviation-tourism.jpg</image:loc>
-      <image:title>Regional Aviation Upgrades Aim to Strengthen International Air Connectivity</image:title>
-      <image:caption>Expanding air links remain vital for tourism, diaspora travel, and high-value exports.</image:caption>
+      <image:loc>https://nop.com.np/assets/articles/sher-bahadur-deuba-nepali-congress-2026.jpg</image:loc>
+      <image:title>Former Nepali Prime Minister Sher Bahadur Deuba, file photograph (Photo: Prime Minister's Office via Wikimedia Commons, GODL-India)</image:title>
+      <image:caption>On the eve of its 7–9 December 2026 gathering at Khulamanch, Sher Bahadur Deuba's faction has finalised sweeping statute changes—whilst the Election Commission-recognised leadership under Gagan Thapa warns of action that has yet to begin.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://nop.com.np/articles/preserving-living-heritage-patan-kathmandu-architecture.html</loc>
-    <lastmod>2026-11-27T08:00:00+05:45</lastmod>
+    <loc>https://nop.com.np/articles/nvidia-jensen-huang-senate-hearing-smuggled-chips-market-slide.html</loc>
+    <lastmod>2026-12-06T17:02:00+05:45</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://nop.com.np/assets/articles/kathmandu-heritage.jpg</image:loc>
-      <image:title>Opinion: Why Preserving Living Heritage Strengthens Modern Cities</image:title>
-      <image:caption>Traditional brick-and-timber architecture in Patan reflects centuries of community craftsmanship.</image:caption>
+      <image:loc>https://nop.com.np/assets/articles/jensen-huang-senate-hearing-2026.jpg</image:loc>
+      <image:title>Nvidia CEO Jensen Huang testifying before the US Senate Banking Committee on 3 December 2026 (Photo: US Senate / Wikimedia Commons, Public Domain)</image:title>
+      <image:caption>Following his 3 December 2026 US Senate testimony on smuggled AI chips, Nvidia CEO Jensen Huang faces bipartisan scrutiny as the chipmaker delays its quarterly SEC filing over material control weaknesses and shares drop roughly 8%.</image:caption>
     </image:image>
   </url>
 </urlset>

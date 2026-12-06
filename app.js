@@ -204,7 +204,7 @@ function renderNewsroom() {
           </div>`;
       };
 
-      homeSecEl.innerHTML = `
+      const secPol = pol.length ? `
         <section class="section-block" aria-label="Politics">
           ${secHead('Politics')}
           <div class="layout-bbc-feature">
@@ -213,21 +213,17 @@ function renderNewsroom() {
               <h3>${pol[0].title}</h3>
               <p>${pol[0].deck}</p>
             </a>
-            <div class="bbc-side-list">
-              ${pol
-                .slice(1)
-                .map(
-                  (p) => `
+            ${pol.length > 1 ? `<div class="bbc-side-list">
+              ${pol.slice(1).map((p) => `
                 <a class="bbc-side-row" href="articles/${p.slug}.html">
                   <h4>${p.title}</h4>
                   <img src="${p.image}" alt="${p.title}" loading="lazy" />
-                </a>`
-                )
-                .join('')}
-            </div>
+                </a>`).join('')}
+            </div>` : ''}
           </div>
-        </section>
+        </section>` : '';
 
+      const secBus = bus.length ? `
         <section class="section-block" aria-label="Business">
           ${secHead('Business')}
           <div class="layout-nyt-columns">
@@ -238,35 +234,32 @@ function renderNewsroom() {
                 <p>${bus[0].deck}</p>
               </a>
             </div>
-            <div class="nyt-col">
+            ${bus[1] ? `<div class="nyt-col">
               <a href="articles/${bus[1].slug}.html">
                 <img src="${bus[1].image}" alt="${bus[1].title}" loading="lazy" />
                 <h3>${bus[1].title}</h3>
                 <p>${bus[1].deck}</p>
               </a>
-            </div>
-            <div class="nyt-col">
-              ${bus
-                .slice(2, 4)
-                .map(
-                  (b) => `
+            </div>` : ''}
+            ${bus.length > 2 ? `<div class="nyt-col">
+              ${bus.slice(2, 4).map((b) => `
                 <a class="nyt-brief" href="articles/${b.slug}.html">
                   <h4>${b.title}</h4>
                   <p>${b.deck}</p>
-                </a>`
-                )
-                .join('')}
-            </div>
+                </a>`).join('')}
+            </div>` : ''}
           </div>
-        </section>
+        </section>` : '';
 
+      const secTech = tech.length ? `
         <section class="section-dark-band" aria-label="Technology">
           ${secHead('Technology')}
           <div class="story-grid">
             ${tech.map(cardHtml).join('')}
           </div>
-        </section>
+        </section>` : '';
 
+      const secSport = spt.length ? `
         <section class="section-block" aria-label="Sport">
           ${secHead('Sport')}
           <a class="layout-sport-hero" href="articles/${spt[0].slug}.html">
@@ -277,53 +270,55 @@ function renderNewsroom() {
               <p>${spt[0].deck}</p>
             </div>
           </a>
-          <div class="layout-3col">
+          ${spt.length > 1 ? `<div class="layout-3col">
             ${spt.slice(1).map(cardHtml).join('')}
-          </div>
-        </section>
+          </div>` : ''}
+        </section>` : '';
 
+      const secHealthEdu = (hlt.length || edu.length) ? `
         <section class="layout-dual-pair" aria-label="Health and Education">
           ${dualCol('Health', hlt)}
           ${dualCol('Education', edu)}
-        </section>
+        </section>` : '';
 
+      const secSci = sci.length ? `
         <section class="section-block" aria-label="Science">
           ${secHead('Science')}
           <div class="story-grid">
             ${sci.map(cardHtml).join('')}
           </div>
-        </section>
+        </section>` : '';
 
+      const secWeather = wth.length ? `
         <section class="section-block" aria-label="Weather">
           ${secHead('Weather')}
           <div class="layout-compact-2x2">
-            ${wth
-              .map(
-                (w) => `
+            ${wth.map((w) => `
               <a class="compact-card" href="articles/${w.slug}.html">
                 <img src="${w.image}" alt="${w.title}" loading="lazy" />
                 <div>
                   <h3>${w.title}</h3>
                   <p>${w.deck}</p>
                 </div>
-              </a>`
-              )
-              .join('')}
+              </a>`).join('')}
           </div>
-        </section>
+        </section>` : '';
 
+      const secEnt = ent.length ? `
         <section class="section-dark-band" aria-label="Entertainment">
           ${secHead('Entertainment')}
           <div class="story-grid">
             ${ent.map(cardHtml).join('')}
           </div>
-        </section>
+        </section>` : '';
 
+      const secOpnBlg = (opn.length || blg.length) ? `
         <section class="layout-dual-pair" aria-label="Opinion and Blogs">
           ${dualCol('Opinion', opn)}
           ${dualCol('Blogs', blg)}
-        </section>
-      `;
+        </section>` : '';
+
+      homeSecEl.innerHTML = secPol + secBus + secTech + secSport + secHealthEdu + secSci + secWeather + secEnt + secOpnBlg;
 
       homeSecEl.querySelectorAll('[data-go-cat]').forEach((btn) => {
         btn.onclick = () => selectCategory(btn.dataset.goCat, true);
@@ -489,7 +484,7 @@ if (document.getElementById('frontPage')) {
             categoryCards.push({
               slug: cs.slug,
               title: cs.title,
-              category: `${catName} · ${catArticles.length || 1}`,
+              category: catName,
               cover: cs.cover
             });
           } else if (catArticles.length) {
@@ -497,7 +492,7 @@ if (document.getElementById('frontPage')) {
             categoryCards.push({
               slug: lead.slug,
               title: lead.title,
-              category: `${lead.category} · ${catArticles.length}`,
+              category: lead.category,
               cover: lead.image
             });
           }
@@ -510,11 +505,11 @@ if (document.getElementById('frontPage')) {
         const tilesHtml = allStories
           .map((st, idx) => {
             const tile = `
-              <a class="story-tile" href="stories/${escHtml(st.slug)}.html">
+              <button type="button" class="story-tile" data-story-idx="${idx}" aria-label="Open ${escHtml(st.category)} stories">
                 <img src="${escHtml(st.cover)}" alt="${escHtml(st.title)}" loading="lazy" decoding="async" />
                 <span class="story-tile-badge">${escHtml(st.category)}</span>
                 <span class="story-tile-title">${escHtml(st.title)}</span>
-              </a>`;
+              </button>`;
             const adTile = showStoryAds && (idx + 1) % 3 === 0
               ? `<div class="story-tile story-ad-tile" aria-label="Advertisement">${storyAdHtml}</div>`
               : '';
@@ -522,6 +517,7 @@ if (document.getElementById('frontPage')) {
           })
           .join('');
 
+        storiesEl.style.display = 'block';
         storiesEl.innerHTML = `
           <div class="stories-head">
             <h2>Stories</h2>
@@ -539,6 +535,116 @@ if (document.getElementById('frontPage')) {
           prevBtn.addEventListener('click', () => { track.scrollBy({ left: -516, behavior: 'smooth' }); });
           nextBtn.addEventListener('click', () => { track.scrollBy({ left: 516, behavior: 'smooth' }); });
         }
+
+        // Native In-Page Story Modal Viewer (1 slide per article, no AMP / no 3-slide duplication)
+        let storyModal = document.getElementById('nopStoryModal');
+        if (!storyModal) {
+          storyModal = document.createElement('div');
+          storyModal.id = 'nopStoryModal';
+          storyModal.className = 'story-modal-overlay';
+          storyModal.setAttribute('role', 'dialog');
+          storyModal.setAttribute('aria-modal', 'true');
+          storyModal.innerHTML = `
+            <div class="story-modal-stage">
+              <button type="button" class="story-modal-nav prev" id="storyModalPrev" aria-label="Previous story">‹</button>
+              <div class="story-modal-card">
+                <div class="story-modal-bars" id="storyModalBars"></div>
+                <div class="story-modal-top">
+                  <span class="story-modal-cat" id="storyModalCat"></span>
+                  <button type="button" class="story-modal-close" id="storyModalClose" aria-label="Close story">✕</button>
+                </div>
+                <img class="story-modal-img" id="storyModalImg" alt="" />
+                <div class="story-modal-ad" id="storyModalAd" style="display:none;"></div>
+                <div class="story-modal-body" id="storyModalBody">
+                  <h3 id="storyModalTitle"></h3>
+                  <p id="storyModalDeck"></p>
+                  <a class="story-modal-link" id="storyModalLink" href="#">Read Full Story →</a>
+                </div>
+              </div>
+              <button type="button" class="story-modal-nav next" id="storyModalNext" aria-label="Next story">›</button>
+            </div>`;
+          document.body.appendChild(storyModal);
+        }
+
+        // Flatten all category stories + insert Sponsored Ad slide after every 3 story slides
+        const allStorySlides = [];
+        const storyStartIndex = [];
+        let storyCount = 0;
+        allStories.forEach((st, idx) => {
+          storyStartIndex[idx] = allStorySlides.length;
+          const catArts = articles.filter((a) => a.category === st.category).slice(0, 6);
+          const items = catArts.length
+            ? catArts.map((a) => ({
+                category: a.category,
+                title: a.title,
+                text: a.deck || '',
+                image: a.image,
+                url: `articles/${a.slug}.html`
+              }))
+            : [{ category: st.category, title: st.title, text: '', image: st.cover, url: `articles/${st.slug}.html` }];
+          items.forEach((item) => {
+            allStorySlides.push(item);
+            storyCount++;
+            if (showStoryAds && storyCount % 3 === 0) {
+              allStorySlides.push({ isAd: true, category: 'Sponsored', adHtml: storyAdHtml });
+            }
+          });
+        });
+
+        let activeSlides = allStorySlides;
+        let activeIdx = 0;
+        const renderSlide = () => {
+          const sl = activeSlides[activeIdx];
+          if (!sl) return;
+          document.getElementById('storyModalBars').innerHTML = activeSlides
+            .map((_, i) => `<span class="${i === activeIdx ? 'active' : i < activeIdx ? 'done' : ''}"></span>`)
+            .join('');
+          document.getElementById('storyModalCat').textContent = sl.category;
+          const imgEl = document.getElementById('storyModalImg');
+          const adEl = document.getElementById('storyModalAd');
+          const bodyEl = document.getElementById('storyModalBody');
+          if (sl.isAd) {
+            imgEl.style.display = 'none';
+            bodyEl.style.display = 'none';
+            adEl.style.display = 'flex';
+            adEl.innerHTML = sl.adHtml;
+          } else {
+            adEl.style.display = 'none';
+            imgEl.style.display = 'block';
+            bodyEl.style.display = 'block';
+            imgEl.src = sl.image;
+            imgEl.alt = sl.title;
+            document.getElementById('storyModalTitle').textContent = sl.title;
+            document.getElementById('storyModalDeck').textContent = sl.text;
+            const linkEl = document.getElementById('storyModalLink');
+            linkEl.href = sl.url;
+            linkEl.style.display = sl.url ? 'inline-block' : 'none';
+          }
+          document.getElementById('storyModalPrev').style.visibility = activeIdx > 0 ? 'visible' : 'hidden';
+          document.getElementById('storyModalNext').style.visibility = activeIdx < activeSlides.length - 1 ? 'visible' : 'hidden';
+        };
+        const closeStoryModal = () => { storyModal.classList.remove('open'); };
+        document.getElementById('storyModalClose').onclick = closeStoryModal;
+        storyModal.onclick = (e) => { if (e.target === storyModal) closeStoryModal(); };
+        document.getElementById('storyModalPrev').onclick = () => { if (activeIdx > 0) { activeIdx--; renderSlide(); } };
+        document.getElementById('storyModalNext').onclick = () => { if (activeIdx < activeSlides.length - 1) { activeIdx++; renderSlide(); } };
+        document.addEventListener('keydown', (e) => {
+          if (!storyModal.classList.contains('open')) return;
+          if (e.key === 'Escape') closeStoryModal();
+          if (e.key === 'ArrowLeft' && activeIdx > 0) { activeIdx--; renderSlide(); }
+          if (e.key === 'ArrowRight' && activeIdx < activeSlides.length - 1) { activeIdx++; renderSlide(); }
+        });
+
+        storiesEl.querySelectorAll('.story-tile[data-story-idx]').forEach((btn) => {
+          btn.onclick = () => {
+            const idx = Number(btn.dataset.storyIdx);
+            if (isNaN(idx) || !allStorySlides.length) return;
+            activeSlides = allStorySlides;
+            activeIdx = storyStartIndex[idx] || 0;
+            renderSlide();
+            storyModal.classList.add('open');
+          };
+        });
       }
       allArticles = articles.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
       const hashCat = decodeURIComponent((window.location.hash || '').replace(/^#/, ''));
@@ -737,4 +843,109 @@ if (document.getElementById('frontPage')) {
     }
     document.getElementById('appDrawerBody').innerHTML = renderDrawerPosts(trending);
   };
+
+  // Compulsory Cookie & Privacy Consent Popup
+  const COOKIE_KEY = 'nop_cookie_consent_v1';
+  const readConsent = () => {
+    try {
+      const raw = localStorage.getItem(COOKIE_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  };
+  const saveConsent = (prefs) => {
+    const payload = {
+      essential: true,
+      analytics: !!prefs.analytics,
+      ads: !!prefs.ads,
+      updatedAt: new Date().toISOString()
+    };
+    try {
+      localStorage.setItem(COOKIE_KEY, JSON.stringify(payload));
+    } catch {}
+    window.NOP_COOKIE_CONSENT = payload;
+    window.dispatchEvent(new CustomEvent('nop:cookie-consent', { detail: payload }));
+    banner.classList.remove('open');
+  };
+
+  const banner = document.createElement('section');
+  banner.className = 'nop-cookie-banner';
+  banner.setAttribute('role', 'dialog');
+  banner.setAttribute('aria-modal', 'false');
+  banner.setAttribute('aria-label', 'Cookie and Privacy Preferences');
+  banner.innerHTML = `
+    <div class="nop-cookie-head">
+      <h3 class="nop-cookie-title">We Value Your Privacy</h3>
+    </div>
+    <p class="nop-cookie-text">
+      Nepal Online Patrika uses essential cookies to keep the site working, plus optional analytics and advertising cookies to improve our journalism. Read our
+      <a href="${base}privacy-policy.html">Privacy Policy</a> &amp; <a href="${base}terms.html">Terms</a>.
+    </p>
+    <div class="nop-cookie-prefs" id="nopCookiePrefs">
+      <label class="nop-cookie-opt">
+        <div><strong>Essential Cookies</strong><span>Required for site navigation, saved stories, and security.</span></div>
+        <input type="checkbox" checked disabled />
+      </label>
+      <label class="nop-cookie-opt">
+        <div><strong>Analytics &amp; Performance</strong><span>Helps us understand which stories readers value most.</span></div>
+        <input type="checkbox" id="nopCkAnalytics" checked />
+      </label>
+      <label class="nop-cookie-opt">
+        <div><strong>Advertising &amp; Personalization</strong><span>Supports independent journalism with relevant ads.</span></div>
+        <input type="checkbox" id="nopCkAds" checked />
+      </label>
+    </div>
+    <div class="nop-cookie-actions">
+      <button type="button" class="nop-cookie-btn primary" id="nopCkAcceptAll">Accept All</button>
+      <button type="button" class="nop-cookie-btn" id="nopCkEssential">Essential Only</button>
+      <button type="button" class="nop-cookie-btn" id="nopCkSavePrefs" style="display:none;">Save Preferences</button>
+      <button type="button" class="nop-cookie-btn link" id="nopCkManage">Manage Preferences</button>
+    </div>`;
+  document.body.appendChild(banner);
+
+  const prefsBox = document.getElementById('nopCookiePrefs');
+  const savePrefsBtn = document.getElementById('nopCkSavePrefs');
+  const manageBtn = document.getElementById('nopCkManage');
+
+  const openCookieSettings = () => {
+    const existing = readConsent();
+    if (existing) {
+      document.getElementById('nopCkAnalytics').checked = !!existing.analytics;
+      document.getElementById('nopCkAds').checked = !!existing.ads;
+    }
+    banner.classList.add('open');
+  };
+  window.openCookieSettings = openCookieSettings;
+
+  manageBtn.onclick = () => {
+    const open = prefsBox.classList.toggle('open');
+    savePrefsBtn.style.display = open ? 'inline-block' : 'none';
+    manageBtn.textContent = open ? 'Hide Preferences' : 'Manage Preferences';
+  };
+  document.getElementById('nopCkAcceptAll').onclick = () => saveConsent({ analytics: true, ads: true });
+  document.getElementById('nopCkEssential').onclick = () => saveConsent({ analytics: false, ads: false });
+  savePrefsBtn.onclick = () =>
+    saveConsent({
+      analytics: document.getElementById('nopCkAnalytics').checked,
+      ads: document.getElementById('nopCkAds').checked
+    });
+
+  // Add "Cookie Settings" button in footer so users can update consent anytime
+  const footerLinks = document.querySelector('.footer-inline-links');
+  if (footerLinks && !footerLinks.querySelector('.footer-cookie-btn')) {
+    const ckBtn = document.createElement('button');
+    ckBtn.type = 'button';
+    ckBtn.className = 'footer-cookie-btn';
+    ckBtn.textContent = 'Cookie Settings';
+    ckBtn.onclick = openCookieSettings;
+    footerLinks.appendChild(ckBtn);
+  }
+
+  const savedConsent = readConsent();
+  if (savedConsent) {
+    window.NOP_COOKIE_CONSENT = savedConsent;
+  } else {
+    banner.classList.add('open');
+  }
 })();
