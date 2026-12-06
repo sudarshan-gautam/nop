@@ -152,6 +152,17 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://nop.com.np/news/politics/minister-pun-s-innovation-centre-still-on-tu-land-after-agreement-expire.html</loc>
+    <lastmod>2026-12-07T04:36:20+05:45</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nop.com.np/assets/articles/minister-pun-s-innovation-centre-still-on-tu-land-after-agreement-expire-90030.png</image:loc>
+      <image:title>minister-pun-s-innovation-centre-still-on-tu-land-after-agreement-expire</image:title>
+      <image:caption>minister-pun-s-innovation-centre-still-on-tu-land-after-agreement-expire</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nop.com.np/news/blogs/gta-6-launch-patches-pc-release-guide-2026.html</loc>
     <lastmod>2026-12-06T20:10:00+05:45</lastmod>
     <changefreq>weekly</changefreq>
