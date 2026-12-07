@@ -3,6 +3,22 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://nop.com.np/news/politics/nepal-mcc-project-gets-one-year-extension-new-deadline-set-for-august-20.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Nepal Online Patrika</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:38:54+05:45</news:publication_date>
+      <news:title>Nepal MCC Project Gets One-Year Extension: New Deadline Set for August 2029</news:title>
+      <news:keywords>Nepal MCC Compact, MCC Nepal 2029, MCC project extension, Millennium Challenge Corporation Nepal, MCA Nepal, MCC Nepal agreement, Nepal US development assistance, Nepal electricity transmission project, Nepal infrastructure development, MCC transmission line, Nepal road maintenance project, US grant to Nepal, MCC Compact deadline</news:keywords>
+    </news:news>
+    <image:image>
+      <image:loc>https://nop.com.np/assets/articles/nepal-mcc-project-gets-one-year-extension-new-dead-12543.jpg</image:loc>
+      <image:title>MCC-funded electricity transmission infrastructure and road construction projects in Nepal under the Millennium Challenge Corporation Compact.</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nop.com.np/news/politics/minister-pun-s-innovation-centre-still-on-tu-land-after-agreement-expire.html</loc>
     <news:news>
       <news:publication>

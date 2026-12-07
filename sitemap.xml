@@ -152,6 +152,17 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://nop.com.np/news/politics/nepal-mcc-project-gets-one-year-extension-new-deadline-set-for-august-20.html</loc>
+    <lastmod>2026-12-08T02:38:54+05:45</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nop.com.np/assets/articles/nepal-mcc-project-gets-one-year-extension-new-dead-12543.jpg</image:loc>
+      <image:title>MCC-funded electricity transmission infrastructure and road construction projects in Nepal under the Millennium Challenge Corporation Compact.</image:title>
+      <image:caption>Nepal's MCC Compact includes electricity transmission lines, substations and strategic road improvements, jointly funded by the United States and the Government of Nepal. (Photo: MCA-Nepal)</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nop.com.np/news/politics/minister-pun-s-innovation-centre-still-on-tu-land-after-agreement-expire.html</loc>
     <lastmod>2026-12-07T04:36:20+05:45</lastmod>
     <changefreq>weekly</changefreq>
