@@ -235,8 +235,10 @@ service cloud.firestore {
 
     // 1. Staff user profiles (`users/{uid}`)
     match /users/{uid} {
-      // Active staff can read staff profiles for team chat & approval queues.
-      allow read: if isStaff();
+      // Active staff can read all staff profiles; any authenticated user can get their own
+      // document to check profile existence on sign-in without exposing others or list queries.
+      allow get: if isStaff() || isOwner(uid);
+      allow list: if isStaff();
 
       // Only Sampadak (admin) can create or delete staff profiles.
       allow create: if isAdmin() && isValidUser(request.resource.data, uid);

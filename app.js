@@ -931,7 +931,7 @@ if (document.getElementById('frontPage')) {
       ads: document.getElementById('nopCkAds').checked
     });
 
-  // Add "Cookie Settings" button in footer so users can update consent anytime
+  // Add "Cookie Settings" & "Breaking News Alerts" buttons in footer
   const footerLinks = document.querySelector('.footer-inline-links');
   if (footerLinks && !footerLinks.querySelector('.footer-cookie-btn')) {
     const ckBtn = document.createElement('button');
@@ -940,6 +940,30 @@ if (document.getElementById('frontPage')) {
     ckBtn.textContent = 'Cookie Settings';
     ckBtn.onclick = openCookieSettings;
     footerLinks.appendChild(ckBtn);
+
+    const pushBtn = document.createElement('button');
+    pushBtn.type = 'button';
+    pushBtn.className = 'footer-cookie-btn footer-alerts-btn';
+    const isGranted = typeof Notification !== 'undefined' && Notification.permission === 'granted' && localStorage.getItem('nop_push_enabled') === '1';
+    pushBtn.textContent = isGranted ? '🔔 Alerts Active' : '🔔 Breaking News Alerts';
+    pushBtn.onclick = async () => {
+      pushBtn.disabled = true;
+      pushBtn.textContent = 'Enabling...';
+      try {
+        const res = await window.nopSubscribePush();
+        if (res && res.ok) {
+          localStorage.setItem('nop_push_enabled', '1');
+          pushBtn.textContent = '🔔 Alerts Active';
+        } else {
+          pushBtn.textContent = res && res.reason === 'denied' ? '🔕 Alerts Blocked' : '🔔 Breaking News Alerts';
+        }
+      } catch {
+        pushBtn.textContent = '🔔 Breaking News Alerts';
+      } finally {
+        pushBtn.disabled = false;
+      }
+    };
+    footerLinks.appendChild(pushBtn);
   }
 
   const savedConsent = readConsent();
