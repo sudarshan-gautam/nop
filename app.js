@@ -949,3 +949,39 @@ if (document.getElementById('frontPage')) {
     banner.classList.add('open');
   }
 })();
+
+// Firebase Cloud Messaging (FCM) Web Push Helper for nop.com.np
+window.NOP_FCM_VAPID_KEY = 'BDpTxj3QWRIJ-v8VEA93qx-NQvX0XCoZ00s4-_cleca5fqdKpyLSXfWYxYzae59n8MgLflZzq3TOk-mLyI2jKpA';
+window.nopSubscribePush = async function nopSubscribePush(vapidKey) {
+  const key = vapidKey || window.NOP_FCM_VAPID_KEY || '';
+  if (!key) return { ok: false, reason: 'missing_vapid_key' };
+  if (!('Notification' in window) || !('serviceWorker' in navigator)) {
+    return { ok: false, reason: 'unsupported' };
+  }
+  const permission = await Notification.requestPermission();
+  if (permission !== 'granted') return { ok: false, reason: 'denied' };
+  const reg = await navigator.serviceWorker.register('/firebase-messaging-sw.js');
+  const [{ initializeApp }, { getMessaging, getToken }, { getFirestore, doc, setDoc, serverTimestamp }] = await Promise.all([
+    import('https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js'),
+    import('https://www.gstatic.com/firebasejs/11.4.0/firebase-messaging.js'),
+    import('https://www.gstatic.com/firebasejs/11.4.0/firebase-firestore.js')
+  ]);
+  const fbApp = initializeApp({
+    apiKey: 'AIzaSyCM6Kq5o5-PX75R0Eo5jCZU21YtvDhxlmo',
+    authDomain: 'nop-newsroom.firebaseapp.com',
+    projectId: 'nop-newsroom',
+    storageBucket: 'nop-newsroom.firebasestorage.app',
+    messagingSenderId: '1067153092460',
+    appId: '1:1067153092460:web:40ca47e95e101c6d390d49'
+  }, 'nop-push');
+  const messaging = getMessaging(fbApp);
+  const token = await getToken(messaging, { vapidKey: key, serviceWorkerRegistration: reg });
+  if (!token) return { ok: false, reason: 'no_token' };
+  const db = getFirestore(fbApp, 'nop-db');
+  await setDoc(doc(db, 'fcm_tokens', token.slice(0, 64)), {
+    token,
+    topics: ['breaking'],
+    updatedAt: serverTimestamp()
+  }, { merge: true });
+  return { ok: true, token };
+};

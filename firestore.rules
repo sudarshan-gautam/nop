@@ -1,0 +1,319 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Project: Nepal Online Patrika (nop-newsroom)
+    //
+    // Collection: users
+    // Document ID: {uid} (matches Firebase Auth UID)
+    // Note: Internal newsroom staff directory only. Must NOT store
+    //       passwords, hashes, or private personal PII.
+    // Fields:
+    //   - uid: string (optional, 1..128, must match {uid} if present, immutable)
+    //   - displayName: string (required, 1..100)
+    //   - email: string (optional, valid email, <= 254)
+    //   - role: string (required, enum: ['admin', 'editor', 'reporter'])
+    //   - active: bool (required)
+    //   - photoURL: string (optional, valid http/https URL, <= 500)
+    //   - createdAt: timestamp (optional, immutable)
+    //   - updatedAt: timestamp (optional)
+    //
+    // Collection: drafts
+    // Document ID: {draftId}
+    // Fields:
+    //   - title: string (required, 1..300)
+    //   - category: string (required, 1..100)
+    //   - authorUid: string (required, 1..128, immutable for reporters)
+    //   - status: string (required, enum: ['draft', 'pending', 'approved', 'rejected', 'published'])
+    //   - draftId: string (optional, 0..128)
+    //   - slug: string (optional, 0..200)
+    //   - deck: string (optional, 0..1000)
+    //   - subcategory: string (optional, 0..100)
+    //   - location: string (optional, 0..150)
+    //   - author: string (optional, 0..100)
+    //   - tags: string (0..500) or list (<= 20 items) (optional)
+    //   - body: string (optional, 0..200000)
+    //   - image: string (optional, 0..500)
+    //   - imageAlt: string (optional, 0..500)
+    //   - imageCaption: string (optional, 0..500)
+    //   - seoTitle: string (optional, 0..200)
+    //   - seoDescription: string (optional, 0..500)
+    //   - reviewNote: string (optional, 0..1000)
+    //   - publishedAt: timestamp or string (0..64) (optional)
+    //   - updatedAt: timestamp or string (0..64) (optional)
+    //   - savedAt: timestamp or string (0..64) (optional)
+    //   - createdAt: timestamp or string (0..64) (optional, immutable)
+    //   - updatedBy: string (optional, 0..128)
+    //
+    // Collection: team_chat
+    // Document ID: {messageId}
+    // Fields:
+    //   - uid: string (required, must match request.auth.uid)
+    //   - text: string (required, 1..2000)
+    //   - sender: string (optional, 1..100)
+    //   - displayName: string (optional, 1..100)
+    //   - role: string (optional, enum: ['admin', 'editor', 'reporter'])
+    //   - room: string (optional, 1..64)
+    //   - createdAt: timestamp (optional)
+    //   - time: string (optional, 1..64)
+    //
+    // Collection: fcm_tokens
+    // Document ID: {tokenId}
+    // Fields:
+    //   - token: string (required, 21..512)
+    //   - topics: list (required, <= 15 items)
+    //   - updatedAt: timestamp (required)
+    //
+    // ===============================================================
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function staffDocPath() {
+      return /databases/$(database)/documents/users/$(request.auth.uid);
+    }
+
+    function isStaff() {
+      return isAuthenticated() &&
+             exists(staffDocPath()) &&
+             get(staffDocPath()).data.active == true &&
+             get(staffDocPath()).data.role in ['admin', 'editor', 'reporter'];
+    }
+
+    function isEditorOrAdmin() {
+      return isStaff() &&
+             get(staffDocPath()).data.role in ['admin', 'editor'];
+    }
+
+    function isAdmin() {
+      return isStaff() &&
+             get(staffDocPath()).data.role == 'admin';
+    }
+
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    function validStringLength(field, minLen, maxLen) {
+      return request.resource.data[field] is string &&
+             request.resource.data[field].size() >= minLen &&
+             request.resource.data[field].size() <= maxLen;
+    }
+
+    function isValidOptionalString(field, minLen, maxLen) {
+      return !(field in request.resource.data) ||
+             (request.resource.data[field] is string &&
+              request.resource.data[field].size() >= minLen &&
+              request.resource.data[field].size() <= maxLen);
+    }
+
+    function isValidOptionalTimestampOrString(field, maxLen) {
+      return !(field in request.resource.data) ||
+             request.resource.data[field] is timestamp ||
+             (request.resource.data[field] is string &&
+              request.resource.data[field].size() <= maxLen);
+    }
+
+    function isValidUrl(url) {
+      return url is string &&
+             (url.matches("^https://.*") || url.matches("^http://.*"));
+    }
+
+    function isValidEmail(email) {
+      return email is string &&
+             email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // ===============================================================
+    // Domain Validators (Used in BOTH create and update)
+    // ===============================================================
+
+    function isValidUser(data, uid) {
+      return hasOnlyAllowedFields([
+               'uid', 'displayName', 'email', 'role', 'active',
+               'photoURL', 'createdAt', 'updatedAt'
+             ]) &&
+             hasRequiredFields(['displayName', 'role', 'active']) &&
+             validStringLength('displayName', 1, 100) &&
+             data.role in ['admin', 'editor', 'reporter'] &&
+             data.active is bool &&
+             (!('uid' in data) || (data.uid is string && data.uid == uid)) &&
+             (!('email' in data) || (isValidEmail(data.email) && data.email.size() <= 254)) &&
+             (!('photoURL' in data) || (isValidUrl(data.photoURL) && data.photoURL.size() <= 500)) &&
+             (!('createdAt' in data) || data.createdAt is timestamp) &&
+             (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidDraft(data) {
+      return hasOnlyAllowedFields([
+               'title', 'category', 'authorUid', 'status', 'draftId', 'slug',
+               'deck', 'subcategory', 'location', 'author', 'tags', 'body',
+               'image', 'imageAlt', 'imageCaption', 'seoTitle', 'seoDescription',
+               'reviewNote', 'publishedAt', 'updatedAt', 'savedAt', 'createdAt',
+               'updatedBy'
+             ]) &&
+             hasRequiredFields(['title', 'category', 'authorUid', 'status']) &&
+             validStringLength('title', 1, 300) &&
+             validStringLength('category', 1, 100) &&
+             validStringLength('authorUid', 1, 128) &&
+             data.status in ['draft', 'pending', 'approved', 'rejected', 'published'] &&
+             isValidOptionalString('draftId', 0, 128) &&
+             isValidOptionalString('slug', 0, 200) &&
+             isValidOptionalString('deck', 0, 1000) &&
+             isValidOptionalString('subcategory', 0, 100) &&
+             isValidOptionalString('location', 0, 150) &&
+             isValidOptionalString('author', 0, 100) &&
+             (!('tags' in data) ||
+              (data.tags is string && data.tags.size() <= 500) ||
+              (data.tags is list && data.tags.size() <= 20)) &&
+             isValidOptionalString('body', 0, 200000) &&
+             isValidOptionalString('image', 0, 500) &&
+             isValidOptionalString('imageAlt', 0, 500) &&
+             isValidOptionalString('imageCaption', 0, 500) &&
+             isValidOptionalString('seoTitle', 0, 200) &&
+             isValidOptionalString('seoDescription', 0, 500) &&
+             isValidOptionalString('reviewNote', 0, 1000) &&
+             isValidOptionalTimestampOrString('publishedAt', 64) &&
+             isValidOptionalTimestampOrString('updatedAt', 64) &&
+             isValidOptionalTimestampOrString('savedAt', 64) &&
+             isValidOptionalTimestampOrString('createdAt', 64) &&
+             isValidOptionalString('updatedBy', 0, 128);
+    }
+
+    function isValidChatMessage(data) {
+      return hasOnlyAllowedFields([
+               'uid', 'text', 'sender', 'displayName', 'role', 'room',
+               'createdAt', 'time'
+             ]) &&
+             hasRequiredFields(['uid', 'text']) &&
+             data.uid is string &&
+             data.uid == request.auth.uid &&
+             validStringLength('text', 1, 2000) &&
+             isValidOptionalString('sender', 1, 100) &&
+             isValidOptionalString('displayName', 1, 100) &&
+             (!('role' in data) || data.role in ['admin', 'editor', 'reporter']) &&
+             isValidOptionalString('room', 1, 64) &&
+             (!('createdAt' in data) || data.createdAt is timestamp) &&
+             isValidOptionalString('time', 1, 64);
+    }
+
+    function isValidFcmToken(data) {
+      return hasOnlyAllowedFields(['token', 'topics', 'updatedAt']) &&
+             hasRequiredFields(['token', 'topics', 'updatedAt']) &&
+             data.token is string &&
+             data.token.size() > 20 &&
+             data.token.size() <= 512 &&
+             data.topics is list &&
+             data.topics.size() <= 15 &&
+             data.updatedAt is timestamp;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // 1. Staff user profiles (`users/{uid}`)
+    match /users/{uid} {
+      // Active staff can read staff profiles for team chat & approval queues.
+      allow read: if isStaff();
+
+      // Only Sampadak (admin) can create or delete staff profiles.
+      allow create: if isAdmin() && isValidUser(request.resource.data, uid);
+
+      // Admin can update any staff profile (keeping uid/createdAt immutable).
+      // Active staff can update only their own displayName and updatedAt.
+      allow update: if isValidUser(request.resource.data, uid) &&
+                       areImmutableFieldsUnchanged(['uid', 'createdAt']) &&
+                       (
+                         isAdmin() ||
+                         (
+                           isOwner(uid) &&
+                           isStaff() &&
+                           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['displayName', 'updatedAt']) &&
+                           request.resource.data.role == resource.data.role &&
+                           request.resource.data.active == resource.data.active
+                         )
+                       );
+
+      allow delete: if isAdmin();
+    }
+
+    // 2. Newsroom article drafts (`drafts/{draftId}`)
+    match /drafts/{draftId} {
+      // Editors/Admins can read all drafts; reporters can read only their own.
+      allow read: if isEditorOrAdmin() ||
+                     (isStaff() && resource.data.authorUid == request.auth.uid);
+
+      // Active staff can create drafts attributed to themselves in draft/pending status.
+      allow create: if isStaff() &&
+                       isValidDraft(request.resource.data) &&
+                       request.resource.data.authorUid == request.auth.uid &&
+                       request.resource.data.status in ['draft', 'pending'];
+
+      // Editors/Admins can update any draft (including approval/rejection/publishing).
+      // Reporters can update only their own drafts while in draft/rejected status,
+      // cannot change authorUid, and can only set status to draft/pending.
+      allow update: if isValidDraft(request.resource.data) &&
+                       areImmutableFieldsUnchanged(['createdAt']) &&
+                       (
+                         isEditorOrAdmin() ||
+                         (
+                           isStaff() &&
+                           resource.data.authorUid == request.auth.uid &&
+                           resource.data.status in ['draft', 'rejected'] &&
+                           request.resource.data.authorUid == resource.data.authorUid &&
+                           request.resource.data.status in ['draft', 'pending']
+                         )
+                       );
+
+      // Admins can delete any draft; reporters can delete only their own 'draft' items.
+      allow delete: if isAdmin() ||
+                       (
+                         isStaff() &&
+                         resource.data.authorUid == request.auth.uid &&
+                         resource.data.status == 'draft'
+                       );
+    }
+
+    // 3. Newsroom internal team chat (`team_chat/{messageId}`)
+    match /team_chat/{messageId} {
+      allow read: if isStaff();
+      allow create: if isStaff() && isValidChatMessage(request.resource.data);
+      allow update: if false;
+      allow delete: if isAdmin();
+    }
+
+    // 4. Public reader FCM push notification tokens (`fcm_tokens/{tokenId}`)
+    match /fcm_tokens/{tokenId} {
+      allow read: if isAdmin();
+      allow create, update: if isValidFcmToken(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    // 5. Default deny for all other paths
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

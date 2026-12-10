@@ -1,0 +1,23 @@
+{
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Nepal Online Patrika",
+        "supportEmail": "news@nop.com.np",
+        "authorizedRedirectUris": [
+          "https://nop-newsroom.firebaseapp.com/__/auth/handler",
+          "https://nop.com.np/__/auth/handler",
+          "http://localhost:4321"
+        ]
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json",
+    "edition": "enterprise",
+    "database": "nop-db",
+    "location": "asia-south1"
+  }
+}
