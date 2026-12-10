@@ -1009,3 +1009,50 @@ window.nopSubscribePush = async function nopSubscribePush(vapidKey) {
   }, { merge: true });
   return { ok: true, token };
 };
+
+// Gentle Breaking News Alerts prompt for new visitors on nop.com.np
+(function initPushPrompt() {
+  if (typeof Notification === 'undefined' || !('serviceWorker' in navigator)) return;
+  if (Notification.permission !== 'default') return;
+  const dismissedAt = Number(localStorage.getItem('nop_push_prompt_dismissed') || '0');
+  if (dismissedAt && Date.now() - dismissedAt < 7 * 24 * 60 * 60 * 1000) return;
+
+  const box = document.createElement('aside');
+  box.className = 'nop-push-prompt';
+  box.setAttribute('aria-label', 'Breaking News Alerts');
+  box.innerHTML = `
+    <div class="nop-push-prompt-title">🔔 Breaking News Alerts</div>
+    <div class="nop-push-prompt-desc">Get instant Nepal Online Patrika updates for major breaking news.</div>
+    <div class="nop-push-prompt-actions">
+      <button type="button" class="nop-push-btn-later">Not Now</button>
+      <button type="button" class="nop-push-btn-allow">Allow Alerts</button>
+    </div>
+  `;
+  document.body.appendChild(box);
+
+  const allowBtn = box.querySelector('.nop-push-btn-allow');
+  const laterBtn = box.querySelector('.nop-push-btn-later');
+  laterBtn.onclick = () => {
+    localStorage.setItem('nop_push_prompt_dismissed', String(Date.now()));
+    box.classList.remove('open');
+  };
+  allowBtn.onclick = async () => {
+    allowBtn.disabled = true;
+    allowBtn.textContent = 'Enabling...';
+    try {
+      const res = await window.nopSubscribePush();
+      if (res && res.ok) {
+        localStorage.setItem('nop_push_enabled', '1');
+        const footerBtn = document.querySelector('.footer-alerts-btn');
+        if (footerBtn) footerBtn.textContent = '🔔 Alerts Active';
+      } else {
+        localStorage.setItem('nop_push_prompt_dismissed', String(Date.now()));
+      }
+    } catch {}
+    box.classList.remove('open');
+  };
+
+  setTimeout(() => {
+    if (Notification.permission === 'default') box.classList.add('open');
+  }, 4000);
+})();

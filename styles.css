@@ -978,3 +978,27 @@ button.story-tile {
   .story-modal-nav.prev { left: 8px; }
   .story-modal-nav.next { right: 8px; }
 }
+
+/* Breaking News Push Opt-In Prompt */
+.nop-push-prompt {
+  position: fixed; right: 16px; bottom: 82px; z-index: 95;
+  width: 320px; max-width: calc(100vw - 32px);
+  background: #0c1f3a; border: 1px solid #262e3d; border-top: 3px solid #0060a4;
+  border-radius: 12px; padding: 14px 16px; color: #e2e8f0;
+  box-shadow: 0 14px 36px rgba(0,0,0,0.55);
+  display: none; flex-direction: column; gap: 10px;
+}
+.nop-push-prompt.open { display: flex; }
+.nop-push-prompt-title { font-size: 14px; font-weight: 800; color: #ffffff; display: flex; align-items: center; gap: 8px; }
+.nop-push-prompt-desc { font-size: 12.5px; line-height: 1.45; color: #cbd5e1; }
+.nop-push-prompt-actions { display: flex; gap: 8px; justify-content: flex-end; }
+.nop-push-btn-allow {
+  background: #0060a4; color: #ffffff; border: none; border-radius: 8px;
+  padding: 7px 14px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.nop-push-btn-allow:hover { background: #0b4a9f; }
+.nop-push-btn-later {
+  background: transparent; color: #94a3b8; border: 1px solid #262e3d;
+  border-radius: 8px; padding: 7px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+}
+.nop-push-btn-later:hover { color: #ffffff; border-color: #475569; }
