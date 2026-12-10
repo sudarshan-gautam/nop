@@ -984,7 +984,8 @@ window.nopSubscribePush = async function nopSubscribePush(vapidKey) {
   }
   const permission = await Notification.requestPermission();
   if (permission !== 'granted') return { ok: false, reason: 'denied' };
-  const reg = await navigator.serviceWorker.register('/firebase-messaging-sw.js');
+  await navigator.serviceWorker.register('/firebase-messaging-sw.js');
+  const reg = await navigator.serviceWorker.ready;
   const [{ initializeApp }, { getMessaging, getToken }, { getFirestore, doc, setDoc, serverTimestamp }] = await Promise.all([
     import('https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js'),
     import('https://www.gstatic.com/firebasejs/11.4.0/firebase-messaging.js'),
@@ -1002,17 +1003,28 @@ window.nopSubscribePush = async function nopSubscribePush(vapidKey) {
   const token = await getToken(messaging, { vapidKey: key, serviceWorkerRegistration: reg });
   if (!token) return { ok: false, reason: 'no_token' };
   const db = getFirestore(fbApp, 'nop-db');
-  await setDoc(doc(db, 'fcm_tokens', token.slice(0, 64)), {
+  const docId = token.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
+  await setDoc(doc(db, 'fcm_tokens', docId), {
     token,
     topics: ['breaking'],
     updatedAt: serverTimestamp()
-  }, { merge: true });
+  });
   return { ok: true, token };
 };
 
 // Gentle Breaking News Alerts prompt for new visitors on nop.com.np
 (function initPushPrompt() {
   if (typeof Notification === 'undefined' || !('serviceWorker' in navigator)) return;
+  if (Notification.permission === 'granted' && localStorage.getItem('nop_push_enabled') !== '1') {
+    window.nopSubscribePush().then((r) => {
+      if (r && r.ok) {
+        localStorage.setItem('nop_push_enabled', '1');
+        const fb = document.querySelector('.footer-alerts-btn');
+        if (fb) fb.textContent = '🔔 Alerts Active';
+      }
+    }).catch((e) => console.error('[NOP Push]', e));
+    return;
+  }
   if (Notification.permission !== 'default') return;
   const dismissedAt = Number(localStorage.getItem('nop_push_prompt_dismissed') || '0');
   if (dismissedAt && Date.now() - dismissedAt < 7 * 24 * 60 * 60 * 1000) return;
@@ -1048,7 +1060,9 @@ window.nopSubscribePush = async function nopSubscribePush(vapidKey) {
       } else {
         localStorage.setItem('nop_push_prompt_dismissed', String(Date.now()));
       }
-    } catch {}
+    } catch (err) {
+      console.error('[NOP Push]', err);
+    }
     box.classList.remove('open');
   };
 
