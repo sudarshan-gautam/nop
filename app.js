@@ -931,7 +931,7 @@ if (document.getElementById('frontPage')) {
       ads: document.getElementById('nopCkAds').checked
     });
 
-  // Add "Cookie Settings" & "Breaking News Alerts" buttons in footer
+  // Add "Cookie Settings" button in footer so users can update consent anytime
   const footerLinks = document.querySelector('.footer-inline-links');
   if (footerLinks && !footerLinks.querySelector('.footer-cookie-btn')) {
     const ckBtn = document.createElement('button');
@@ -940,36 +940,6 @@ if (document.getElementById('frontPage')) {
     ckBtn.textContent = 'Cookie Settings';
     ckBtn.onclick = openCookieSettings;
     footerLinks.appendChild(ckBtn);
-
-    const pushBtn = document.createElement('button');
-    pushBtn.type = 'button';
-    pushBtn.className = 'footer-cookie-btn footer-alerts-btn';
-    const isIos = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
-    const isGranted = typeof Notification !== 'undefined' && Notification.permission === 'granted' && localStorage.getItem('nop_push_enabled') === '1';
-    pushBtn.textContent = isGranted ? '🔔 Alerts Active' : '🔔 Breaking News Alerts';
-    pushBtn.onclick = async () => {
-      if (isIos && !isStandalone && typeof Notification === 'undefined') {
-        alert('On iPhone: tap Share (↑) → "Add to Home Screen", then open Nepal Online Patrika from your Home Screen to enable Breaking News Alerts.');
-        return;
-      }
-      pushBtn.disabled = true;
-      pushBtn.textContent = 'Enabling...';
-      try {
-        const res = await window.nopSubscribePush();
-        if (res && res.ok) {
-          localStorage.setItem('nop_push_enabled', '1');
-          pushBtn.textContent = '🔔 Alerts Active';
-        } else {
-          pushBtn.textContent = res && res.reason === 'denied' ? '🔕 Alerts Blocked' : '🔔 Breaking News Alerts';
-        }
-      } catch {
-        pushBtn.textContent = '🔔 Breaking News Alerts';
-      } finally {
-        pushBtn.disabled = false;
-      }
-    };
-    footerLinks.appendChild(pushBtn);
   }
 
   const savedConsent = readConsent();
@@ -978,101 +948,4 @@ if (document.getElementById('frontPage')) {
   } else {
     banner.classList.add('open');
   }
-})();
-
-// Firebase Cloud Messaging (FCM) Web Push Helper for nop.com.np
-window.NOP_FCM_VAPID_KEY = 'BDpTxj3QWRIJ-v8VEA93qx-NQvX0XCoZ00s4-_cleca5fqdKpyLSXfWYxYzae59n8MgLflZzq3TOk-mLyI2jKpA';
-window.nopSubscribePush = async function nopSubscribePush(vapidKey) {
-  const key = vapidKey || window.NOP_FCM_VAPID_KEY || '';
-  if (!key) return { ok: false, reason: 'missing_vapid_key' };
-  if (!('Notification' in window) || !('serviceWorker' in navigator)) {
-    return { ok: false, reason: 'unsupported' };
-  }
-  const permission = await Notification.requestPermission();
-  if (permission !== 'granted') return { ok: false, reason: 'denied' };
-  await navigator.serviceWorker.register('/firebase-messaging-sw.js');
-  const reg = await navigator.serviceWorker.ready;
-  const [{ initializeApp }, { getMessaging, getToken }, { getFirestore, doc, setDoc, serverTimestamp }] = await Promise.all([
-    import('https://www.gstatic.com/firebasejs/11.4.0/firebase-app.js'),
-    import('https://www.gstatic.com/firebasejs/11.4.0/firebase-messaging.js'),
-    import('https://www.gstatic.com/firebasejs/11.4.0/firebase-firestore.js')
-  ]);
-  const fbApp = initializeApp({
-    apiKey: 'AIzaSyCM6Kq5o5-PX75R0Eo5jCZU21YtvDhxlmo',
-    authDomain: 'nop-newsroom.firebaseapp.com',
-    projectId: 'nop-newsroom',
-    storageBucket: 'nop-newsroom.firebasestorage.app',
-    messagingSenderId: '1067153092460',
-    appId: '1:1067153092460:web:40ca47e95e101c6d390d49'
-  }, 'nop-push');
-  const messaging = getMessaging(fbApp);
-  const token = await getToken(messaging, { vapidKey: key, serviceWorkerRegistration: reg });
-  if (!token) return { ok: false, reason: 'no_token' };
-  const db = getFirestore(fbApp, 'nop-db');
-  const docId = token.replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
-  await setDoc(doc(db, 'fcm_tokens', docId), {
-    token,
-    topics: ['breaking'],
-    updatedAt: serverTimestamp()
-  });
-  return { ok: true, token };
-};
-
-// Gentle Breaking News Alerts prompt for new visitors on nop.com.np
-(function initPushPrompt() {
-  if (typeof Notification === 'undefined' || !('serviceWorker' in navigator)) return;
-  if (Notification.permission === 'granted' && localStorage.getItem('nop_push_enabled') !== '1') {
-    window.nopSubscribePush().then((r) => {
-      if (r && r.ok) {
-        localStorage.setItem('nop_push_enabled', '1');
-        const fb = document.querySelector('.footer-alerts-btn');
-        if (fb) fb.textContent = '🔔 Alerts Active';
-      }
-    }).catch((e) => console.error('[NOP Push]', e));
-    return;
-  }
-  if (Notification.permission !== 'default') return;
-  const dismissedAt = Number(localStorage.getItem('nop_push_prompt_dismissed') || '0');
-  if (dismissedAt && Date.now() - dismissedAt < 7 * 24 * 60 * 60 * 1000) return;
-
-  const box = document.createElement('aside');
-  box.className = 'nop-push-prompt';
-  box.setAttribute('aria-label', 'Breaking News Alerts');
-  box.innerHTML = `
-    <div class="nop-push-prompt-title">🔔 Breaking News Alerts</div>
-    <div class="nop-push-prompt-desc">Get instant Nepal Online Patrika updates for major breaking news.</div>
-    <div class="nop-push-prompt-actions">
-      <button type="button" class="nop-push-btn-later">Not Now</button>
-      <button type="button" class="nop-push-btn-allow">Allow Alerts</button>
-    </div>
-  `;
-  document.body.appendChild(box);
-
-  const allowBtn = box.querySelector('.nop-push-btn-allow');
-  const laterBtn = box.querySelector('.nop-push-btn-later');
-  laterBtn.onclick = () => {
-    localStorage.setItem('nop_push_prompt_dismissed', String(Date.now()));
-    box.classList.remove('open');
-  };
-  allowBtn.onclick = async () => {
-    allowBtn.disabled = true;
-    allowBtn.textContent = 'Enabling...';
-    try {
-      const res = await window.nopSubscribePush();
-      if (res && res.ok) {
-        localStorage.setItem('nop_push_enabled', '1');
-        const footerBtn = document.querySelector('.footer-alerts-btn');
-        if (footerBtn) footerBtn.textContent = '🔔 Alerts Active';
-      } else {
-        localStorage.setItem('nop_push_prompt_dismissed', String(Date.now()));
-      }
-    } catch (err) {
-      console.error('[NOP Push]', err);
-    }
-    box.classList.remove('open');
-  };
-
-  setTimeout(() => {
-    if (Notification.permission === 'default') box.classList.add('open');
-  }, 4000);
 })();
