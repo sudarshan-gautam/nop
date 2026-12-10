@@ -1,0 +1,13 @@
+{
+  "name": "Nepal Online Patrika",
+  "short_name": "Nepal Online",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#07162b",
+  "theme_color": "#0060a4",
+  "icons": [
+    { "src": "/assets/nop-favicon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/nop-favicon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

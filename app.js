@@ -944,9 +944,15 @@ if (document.getElementById('frontPage')) {
     const pushBtn = document.createElement('button');
     pushBtn.type = 'button';
     pushBtn.className = 'footer-cookie-btn footer-alerts-btn';
+    const isIos = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
     const isGranted = typeof Notification !== 'undefined' && Notification.permission === 'granted' && localStorage.getItem('nop_push_enabled') === '1';
     pushBtn.textContent = isGranted ? '🔔 Alerts Active' : '🔔 Breaking News Alerts';
     pushBtn.onclick = async () => {
+      if (isIos && !isStandalone && typeof Notification === 'undefined') {
+        alert('On iPhone: tap Share (↑) → "Add to Home Screen", then open Nepal Online Patrika from your Home Screen to enable Breaking News Alerts.');
+        return;
+      }
       pushBtn.disabled = true;
       pushBtn.textContent = 'Enabling...';
       try {
